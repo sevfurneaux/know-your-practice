@@ -96,3 +96,12 @@ describe("real search index", () => {
     expect(results.every((r) => r.entry.postcode?.startsWith("LS6 "))).toBe(true);
   });
 });
+
+describe("searchPractices without a limit", () => {
+  it("returns every match for the results page", () => {
+    const real = getSearchIndex();
+    const all = searchPractices(real, "medical", Infinity);
+    expect(all.length).toBeGreaterThan(10);
+    expect(searchPractices(real, "medical")).toHaveLength(10);
+  });
+});

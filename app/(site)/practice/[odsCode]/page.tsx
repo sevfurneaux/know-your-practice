@@ -26,6 +26,7 @@ import {
   formatPeriod,
   formatRate,
   practiceName,
+  shareLevel,
 } from "@/lib/format";
 
 /**
@@ -67,8 +68,13 @@ function pct(p: PracticeMetrics, measure: ShareMeasure): string {
   return v === null ? "–" : formatPercent(v, 0);
 }
 
-function modePct(p: PracticeMetrics, mode: keyof PracticeMetrics["modes"]): string {
-  return p.appointments > 0 ? formatPercent(p.modes[mode] / p.appointments, 0) : "–";
+/** A Google Maps search for the practice, by name and postcode. */
+function mapsUrl(name: string, postcode: string): string {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${postcode}`)}`;
+}
+
+function modeShare(p: PracticeMetrics, mode: keyof PracticeMetrics["modes"]): number | null {
+  return p.appointments > 0 ? p.modes[mode] / p.appointments : null;
 }
 
 const QUESTIONS = [
@@ -78,39 +84,60 @@ const QUESTIONS = [
   { id: "nearby", text: "How does it compare with practices nearby?" },
 ];
 
+function Badge({ value, size }: { value: number | null; size?: "lg" | "sm" }) {
+  const cls = `share-badge ${size ? `share-badge--${size}` : ""} num`;
+  return value === null ? (
+    <span className={`${cls} share-badge--none`}>–</span>
+  ) : (
+    <span className={`${cls} share-badge--${shareLevel(value)}`}>{formatPercent(value, 0)}</span>
+  );
+}
+
 function ExpectCard({
   label,
   value,
   what,
-  extra,
+  extras = [],
+  note,
   position,
-  areaName,
   reading,
 }: {
   label: string;
-  value: string;
+  value: number | null;
   what: string;
-  extra?: string;
+  extras?: { value: number | null; text: string }[];
+  note?: string;
   position: ReturnType<typeof measurePosition>;
-  areaName: string;
   reading?: Reading;
 }) {
   return (
     <div className="expect-card">
       <p className="expect-card__label">{label}</p>
-      <p>
-        <span className="expect-card__value num">{value}</span> {what}
-      </p>
-      {extra && <p className="small muted">{extra}</p>}
+      <div className="expect-card__main">
+        <Badge value={value} size="lg" />
+        <p>{what}</p>
+      </div>
+      {extras.length > 0 && (
+        <ul className="expect-card__extras">
+          {extras.map((x) => (
+            <li key={x.text}>
+              <Badge value={x.value} size="sm" />
+              <span>{x.text}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {note && <p className="small muted">{note}</p>}
       {position && (
-        <p>
-          <span className={`chip ${position === "typical" ? "chip--neutral" : "chip--note"}`}>
-            {positionLabel(position, areaName)}
-          </span>
+        <p className={`expect-card__position expect-card__position--${position}`}>
+          <span aria-hidden="true">
+            {position === "high" ? "↑" : position === "low" ? "↓" : "≈"}
+          </span>{" "}
+          {positionLabel(position)}
         </p>
       )}
       {reading?.meaning && (
-        <p className="reading">
+        <p className="expect-card__reading">
           <strong>Our reading:</strong> {reading.meaning}
         </p>
       )}
@@ -166,15 +193,39 @@ export default async function Page({ params }: PageProps<"/practice/[odsCode]">)
           {practice.registeredPatients !== null
             ? `, with ${formatInteger(practice.registeredPatients)} registered patients`
             : ""}
-          .{" "}
-          <span className="num">
-            ODS code {practice.odsCode}
-            {practice.postcode ? ` · ${practice.postcode}` : ""}
-          </span>
-          {practice.pcnName && !/unallocated/i.test(practice.pcnName)
-            ? ` · ${practiceName(practice.pcnName)}`
-            : ""}
+          .
         </p>
+        <ul className="practice-meta">
+          {practice.postcode && (
+            <li>
+              <a
+                href={mapsUrl(name, practice.postcode)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="practice-meta__map"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinejoin="round"
+                  />
+                  <circle cx="12" cy="10" r="2.5" fill="currentColor" />
+                </svg>
+                <span className="num">{practice.postcode}</span>
+                <span className="visually-hidden">: </span>
+                <span className="small">View on Google Maps</span>
+                <span className="visually-hidden"> (opens in a new tab)</span>
+              </a>
+            </li>
+          )}
+          <li className="num">ODS code {practice.odsCode}</li>
+          {practice.pcnName && !/unallocated/i.test(practice.pcnName) && (
+            <li>{practiceName(practice.pcnName)}</li>
+          )}
+        </ul>
       </section>
 
       {!inLatestPeriod && (
@@ -209,9 +260,7 @@ export default async function Page({ params }: PageProps<"/practice/[odsCode]">)
       )}
 
       <nav aria-labelledby="questions" className="questions">
-        <h2 id="questions" className="questions__title">
-          Questions this page answers
-        </h2>
+        <h2 id="questions">Questions this page answers</h2>
         <ol>
           {QUESTIONS.map((q) => (
             <li key={q.id}>
@@ -233,29 +282,34 @@ export default async function Page({ params }: PageProps<"/practice/[odsCode]">)
           <div className="expect-grid">
             <ExpectCard
               label="When"
-              value={pct(practice, "sameDay")}
+              value={shareOf(practice, "sameDay")}
               what="of appointments were on the day they were booked."
-              extra={`${pct(practice, "bookedAhead")} were booked a week or more ahead.`}
+              extras={[
+                { value: shareOf(practice, "bookedAhead"), text: "booked a week or more ahead" },
+              ]}
               position={position("sameDay")}
-              areaName={area.name}
               reading={readingFor("bookedAhead") ?? readingFor("sameDay")}
             />
             <ExpectCard
               label="Who you'll see"
-              value={pct(practice, "gp")}
+              value={shareOf(practice, "gp")}
               what="of appointments were with a GP."
-              extra="The rest were with other practice staff, such as nurses and pharmacists, or the type wasn't recorded."
+              note="The rest were with other practice staff, such as nurses and pharmacists, or the type wasn't recorded."
               position={position("gp")}
-              areaName={area.name}
               reading={readingFor("gp")}
             />
             <ExpectCard
               label="How"
-              value={pct(practice, "faceToFace")}
+              value={shareOf(practice, "faceToFace")}
               what="of appointments were face to face."
-              extra={`${modePct(practice, "Telephone")} were by phone and ${modePct(practice, "Video Conference/Online")} by video or online.`}
+              extras={[
+                { value: modeShare(practice, "Telephone"), text: "by phone" },
+                {
+                  value: modeShare(practice, "Video Conference/Online"),
+                  text: "by video or online",
+                },
+              ]}
               position={position("faceToFace")}
-              areaName={area.name}
               reading={readingFor("faceToFace")}
             />
           </div>

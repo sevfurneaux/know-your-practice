@@ -24,11 +24,12 @@ export function measurePosition(
   return "typical";
 }
 
-export function positionLabel(position: Position, areaName: string): string {
+/** Short, because the section around it already names the area. */
+export function positionLabel(position: Position): string {
   return {
-    high: `Higher than at 3 in 4 ${areaName} practices`,
-    low: `Lower than at 3 in 4 ${areaName} practices`,
-    typical: `Typical for ${areaName}`,
+    high: "Higher than at 3 in 4 practices in the area",
+    low: "Lower than at 3 in 4 practices in the area",
+    typical: "Typical for the area",
   }[position];
 }
 
