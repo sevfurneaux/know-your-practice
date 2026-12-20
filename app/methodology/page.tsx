@@ -1,0 +1,197 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { getManifest, getPeriod } from "@/lib/data/load";
+import { formatDate, formatInteger, formatPeriod, formatRate } from "@/lib/format";
+import { SMALL_LIST_THRESHOLD, STUDENT_PRACTICES } from "@/pipeline/comparability";
+
+export const metadata: Metadata = {
+  title: "Methodology",
+  description:
+    "How Access Atlas works out its figures, with worked examples, and what the figures can't tell you.",
+};
+
+export default function MethodologyPage() {
+  const manifest = getManifest();
+  const data = getPeriod();
+  const period = formatPeriod(data.period);
+  const area = data.areas[0];
+  const comparableRates = data.practices
+    .filter(
+      (p) => p.area === area.slug && p.notComparable.length === 0 && p.appointmentsPer1000 !== null,
+    )
+    .map((p) => p.appointmentsPer1000!)
+    .sort((a, b) => a - b);
+  const n = comparableRates.length;
+  const lowerPosition = (n - 1) * 0.25;
+  const unrounded = (area.appointmentsIncluded / area.registeredPatientsIncluded) * 1000;
+
+  return (
+    <article className="stack prose" style={{ gap: "2rem" }}>
+      <section className="stack">
+        <h1>Methodology</h1>
+        <p className="lede">
+          How the figures are worked out, with examples from {period}, and what they can and
+          can&apos;t tell you. The code that does all of this is{" "}
+          <a href="https://github.com/sevfurneaux/access-atlas">open on GitHub</a>.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>What is counted</h2>
+        <p>
+          NHS England publishes the number of appointments recorded in each GP practice&apos;s
+          systems every month. That includes appointments with GPs, nurses, pharmacists and other
+          practice staff, so this site says &ldquo;GP practice appointments&rdquo;, not &ldquo;GP
+          appointments&rdquo;. It shows recorded activity. It doesn&apos;t show how many people
+          wanted an appointment and didn&apos;t get one.
+        </p>
+        <p>
+          Each practice&apos;s registered patients come from a second NHS England publication, a
+          snapshot taken on the first day of the month.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>Appointments per 1,000 registered patients</h2>
+        <p>
+          Recorded appointments in the month, divided by registered patients, multiplied by 1,000.
+        </p>
+        <div className="panel worked">
+          <strong>
+            Worked example: {area.name}, {period}
+          </strong>
+          <p className="num">
+            {formatInteger(area.appointmentsIncluded)} appointments ÷{" "}
+            {formatInteger(area.registeredPatientsIncluded)} registered patients × 1,000 ={" "}
+            {unrounded.toFixed(1)}, shown as <strong>{formatRate(area.appointmentsPer1000)}</strong>
+            .
+          </p>
+        </div>
+        <p>
+          Rates are rounded only for display. If a practice has no registered-patient count, it has
+          no rate, and the site says so rather than guessing.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>The range of practices</h2>
+        <p>
+          An area&apos;s single figure hides how differently its practices work, so the site shows
+          the range first: the lowest practice, the middle half (from the lower quartile to the
+          upper quartile), the median, and the highest.
+        </p>
+        <p>
+          Quartiles use the same method as Excel&apos;s QUARTILE.INC. Sort the practices&apos;
+          rates, then for the lower quartile take position (number of practices − 1) × 0.25,
+          counting from 0, and interpolate between neighbours if the position isn&apos;t whole.
+        </p>
+        {area.practiceSpread && (
+          <div className="panel worked">
+            <strong>
+              Worked example: {area.name}, {period}
+            </strong>
+            <p className="num">
+              {n} comparable practices. Lower quartile position: ({n} − 1) × 0.25 ={" "}
+              {lowerPosition.toFixed(2)}. The rates at positions {Math.floor(lowerPosition)} and{" "}
+              {Math.ceil(lowerPosition)} are {comparableRates[Math.floor(lowerPosition)].toFixed(1)}{" "}
+              and {comparableRates[Math.ceil(lowerPosition)].toFixed(1)}, which gives{" "}
+              {area.practiceSpread.lowerQuartile.toFixed(1)}, shown as{" "}
+              <strong>{formatRate(area.practiceSpread.lowerQuartile)}</strong>.
+            </p>
+          </div>
+        )}
+      </section>
+
+      <section className="stack">
+        <h2>Practices that aren&apos;t comparable</h2>
+        <p>
+          Some practices have lists that make their rate mean something different. They&apos;re
+          flagged because of the kind of list they have, never because their figure looks unusual.
+          They stay visible and count towards area totals, so totals still match NHS England&apos;s,
+          but they&apos;re left out of the range.
+        </p>
+        <ul>
+          <li>
+            <strong>Student lists.</strong> Many students register before they arrive or stay
+            registered after they leave. The list is kept by hand:{" "}
+            {STUDENT_PRACTICES.map((p, i) => (
+              <span key={p.odsCode}>
+                {i > 0 && " and "}
+                <Link href={`/practice/${p.odsCode}`}>{p.name}</Link> ({p.odsCode})
+              </span>
+            ))}
+            . Every data build checks the list for practices that have gone, and for new practices
+            with &ldquo;student&rdquo; or &ldquo;university&rdquo; in their name.
+          </li>
+          <li>
+            <strong>Small lists.</strong> Fewer than {formatInteger(SMALL_LIST_THRESHOLD)}{" "}
+            registered patients, where a handful of appointments moves the rate a lot. This usually
+            catches practices that are closing.
+          </li>
+        </ul>
+        <p className="small muted">
+          Not yet flagged: practices for specific groups, such as people experiencing homelessness,
+          and practices that are closing but still have large lists.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>Matching and areas</h2>
+        <p>
+          The two sources are joined by each practice&apos;s ODS code, the NHS&apos;s identifier for
+          organisations. Areas are NHS Sub-ICB locations, the official groupings NHS England uses in
+          both files: Leeds is 15F and Bradford District and Craven is 36J, which includes Craven in
+          North Yorkshire. If the two files put a practice in different areas, the build stops. The{" "}
+          <Link href="/sources#matching">matching report</Link> lists every practice that appears in
+          only one source.
+        </p>
+        <p>
+          Coverage is the share of an area&apos;s registered patients at practices with both an
+          appointment count and a patient count. When it&apos;s below 95%, the page says so.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>Month by month</h2>
+        <p>
+          The site has {manifest.periods.length} months loaded, from{" "}
+          {formatPeriod(manifest.periods[0])} to {formatPeriod(manifest.latestPeriod)}. Each month
+          comes from its own publication and patient snapshot. NHS England sometimes revises earlier
+          months in later releases; those revisions aren&apos;t loaded.
+        </p>
+        <p>
+          Comparisons between areas count how many months a pattern held, rather than relying on one
+          month. Activity rises in autumn, when vaccination clinics run, and dips in holiday months,
+          so one month can make a gap look bigger or smaller than usual.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>Checks</h2>
+        <p>
+          Every month, the sum of all practices&apos; appointments must equal NHS England&apos;s
+          published national total exactly, and every breakdown (by booking time, mode, attendance
+          and staff type) must add up to the same total. If any check fails, nothing is published.
+          The results are on the <Link href="/sources#checks">sources page</Link>. The latest build
+          ran on {formatDate(data.manifest.builtAt)}.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>Why there&apos;s no score or ranking</h2>
+        <p>
+          More recorded appointments can mean more need, an older population, more long-term
+          illness, different recording habits, more staff, or better availability. The data
+          can&apos;t tell those apart. A score would hide that, so the site shows each measure
+          separately, with its limits, and never says a practice or area is better or worse.
+        </p>
+        <p>Things these figures can&apos;t tell you:</p>
+        <ul>
+          <li>how easy it is to get an appointment, or how long people wait to book one;</li>
+          <li>whether care was good;</li>
+          <li>why one practice records more than another.</li>
+        </ul>
+      </section>
+    </article>
+  );
+}

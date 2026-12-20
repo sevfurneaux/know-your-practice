@@ -92,3 +92,45 @@ export function canCompare(): boolean {
 export function getTimeline(): PeriodData[] {
   return [...getManifest().periods].sort().map((period) => getPeriod(period));
 }
+
+export interface PracticeMonth {
+  period: string;
+  practice: PracticeMetrics | null;
+  area: AreaMetrics | null;
+  england: EnglandMetrics;
+}
+
+/** Every practice code in any loaded month, for static practice pages. */
+export function getAllPracticeCodes(): string[] {
+  const codes = new Set<string>();
+  for (const month of getTimeline()) for (const p of month.practices) codes.add(p.odsCode);
+  return [...codes].sort();
+}
+
+/**
+ * One practice across every loaded month, oldest first. Returns null if the
+ * practice isn't in any month. A month without the practice has practice null.
+ */
+export function getPracticeHistory(odsCode: string) {
+  const months = getTimeline();
+  const history: PracticeMonth[] = months.map((m) => {
+    const practice = m.practices.find((p) => p.odsCode === odsCode) ?? null;
+    return {
+      period: m.period,
+      practice,
+      area: practice ? (m.areas.find((a) => a.slug === practice.area) ?? null) : null,
+      england: m.england,
+    };
+  });
+  const present = history.filter((h) => h.practice);
+  if (present.length === 0) return null;
+  const latestSeen = present[present.length - 1];
+  const latestPeriod = months[months.length - 1].period;
+  return {
+    history,
+    /** The most recent month the practice appears in. */
+    latest: latestSeen as PracticeMonth & { practice: PracticeMetrics; area: AreaMetrics },
+    inLatestPeriod: latestSeen.period === latestPeriod,
+    latestPeriod,
+  };
+}

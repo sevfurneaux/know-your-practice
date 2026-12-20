@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
 import { IntervalBars, ModeBar } from "@/components/Breakdowns";
 import { Callout, MetricCard } from "@/components/Callout";
 import { PracticeTable, type PracticeRow } from "@/components/PracticeTable";
@@ -25,6 +24,13 @@ import {
 /** Below this share of registered patients covered, the page shows a coverage warning. */
 const COVERAGE_WARNING = 0.95;
 
+/**
+ * Every page is prerendered from generateStaticParams, so the HTML is complete
+ * without JavaScript. The page reads params at the top, which blocks an
+ * instant shared shell; that's the trade-off for full static HTML.
+ */
+export const instant = false;
+
 export function generateStaticParams() {
   return getPeriod().areas.map((a) => ({ area: a.slug }));
 }
@@ -40,15 +46,7 @@ export async function generateMetadata(props: PageProps<"/explore/[area]">): Pro
     : {};
 }
 
-export default function ExplorePage(props: PageProps<"/explore/[area]">) {
-  return (
-    <Suspense fallback={<p className="muted">Loading area…</p>}>
-      <AreaContent params={props.params} />
-    </Suspense>
-  );
-}
-
-async function AreaContent({ params }: { params: PageProps<"/explore/[area]">["params"] }) {
+export default async function Page({ params }: PageProps<"/explore/[area]">) {
   const { area: slug } = await params;
   const data = getArea(slug);
   if (!data) notFound();
@@ -231,8 +229,8 @@ async function AreaContent({ params }: { params: PageProps<"/explore/[area]">["p
       <section aria-labelledby="practices" className="stack">
         <h2 id="practices">Practices in {area.name}</h2>
         <p className="muted">
-          No ranking: sort by any column to explore. Rates for practices marked “not comparable” (*)
-          are shown but left out of the range above.
+          No ranking: sort by any column to explore, or select a practice for its own page. Rates
+          for practices marked “not comparable” (*) are shown but left out of the range above.
         </p>
         <PracticeTable rows={rows} areaName={area.name} />
         {usedReasons.length > 0 && (

@@ -68,6 +68,8 @@ export function practiceName(name: string): string {
       const upper = word.toUpperCase();
       if (keepUpper.has(upper)) return upper;
       if (/^dr$/i.test(word)) return "Dr";
+      // Short words with no vowels are acronyms, such as LSMP or BMC.
+      if (/^[a-z]{2,5}$/i.test(word) && !/[aeiouy]/i.test(word)) return upper;
       return word.charAt(0).toUpperCase() + word.slice(1);
     })
     .join("");

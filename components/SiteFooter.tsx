@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { formatDate, formatPeriod } from "@/lib/format";
 
 export function SiteFooter({ period, builtAt }: { period: string; builtAt: string }) {
@@ -14,6 +15,7 @@ export function SiteFooter({ period, builtAt }: { period: string; builtAt: strin
         </p>
         <p>
           Latest data: {formatPeriod(period)} · built {formatDate(builtAt)} ·{" "}
+          <Link href="/sources">Data sources</Link> · <Link href="/methodology">Methodology</Link> ·{" "}
           <a href="https://github.com/sevfurneaux/access-atlas">Source code</a>
         </p>
       </div>

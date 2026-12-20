@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
 
 export interface PracticeRow {
@@ -122,7 +123,7 @@ export function PracticeTable({ rows, areaName }: { rows: PracticeRow[]; areaNam
             {visible.map((r) => (
               <tr key={r.odsCode}>
                 <th scope="row">
-                  {r.name}
+                  <Link href={`/practice/${r.odsCode}`}>{r.name}</Link>
                   <div className="small muted num">
                     {r.odsCode}
                     {r.postcode ? ` · ${r.postcode}` : ""}

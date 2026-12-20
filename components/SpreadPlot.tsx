@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Spread } from "@/lib/data/schemas";
 import { formatInteger, formatRate, practiceName } from "@/lib/format";
 
@@ -33,10 +34,13 @@ export function SpreadPlot({
   rows,
   summary,
   reference,
+  highlight,
 }: {
   rows: SpreadRow[];
   summary: string;
   reference?: { label: string; value: number };
+  /** ODS code of a practice to mark, on a practice's own page. */
+  highlight?: string;
 }) {
   const max = axisMax([
     ...rows.flatMap((r) => r.practices.map((p) => p.rate)),
@@ -99,24 +103,37 @@ export function SpreadPlot({
                   />
                 )}
               </svg>
-              {row.practices.map((p) => (
-                <span
-                  key={p.odsCode}
-                  title={`${practiceName(p.name)}: ${formatRate(p.rate)} per 1,000${p.comparable ? "" : " (not comparable)"}`}
-                  style={{
-                    position: "absolute",
-                    left: `${(p.rate / max) * 100}%`,
-                    top: ROW / 2 + jitter(p.odsCode),
-                    width: p.comparable ? 9 : 11,
-                    height: p.comparable ? 9 : 11,
-                    transform: "translate(-50%, -50%)",
-                    borderRadius: "50%",
-                    background: p.comparable ? row.colour : "#ffffff",
-                    border: p.comparable ? "none" : "2px solid #3d4757",
-                    opacity: p.comparable ? 0.8 : 1,
-                  }}
-                />
-              ))}
+              {[...row.practices]
+                // Draw the highlighted practice last, so it sits on top.
+                .sort((p, q) => Number(p.odsCode === highlight) - Number(q.odsCode === highlight))
+                .map((p) => {
+                  const marked = p.odsCode === highlight;
+                  const size = marked ? 16 : p.comparable ? 9 : 11;
+                  return (
+                    <Link
+                      key={p.odsCode}
+                      href={`/practice/${p.odsCode}`}
+                      tabIndex={-1}
+                      className="spread-dot"
+                      title={`${practiceName(p.name)}: ${formatRate(p.rate)} per 1,000${p.comparable ? "" : " (not comparable)"}`}
+                      style={{
+                        left: `${(p.rate / max) * 100}%`,
+                        top: marked ? ROW / 2 : ROW / 2 + jitter(p.odsCode),
+                        width: size,
+                        height: size,
+                        background: marked ? "#18212f" : p.comparable ? row.colour : "#ffffff",
+                        border: marked
+                          ? "3px solid #ffffff"
+                          : p.comparable
+                            ? "none"
+                            : "2px solid #3d4757",
+                        boxShadow: marked ? "0 0 0 2px #18212f" : undefined,
+                        opacity: marked || !p.comparable ? 1 : 0.8,
+                        zIndex: marked ? 2 : 1,
+                      }}
+                    />
+                  );
+                })}
             </div>
           </div>
         ))}
@@ -147,6 +164,15 @@ export function SpreadPlot({
           <li>
             Each dot is a practice. Box: middle half of comparable practices. Solid line: median.
           </li>
+          {highlight && (
+            <li>
+              <span
+                className="legend-swatch"
+                style={{ background: "#18212f", borderRadius: "50%" }}
+              />
+              This practice
+            </li>
+          )}
           {reference && <li>Dashed line: {reference.label}.</li>}
           {hasHollow && (
             <li>

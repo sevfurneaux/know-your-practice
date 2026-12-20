@@ -9,6 +9,7 @@ import type {
   AreaComparison,
   AreaMetrics,
   NotComparableReason,
+  PracticeMetrics,
 } from "./schemas";
 
 /** Each category's share of the same total, in source order. */
@@ -69,4 +70,66 @@ export function describeOverlap(c: AreaComparison, a: AreaMetrics, b: AreaMetric
 
 export function describeReasons(reasons: NotComparableReason[]): string {
   return listWords(reasons.map((r) => REASON_LABELS[r].short));
+}
+
+/**
+ * Where a practice's rate sits within its area's comparable practices, in
+ * words. It never ranks the practice against named others.
+ */
+export function describePosition(
+  rate: number | null,
+  spread: AreaMetrics["practiceSpread"],
+  areaName: string,
+  comparable: boolean,
+): string {
+  if (rate === null)
+    return "There's no rate for this practice, because a figure it needs is missing.";
+  if (!comparable) {
+    return `This practice isn't comparable with others in ${areaName}, so it isn't placed within their range.`;
+  }
+  if (!spread) return `There aren't enough comparable practices in ${areaName} to show a range.`;
+  const range = `${formatRate(spread.lowerQuartile)} to ${formatRate(spread.upperQuartile)}`;
+  if (rate < spread.lowerQuartile) {
+    return `${formatRate(rate)} per 1,000 is below the middle half of ${areaName} practices (${range}).`;
+  }
+  if (rate > spread.upperQuartile) {
+    return `${formatRate(rate)} per 1,000 is above the middle half of ${areaName} practices (${range}).`;
+  }
+  return `${formatRate(rate)} per 1,000 is within the middle half of ${areaName} practices (${range}).`;
+}
+
+export type ShareMeasure = "gp" | "sameDay" | "faceToFace" | "missed";
+
+export function shareOf(b: AppointmentBreakdown, measure: ShareMeasure): number | null {
+  if (b.appointments === 0) return null;
+  const count =
+    measure === "gp"
+      ? b.hcpTypes.GP
+      : measure === "sameDay"
+        ? b.intervals["Same Day"]
+        : measure === "faceToFace"
+          ? b.modes["Face-to-Face"]
+          : b.statuses.DNA;
+  return count / b.appointments;
+}
+
+/** Lowest, middle half and highest share across comparable practices with appointments. */
+export function practiceShareRange(practices: PracticeMetrics[], measure: ShareMeasure) {
+  const values = practices
+    .filter((p) => p.notComparable.length === 0 && p.appointments > 0)
+    .map((p) => shareOf(p, measure)!)
+    .sort((x, y) => x - y);
+  if (values.length < 4) return null;
+  const q = (f: number) => {
+    const i = (values.length - 1) * f;
+    const lo = Math.floor(i);
+    return values[lo] + (values[Math.ceil(i)] - values[lo]) * (i - lo);
+  };
+  return {
+    practices: values.length,
+    min: values[0],
+    lowerQuartile: q(0.25),
+    upperQuartile: q(0.75),
+    max: values[values.length - 1],
+  };
 }

@@ -35,6 +35,9 @@ export function SiteHeader({ areas }: { areas: { slug: string; name: string }[] 
             <li>
               <NavLink href="/compare">Compare</NavLink>
             </li>
+            <li>
+              <NavLink href="/sources">Sources</NavLink>
+            </li>
           </ul>
         </nav>
       </div>

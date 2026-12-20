@@ -49,5 +49,6 @@ describe("display formatting", () => {
     expect(practiceName("LEEDS STUDENT MEDICAL PRACTICE")).toBe("Leeds Student Medical Practice");
     expect(practiceName("DR I M RAJA & PARTNER")).toBe("Dr I M Raja & Partner");
     expect(practiceName("ONE MEDICARE - THE LIGHT")).toBe("One Medicare - The Light");
+    expect(practiceName("LSMP AND THE LIGHT PCN")).toBe("LSMP And The Light PCN");
   });
 });
