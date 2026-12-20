@@ -207,6 +207,9 @@ export default function MethodologyPage() {
           Only practices that are comparable and have appointments in all {POOLED_MONTHS} months are
           listed. Ties are broken by name. The lists match practices to what a patient wants. They
           don&apos;t rank practices overall, and a practice that isn&apos;t listed isn&apos;t worse.
+          Each list links to a page with every qualifying practice in order, which you can narrow to
+          a postcode district. Positions there are always across the whole area, and the bars run
+          from 0% to 100%.
         </p>
       </section>
 

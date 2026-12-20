@@ -3,8 +3,9 @@
  * wants, never ranked overall. Shares are pooled over the last three months,
  * so one unusual month doesn't put a practice on a list.
  */
-import { addBreakdown, emptyBreakdown } from "@/pipeline/metrics";
+import { addBreakdown, emptyBreakdown, quantile } from "@/pipeline/metrics";
 import { shareOf, type ShareMeasure } from "./describe";
+import { SAME_DAY_NOTE } from "./labels";
 import type { AppointmentBreakdown, PracticeMetrics } from "./schemas";
 
 /** How many recent months the lists and table shares are pooled over. */
@@ -12,12 +13,52 @@ export const POOLED_MONTHS = 3;
 /** How many practices each list shows. */
 export const LIST_LENGTH = 5;
 
-export const PREFERENCES: { measure: ShareMeasure; want: string; what: string }[] = [
-  { measure: "sameDay", want: "To be seen on the day", what: "on the day they were booked" },
-  { measure: "bookedAhead", want: "To plan ahead", what: "booked a week or more ahead" },
-  { measure: "gp", want: "To see a GP", what: "with a GP" },
-  { measure: "faceToFace", want: "To be seen in person", what: "face to face" },
+export interface Preference {
+  slug: string;
+  measure: ShareMeasure;
+  want: string;
+  what: string;
+  /** What the measure means for a patient, and its limits. */
+  explain: string;
+}
+
+export const PREFERENCES: Preference[] = [
+  {
+    slug: "same-day",
+    measure: "sameDay",
+    want: "To be seen on the day",
+    what: "on the day they were booked",
+    explain: `Practices with a high share give many appointments on the day people get in touch. If you need to be seen, contacting them early in the day may matter more than booking ahead. ${SAME_DAY_NOTE}`,
+  },
+  {
+    slug: "plan-ahead",
+    measure: "bookedAhead",
+    want: "To plan ahead",
+    what: "booked a week or more ahead",
+    explain:
+      "Practices with a high share book more appointments in advance, such as reviews, follow-ups and planned care. They may suit people who like to plan, and it may be harder to be seen on the day.",
+  },
+  {
+    slug: "see-a-gp",
+    measure: "gp",
+    want: "To see a GP",
+    what: "with a GP",
+    explain:
+      "Practices with a high share give more of their appointments with a GP. Elsewhere, more are with nurses, pharmacists and other professionals, who are often the right person for the problem.",
+  },
+  {
+    slug: "in-person",
+    measure: "faceToFace",
+    want: "To be seen in person",
+    what: "face to face",
+    explain:
+      "Practices with a high share see more patients in person. Elsewhere, more appointments are by phone, video or online.",
+  },
 ];
+
+export function getPreference(slug: string): Preference | undefined {
+  return PREFERENCES.find((p) => p.slug === slug);
+}
 
 /** The part of a loaded month these lists need. */
 interface MonthData {
@@ -48,26 +89,23 @@ export function pooledBreakdown(months: MonthData[], odsCode: string): Pooled | 
 export interface ListEntry {
   odsCode: string;
   name: string;
+  postcode: string | null;
   share: number;
+  /** 1 for the highest share in the area. */
+  rank: number;
 }
 
-export interface PreferenceList {
-  measure: ShareMeasure;
-  want: string;
-  what: string;
+export interface PreferenceList extends Preference {
   practices: ListEntry[];
 }
 
-/**
- * The top practices in an area for each preference. Only practices that are
- * comparable in the latest month and have appointments in every pooled month
- * qualify. Ties are broken by name so the lists are stable.
- */
-export function preferenceLists(
-  timeline: MonthData[],
-  areaSlug: string,
-  length = LIST_LENGTH,
-): PreferenceList[] {
+export interface PreferenceRanking extends Preference {
+  practices: ListEntry[];
+  /** Lower and upper quartiles of the shares, the middle half of practices. */
+  middle: { low: number; high: number } | null;
+}
+
+function eligiblePractices(timeline: MonthData[], areaSlug: string) {
   const recent = timeline.slice(-POOLED_MONTHS);
   const latest = recent[recent.length - 1];
   const eligible: { practice: PracticeMetrics; pooled: AppointmentBreakdown }[] = [];
@@ -78,15 +116,50 @@ export function preferenceLists(
       eligible.push({ practice: p, pooled: pooled.breakdown });
     }
   }
-  return PREFERENCES.map((pref) => ({
-    ...pref,
-    practices: eligible
-      .map(({ practice, pooled }) => ({
-        odsCode: practice.odsCode,
-        name: practice.name,
-        share: shareOf(pooled, pref.measure) ?? 0,
-      }))
-      .sort((a, b) => b.share - a.share || a.name.localeCompare(b.name, "en-GB"))
-      .slice(0, length),
-  }));
+  return eligible;
+}
+
+/**
+ * Every qualifying practice in an area for one preference, highest share
+ * first. Only practices that are comparable in the latest month and have
+ * appointments in every pooled month qualify. Ties are broken by name.
+ */
+export function preferenceRanking(
+  timeline: MonthData[],
+  areaSlug: string,
+  preference: Preference,
+): PreferenceRanking {
+  const practices = eligiblePractices(timeline, areaSlug)
+    .map(({ practice, pooled }) => ({
+      odsCode: practice.odsCode,
+      name: practice.name,
+      postcode: practice.postcode,
+      share: shareOf(pooled, preference.measure) ?? 0,
+      rank: 0,
+    }))
+    .sort((a, b) => b.share - a.share || a.name.localeCompare(b.name, "en-GB"))
+    .map((entry, i) => ({ ...entry, rank: i + 1 }));
+  const sorted = practices.map((p) => p.share).sort((a, b) => a - b);
+  return {
+    ...preference,
+    practices,
+    middle:
+      sorted.length >= 4 ? { low: quantile(sorted, 0.25), high: quantile(sorted, 0.75) } : null,
+  };
+}
+
+/** The top practices in an area for each preference. */
+export function preferenceLists(
+  timeline: MonthData[],
+  areaSlug: string,
+  length = LIST_LENGTH,
+): (PreferenceList & { total: number })[] {
+  return PREFERENCES.map((pref) => {
+    const ranking = preferenceRanking(timeline, areaSlug, pref);
+    return {
+      ...pref,
+      practices: ranking.practices.slice(0, length),
+      total: ranking.practices.length,
+    };
+  });
 }

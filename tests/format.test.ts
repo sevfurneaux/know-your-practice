@@ -7,6 +7,7 @@ import {
   formatRate,
   listWords,
   practiceName,
+  shareLevel,
 } from "@/lib/format";
 
 describe("formatInteger", () => {
@@ -50,5 +51,25 @@ describe("display formatting", () => {
     expect(practiceName("DR I M RAJA & PARTNER")).toBe("Dr I M Raja & Partner");
     expect(practiceName("ONE MEDICARE - THE LIGHT")).toBe("One Medicare - The Light");
     expect(practiceName("LSMP AND THE LIGHT PCN")).toBe("LSMP And The Light PCN");
+  });
+
+  it("capitalises words in brackets, keeping short ones as acronyms", () => {
+    expect(practiceName("THE SPRINGFIELD SURGERY (BINGLEY)")).toBe(
+      "The Springfield Surgery (Bingley)",
+    );
+    expect(practiceName("MODALITY PARTNERSHIP (AWC)")).toBe("Modality Partnership (AWC)");
+  });
+
+  it("keeps two-letter initials after Dr in capitals", () => {
+    expect(practiceName("DR IA GILKAR & PARTNERS")).toBe("Dr IA Gilkar & Partners");
+    expect(practiceName("DR GILKAR")).toBe("Dr Gilkar");
+  });
+});
+
+describe("shareLevel", () => {
+  it("uses fixed 20-point steps from 1 to 5", () => {
+    expect([0, 0.19, 0.2, 0.39, 0.4, 0.6, 0.79, 0.8, 1].map(shareLevel)).toEqual([
+      1, 1, 2, 2, 3, 4, 4, 5, 5,
+    ]);
   });
 });

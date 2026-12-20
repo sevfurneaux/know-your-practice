@@ -61,16 +61,38 @@ export function listWords(words: string[]): string {
 /** Practice names arrive in capitals; this makes them readable without guessing. */
 export function practiceName(name: string): string {
   const keepUpper = new Set(["GP", "NHS", "LLP", "PCN", "UK", "PMS", "&"]);
-  return name
-    .toLowerCase()
-    .split(/(\s+|-|\/)/)
+  const parts = name.toLowerCase().split(/(\s+|-|\/)/);
+  let previous = "";
+  return parts
     .map((word) => {
+      if (/^\s+$|^-$|^\/$/.test(word) || word === "") return word;
+      const after = previous;
+      previous = word;
+      // A word in brackets: short ones are acronyms, such as (AWC); others are capitalised.
+      const bracketed = word.match(/^\(([a-z]+)\)$/i);
+      if (bracketed) {
+        const inner = bracketed[1];
+        return inner.length <= 4
+          ? `(${inner.toUpperCase()})`
+          : `(${inner.charAt(0).toUpperCase()}${inner.slice(1)})`;
+      }
       const upper = word.toUpperCase();
       if (keepUpper.has(upper)) return upper;
       if (/^dr$/i.test(word)) return "Dr";
+      // Two letters straight after "Dr" are initials, such as Dr IA Gilkar.
+      if (/^dr$/i.test(after) && /^[a-z]{2}$/i.test(word)) return upper;
       // Short words with no vowels are acronyms, such as LSMP or BMC.
       if (/^[a-z]{2,5}$/i.test(word) && !/[aeiouy]/i.test(word)) return upper;
       return word.charAt(0).toUpperCase() + word.slice(1);
     })
     .join("");
+}
+
+/**
+ * A shade from 1 to 5 for a share, on a fixed scale of 20-point steps, so the
+ * same shade means the same share on every page. The number is always shown
+ * too, so the colour is never the only cue.
+ */
+export function shareLevel(share: number): 1 | 2 | 3 | 4 | 5 {
+  return Math.min(5, Math.max(1, Math.floor(share * 5) + 1)) as 1 | 2 | 3 | 4 | 5;
 }

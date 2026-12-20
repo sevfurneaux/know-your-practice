@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import { getTimeline } from "@/lib/data/load";
 import { shareOf } from "@/lib/data/describe";
 import {
+  getPreference,
+  PREFERENCES,
+  preferenceRanking,
   LIST_LENGTH,
   POOLED_MONTHS,
   pooledBreakdown,
@@ -59,5 +62,30 @@ describe("preferenceLists", () => {
       l.practices.map((p) => p.odsCode),
     );
     expect(codes).not.toContain("B86110");
+  });
+});
+
+describe("preferenceRanking", () => {
+  const pref = getPreference("same-day")!;
+  const ranking = preferenceRanking(timeline, "leeds", pref);
+
+  it("ranks every qualifying practice, and the top five match the list", () => {
+    expect(ranking.practices.map((p) => p.rank)).toEqual(ranking.practices.map((_, i) => i + 1));
+    const list = preferenceLists(timeline, "leeds")[0];
+    expect(list.practices).toEqual(ranking.practices.slice(0, LIST_LENGTH));
+    expect(list.total).toBe(ranking.practices.length);
+  });
+
+  it("marks the middle half inside the range of shares", () => {
+    const shares = ranking.practices.map((p) => p.share);
+    expect(ranking.middle!.low).toBeGreaterThanOrEqual(Math.min(...shares));
+    expect(ranking.middle!.high).toBeLessThanOrEqual(Math.max(...shares));
+    expect(ranking.middle!.low).toBeLessThan(ranking.middle!.high);
+  });
+
+  it("has a unique slug for every preference", () => {
+    const slugs = PREFERENCES.map((p) => p.slug);
+    expect(new Set(slugs).size).toBe(slugs.length);
+    expect(getPreference("nope")).toBeUndefined();
   });
 });

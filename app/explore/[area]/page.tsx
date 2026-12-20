@@ -13,7 +13,7 @@ import { shareOf } from "@/lib/data/describe";
 import { getArea, getPeriod, getTimeline } from "@/lib/data/load";
 import { areaSeries, describeRange, describeSeason, englandSeries } from "@/lib/data/timeline";
 import { NOT_COMPARABLE_REASONS } from "@/lib/data/schemas";
-import { formatPercent, formatPeriod, formatRate, practiceName } from "@/lib/format";
+import { formatPercent, formatPeriod, formatRate, practiceName, shareLevel } from "@/lib/format";
 
 /** "August 2026" and "October 2026" → "August to October 2026". */
 function periodRange(from: string, to: string): string {
@@ -127,10 +127,19 @@ export default async function Page({ params }: PageProps<"/explore/[area]">) {
                 {l.practices.map((p) => (
                   <li key={p.odsCode}>
                     <Link href={`/practice/${p.odsCode}`}>{practiceName(p.name)}</Link>
-                    <span className="num">{formatPercent(p.share, 0)}</span>
+                    <span className={`share-badge share-badge--${shareLevel(p.share)} num`}>
+                      {formatPercent(p.share, 0)}
+                    </span>
                   </li>
                 ))}
               </ol>
+              <Link
+                href={`/explore/${area.slug}/${l.slug}`}
+                className="pref__more"
+                aria-label={`See all ${l.total} practices: ${l.want.toLowerCase()}`}
+              >
+                See all {l.total} practices →
+              </Link>
             </section>
           ))}
         </div>

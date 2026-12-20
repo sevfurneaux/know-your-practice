@@ -1023,3 +1023,205 @@ body:has(.home) {
   margin-top: 0.3rem;
   white-space: normal;
 }
+
+/* Preference pages: every practice, highest share first */
+
+.ranked {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ranked li {
+  display: grid;
+  grid-template-columns: 2rem minmax(12rem, 1.2fr) minmax(6rem, 2fr) 3.5rem;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--colour-border);
+}
+
+.ranked__rank {
+  color: var(--colour-muted);
+  font-size: 0.9rem;
+}
+
+.ranked__name {
+  display: flex;
+  flex-direction: column;
+}
+
+.ranked__bar {
+  position: relative;
+  height: 0.9rem;
+  background: #eef1f4;
+  border-radius: 3px;
+}
+
+.ranked__band {
+  position: absolute;
+  top: -0.25rem;
+  bottom: -0.25rem;
+  background: rgb(23 107 135 / 12%);
+  border-left: 1px dashed var(--colour-primary);
+  border-right: 1px dashed var(--colour-primary);
+}
+
+.ranked__fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: var(--colour-primary);
+  border-radius: 3px;
+}
+
+.ranked__share {
+  text-align: right;
+  font-weight: 600;
+}
+
+.ranked__key {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ranked__key-band {
+  display: inline-block;
+  width: 1.5rem;
+  height: 0.9rem;
+  background: rgb(23 107 135 / 12%);
+  border-left: 1px dashed var(--colour-primary);
+  border-right: 1px dashed var(--colour-primary);
+}
+
+.pref-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pref-links a {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--colour-border-strong);
+  border-radius: 999px;
+  background: var(--colour-surface);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.pref-links a:hover {
+  border-color: var(--colour-primary);
+}
+
+.pref__more {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-weight: 600;
+}
+
+@media (max-width: 40rem) {
+  .ranked li {
+    grid-template-columns: 1.6rem 1fr 3rem;
+    grid-template-areas:
+      "rank name share"
+      "rank bar bar";
+    row-gap: 0.35rem;
+  }
+
+  .ranked__rank {
+    grid-area: rank;
+    align-self: start;
+  }
+
+  .ranked__name {
+    grid-area: name;
+  }
+
+  .ranked__bar {
+    grid-area: bar;
+  }
+
+  .ranked__share {
+    grid-area: share;
+    align-self: start;
+  }
+}
+
+.ranked__filter input {
+  width: 100%;
+  max-width: 26rem;
+}
+
+.ranked__band {
+  background: rgb(255 255 255 / 18%);
+  border-left: 2px dashed #18212f;
+  border-right: 2px dashed #18212f;
+}
+
+.ranked__key-band {
+  background: transparent;
+  border-left: 2px dashed #18212f;
+  border-right: 2px dashed #18212f;
+}
+
+/* Share badges: a circle shaded by share, on a fixed 20-point scale.
+   Every text and background pair passes WCAG AA (4.5:1 or more). */
+
+.share-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.share-badge--1 {
+  background: #e6f2f5;
+  color: #0f4e63;
+  box-shadow: inset 0 0 0 1px #8ec5d4;
+}
+
+.share-badge--2 {
+  background: #c4e1e9;
+  color: #0f4e63;
+  box-shadow: inset 0 0 0 1px #8ec5d4;
+}
+
+.share-badge--3 {
+  background: #8ec5d4;
+  color: #0b3a4a;
+}
+
+.share-badge--4 {
+  background: #2b7f99;
+  color: #ffffff;
+}
+
+.share-badge--5 {
+  background: #0f4e63;
+  color: #ffffff;
+}
+
+.pref li {
+  align-items: center;
+}
+
+.ranked__share.share-badge {
+  justify-self: end;
+}
+
+@media (forced-colors: active) {
+  .share-badge {
+    border: 1px solid CanvasText;
+  }
+}
