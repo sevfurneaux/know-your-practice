@@ -1748,3 +1748,80 @@ li:focus-within .share-tip__text {
     border: 1px solid CanvasText;
   }
 }
+
+/* Middle-half bands: hovering one highlights it and explains it. Hovering
+   the key above the list highlights every band. */
+.ranked__band::before {
+  /* A taller hover target than the band itself. */
+  content: "";
+  position: absolute;
+  inset: -0.4rem 0;
+}
+
+.ranked__band:hover,
+.ranked-wrap:has(.ranked__key:hover) .ranked__band {
+  background: rgb(255 255 255 / 45%);
+  border-left-style: solid;
+  border-right-style: solid;
+}
+
+.ranked__key {
+  cursor: default;
+}
+
+.ranked__band-tip {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.6rem);
+  z-index: 5;
+  width: max-content;
+  max-width: 17rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 8px;
+  background: var(--colour-text);
+  color: #ffffff;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  box-shadow: 0 4px 12px rgb(24 33 47 / 20%);
+  transform: translateX(-50%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.12s ease;
+}
+
+.ranked__band-tip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  border: 6px solid transparent;
+  border-top-color: var(--colour-text);
+  transform: translateX(-50%);
+}
+
+.ranked__band:hover .ranked__band-tip {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ranked__band-tip {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .ranked__band-tip {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* The key's swatch looks like a band over a bar, as it appears in the list. */
+.ranked__key-band {
+  background:
+    linear-gradient(rgb(255 255 255 / 18%), rgb(255 255 255 / 18%)), var(--colour-primary);
+  border-left: 2px dashed #18212f;
+  border-right: 2px dashed #18212f;
+  border-radius: 2px;
+}

@@ -50,11 +50,17 @@ export function RankedList({
     );
   }, [entries, query]);
 
+  // Shown on hover over a band. The bars are hidden from screen readers,
+  // which get the same range from the key above the list.
+  const bandTip = middle
+    ? `Middle half of ${areaName} practices: ${percent.format(middle.low)} to ${percent.format(middle.high)}. A quarter of practices are higher and a quarter lower.`
+    : "";
+
   // Bars run from 0% to 100%, so their lengths are the real shares.
   const scale = (v: number) => `${v * 100}%`;
 
   return (
-    <div className="stack">
+    <div className="stack ranked-wrap">
       <div className="field ranked__filter">
         <h2>
           <label htmlFor={`${id}-q`}>Practices near you</label>
@@ -98,7 +104,9 @@ export function RankedList({
                 <span
                   className="ranked__band"
                   style={{ left: scale(middle.low), width: scale(middle.high - middle.low) }}
-                />
+                >
+                  <span className="ranked__band-tip">{bandTip}</span>
+                </span>
               )}
             </span>
             <ShareBadge share={e.share} were={were} practice={e.name} className="ranked__share" />
