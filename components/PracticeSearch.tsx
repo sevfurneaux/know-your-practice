@@ -20,8 +20,7 @@ export function PracticeSearch({ index }: { index: SearchEntry[] }) {
         Find your GP practice
       </label>
       <p id={`${id}-hint`} className="small muted">
-        Search by name, postcode, postcode district (like LS6 or BD5) or ODS code. Leeds and
-        Bradford District and Craven only, for now.
+        Name, postcode, postcode district (like LS6 or BD5) or ODS code.
       </p>
       <input
         id={`${id}-q`}

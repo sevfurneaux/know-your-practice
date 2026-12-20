@@ -674,27 +674,6 @@ a:hover {
   gap: 0.5rem;
 }
 
-.standouts {
-  display: flex;
-  flex-direction: column;
-  gap: 0.9rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.standouts li {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-}
-
-.standouts__range {
-  font-size: 1.5rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
 .readings {
   display: flex;
   flex-direction: column;
@@ -723,29 +702,38 @@ a:hover {
 
 .search {
   background: var(--colour-surface);
-  border: 2px solid var(--colour-primary);
-  border-radius: var(--radius);
-  padding: 1.25rem 1.5rem;
+  border-radius: 16px;
+  box-shadow:
+    0 1px 2px rgb(24 33 47 / 6%),
+    0 8px 24px rgb(24 33 47 / 8%);
+  padding: 1.5rem;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  max-width: 46rem;
+  width: 100%;
+  max-width: 40rem;
+  text-align: left;
 }
 
 .search__label {
-  font-family: var(--font-serif), Georgia, serif;
-  font-weight: 700;
-  font-size: 1.35rem;
+  font-weight: 600;
+  font-size: 1.05rem;
 }
 
 .search__input {
-  height: 3rem;
+  height: 3.25rem;
   width: 100%;
-  border: 2px solid var(--colour-text);
-  border-radius: 8px;
-  padding: 0 0.9rem;
+  border: 2px solid var(--colour-border-strong);
+  border-radius: 10px;
+  padding: 0 1rem;
   font: inherit;
   font-size: 1.1rem;
+}
+
+.search__input:focus-visible {
+  border-color: var(--colour-primary);
+  outline: 3px solid var(--colour-primary-soft);
+  outline-offset: 0;
 }
 
 .search__results {
@@ -776,11 +764,6 @@ a:hover {
   color: var(--colour-primary);
 }
 
-.missed {
-  border-left: 4px solid var(--colour-secondary);
-  max-width: 46rem;
-}
-
 @media (max-width: 40rem) {
   .site-header__bar {
     padding-top: 0.75rem;
@@ -806,4 +789,40 @@ a:hover {
     padding-top: 1.25rem;
     gap: 1.5rem;
   }
+}
+
+/* Homepage: centred text and search on a light grey-blue background */
+
+body:has(.home) {
+  background: #e8eef4;
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  min-height: 62vh;
+  justify-content: center;
+  padding: 3rem 0 4rem;
+  text-align: center;
+}
+
+.home h1 {
+  max-width: 22ch;
+  font-size: clamp(2.1rem, 6vw, 3.4rem);
+  line-height: 1.1;
+}
+
+.home__lede {
+  max-width: 34rem;
+  font-size: 1.2rem;
+  color: var(--colour-muted);
+  margin-bottom: 0.75rem;
+}
+
+.home__note {
+  max-width: 34rem;
+  font-size: 0.9rem;
+  color: var(--colour-muted);
 }
