@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getTimeline } from "@/lib/data/load";
+import { getMap, getTimeline } from "@/lib/data/load";
 import type { Check, SourceStatus } from "@/lib/data/schemas";
 import { formatDate, formatInteger, formatPeriod, listWords } from "@/lib/format";
 
@@ -213,6 +213,23 @@ export default function SourcesPage() {
           Each month uses its own publication. NHS England sometimes revises earlier months in later
           releases; those revisions aren&apos;t loaded.
         </p>
+      </section>
+
+      <section aria-labelledby="map" className="stack">
+        <h2 id="map">Background map</h2>
+        <p>
+          The map behind the homepage shows the outline of each area and a dot for every practice,
+          placed at the centre of its postcode. Every dot looks the same: the map shows where
+          practices are, not how they compare.
+        </p>
+        <ul>
+          {getMap().sources.map((source) => (
+            <li key={source.name}>
+              <a href={source.url}>{source.name}</a>, {source.publisher}, {source.licence}.
+              Downloaded {formatDate(source.retrievedAt)}. {source.attribution}
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="panel">

@@ -781,6 +781,8 @@ a:hover {
 /* A faint light glow behind the heading, fading into grey-blue. Muted text
    stays above 4.5:1 at the darkest point (#e3ebf3). */
 .home-page {
+  position: relative;
+  overflow: hidden;
   background-color: #e8eef4;
   background-image:
     radial-gradient(ellipse 70% 55% at 50% 0%, #f6f9fc 0%, rgb(246 249 252 / 0%) 100%),
@@ -1581,6 +1583,8 @@ a:hover {
 /* A full-width band, lighter than the gradient above, so the section
    reads as its own part of the page. */
 .home-band {
+  position: relative;
+  z-index: 1;
   background: #f8fafc;
   border-top: 1px solid var(--colour-border);
 }
@@ -1953,4 +1957,76 @@ li:focus-within .share-tip__text {
 
 .home__areas {
   margin-top: 0.75rem;
+}
+
+/* Homepage background: a faint map of the region, behind the heading and
+   search. Kept light so text over it stays well above 4.5:1. It ends where
+   the "What matters to you?" band begins. */
+.region-map {
+  position: absolute;
+  top: -1rem;
+  left: 0;
+  z-index: 0;
+  /* The whole region, about as tall as the opening screen, a little right of
+     centre so the cluster of practices shows beside the search box. The band
+     below sits on top, so the map ends cleanly where it begins. */
+  width: 100%;
+  height: min(112vh, 74rem);
+  transform: translateX(9%);
+  opacity: 0.55;
+  pointer-events: none;
+  /* Softer under the text column, fuller towards the edges. */
+  -webkit-mask-image: radial-gradient(ellipse 30% 40% at 41% 50%, rgb(0 0 0 / 45%) 0%, #000 100%);
+  mask-image: radial-gradient(ellipse 30% 40% at 41% 50%, rgb(0 0 0 / 45%) 0%, #000 100%);
+}
+
+.region-map__areas path {
+  fill: rgb(255 255 255 / 35%);
+  stroke: #ffffff;
+  stroke-width: 0.18;
+  stroke-linejoin: round;
+}
+
+/* A different light turquoise for each area, so the five read as separate
+   shapes. Colour only tells the areas apart: it carries no figures. */
+.region-map__areas path:nth-child(1) {
+  fill: #b3dde2;
+}
+.region-map__areas path:nth-child(2) {
+  fill: #d8f0f1;
+}
+.region-map__areas path:nth-child(3) {
+  fill: #9ed2d9;
+}
+.region-map__areas path:nth-child(4) {
+  fill: #c4e7ea;
+}
+.region-map__areas path:nth-child(5) {
+  fill: #abdcd6;
+}
+
+.region-map__labels text {
+  fill: #6f8aa5;
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 2.4px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  paint-order: stroke;
+  stroke: #e8eef4;
+  stroke-width: 0.6px;
+}
+
+.region-map__practices circle {
+  fill: #7f9db3;
+}
+
+.home {
+  position: relative;
+  z-index: 1;
+}
+
+@media (forced-colors: active) {
+  .region-map {
+    display: none;
+  }
 }

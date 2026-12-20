@@ -205,3 +205,12 @@ Decisions:
 - **Locala Kirklees SAS (Y00081)** is a Special Allocation Scheme service with 1 registered patient. It's already flagged as not comparable by the small-list rule.
 - **Search** treats LS, BD, HX, HD and WF as covered postcode areas. OL is left out because most of it is Greater Manchester; the one Todmorden practice is still found by name or district.
 - **Comparisons** are built for every pair of areas, so the Compare page can show any two.
+
+## Background map (added December 2026)
+
+The homepage has a faint map of the region: each area's outline and a dot for every practice. `pnpm data:map`, run after `pnpm data:build`, writes `data/processed/map.json` for the latest month.
+
+- **Practice locations** come from Ordnance Survey's [Code-Point Open](https://www.ordnancesurvey.co.uk/products/code-point-open) (Open Government Licence). It gives one point per postcode, so a dot is the centre of the practice's postcode, not the building. The 14 MB download is checked against the MD5 that OS publishes and kept in `data/raw/map/`. All 257 practices in October 2026 were found. The step stops if a practice's postcode is missing.
+- **Area outlines** are the ONS "Sub Integrated Care Board Locations (April 2026) Boundaries EN BSC" (super generalised, 200 m), fetched from the ONS ArcGIS service on the British National Grid. The five codes match the ones the site uses.
+- Both sources use the British National Grid, so the map needs no projection: eastings and northings are scaled to kilometres.
+- Every dot looks the same. The map shows where practices are, not how they compare.

@@ -12,6 +12,7 @@ Work in progress. The site runs locally but isn't deployed yet.
 - **Done:** the Leeds and Bradford pages (Milestone 2), with 13 months of data from October 2025 to October 2026. The Compare page counts how many months each pattern held, rather than relying on one month.
 - **Done:** extended from Leeds and Bradford to all of West Yorkshire, with an Areas page and a Compare page for any two areas.
 - **Done:** the overview, practice, sources and methodology pages. Every practice has a page with its 13-month history, shown within its area's range.
+- **Done:** a faint background map of the region on the homepage, from Ordnance Survey and ONS open data (`pnpm data:map`).
 - **Next:** deployment and the scheduled monthly data update.
 
 See [SPEC.md](SPEC.md) for the full specification and milestones.

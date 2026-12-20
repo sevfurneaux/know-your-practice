@@ -13,6 +13,7 @@ import {
   AreaMetrics,
   EnglandMetrics,
   Manifest,
+  MapData,
   MatchingReport,
   PeriodManifest,
   PracticeMetrics,
@@ -56,6 +57,14 @@ const cache = new Map<string, PeriodData>();
 
 export function getManifest(): Manifest {
   return read("manifest.json", Manifest);
+}
+
+let map: MapData | undefined;
+
+/** Area outlines and practice locations for the homepage background map. */
+export function getMap(): MapData {
+  map ??= read("map.json", MapData);
+  return map;
 }
 
 export function getPeriod(period = getManifest().latestPeriod): PeriodData {

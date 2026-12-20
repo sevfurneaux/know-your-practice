@@ -210,3 +210,28 @@ export const Manifest = z.object({
   periods: z.array(Period),
 });
 export type Manifest = z.infer<typeof Manifest>;
+
+/** Where a map source came from, for the Sources page. */
+export const MapSource = z.object({
+  name: z.string(),
+  publisher: z.string(),
+  url: z.url(),
+  licence: z.string(),
+  attribution: z.string(),
+  retrievedAt: z.string(),
+});
+export type MapSource = z.infer<typeof MapSource>;
+
+/**
+ * The background map: area outlines and practice locations on the British
+ * National Grid, in kilometres from the map's top-left corner (y runs down).
+ */
+export const MapData = z.object({
+  width: z.number().positive(),
+  height: z.number().positive(),
+  reportingPeriod: z.string(),
+  areas: z.array(z.object({ slug: z.string(), path: z.string().min(1) })),
+  practices: z.array(z.object({ odsCode: z.string(), x: z.number(), y: z.number() })),
+  sources: z.array(MapSource),
+});
+export type MapData = z.infer<typeof MapData>;

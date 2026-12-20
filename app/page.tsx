@@ -6,6 +6,7 @@ import { getPeriod, getSearchIndex } from "@/lib/data/load";
 import { POOLED_MONTHS, preferenceLists } from "@/lib/data/preferences";
 import { getTimeline } from "@/lib/data/load";
 import { PreferenceCard } from "@/components/PreferenceCard";
+import { RegionMap } from "@/components/RegionMap";
 import { periodRange } from "@/lib/format";
 
 export default function Home() {
@@ -23,6 +24,7 @@ export default function Home() {
 
   return (
     <main id="main" className="home-page">
+      <RegionMap className="region-map" />
       <div className="container home">
         <p className="home__brand">
           <Logo size={40} />
