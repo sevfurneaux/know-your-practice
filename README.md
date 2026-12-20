@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Access Atlas
 
-## Getting Started
+An independent guide to NHS GP appointment activity, starting with Leeds and Bradford, built from published NHS England data.
 
-First, run the development server:
+> **Not an NHS service.** Access Atlas is an independent project and is not affiliated with or endorsed by the NHS.
+
+**Status:** early work in progress. No figures are published yet. See [SPEC.md](SPEC.md) for the full specification and milestones.
+
+## Principles
+
+- Real public data only, never synthetic figures shown as statistics.
+- Every figure traceable to its source file and reporting period.
+- Separate, clearly defined measures. No overall "quality" score or ranking.
+- Open about coverage, gaps and limitations.
+
+## How it works
+
+1. **Data pipeline** (`pipeline/`, run with `pnpm data:build`): downloads NHS England's published files, validates them, matches practices by ODS code, calculates the metrics, and writes versioned JSON to `data/processed/`.
+2. **Website** (`app/`): a Next.js site that reads only the processed JSON. Pages never parse raw files or calculate figures.
+
+## Getting started
+
+Requires Node 22 or later and pnpm.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+pnpm dev          # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Command           | What it does                                       |
+| ----------------- | -------------------------------------------------- |
+| `pnpm dev`        | Run the site locally                               |
+| `pnpm data:build` | Run the data pipeline (not built yet: Milestone 1) |
+| `pnpm test`       | Run the tests (Vitest)                             |
+| `pnpm typecheck`  | Type-check with TypeScript                         |
+| `pnpm lint`       | Lint with ESLint                                   |
+| `pnpm format`     | Format with Prettier                               |
+| `pnpm check`      | Type-check, lint, format check and tests together  |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/              Next.js pages
+lib/              Shared code for the site (data access, formatting)
+pipeline/         The data pipeline (runs on its own, outside Next.js)
+data/raw/         Downloaded NHS files (not committed)
+data/processed/   Processed JSON used by the site (committed)
+data/fixtures/    Small test files, clearly marked as fixtures
+tests/            Unit tests
+evals/            AI evaluation cases (Milestone 4)
+```
 
-## Learn More
+## Data sources
 
-To learn more about Next.js, take a look at the following resources:
+- [Appointments in General Practice](https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice), NHS England
+- [Patients Registered at a GP Practice](https://digital.nhs.uk/data-and-information/publications/statistical/patients-registered-at-a-gp-practice), NHS England
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).

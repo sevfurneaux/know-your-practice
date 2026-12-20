@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw NHS downloads (fetched by the pipeline, never committed)
+/data/raw/
