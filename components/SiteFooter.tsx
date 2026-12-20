@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { formatDate, formatPeriod } from "@/lib/format";
+import { SITE_NAME } from "@/lib/site";
 
 export function SiteFooter({ period, builtAt }: { period: string; builtAt: string }) {
   return (
     <footer className="site-footer">
       <div className="container site-footer__inner">
         <p>
-          Access Atlas is independent and not affiliated with the NHS. Contains public sector
+          {SITE_NAME} is independent and not affiliated with the NHS. Contains public sector
           information licensed under the{" "}
           <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">
             Open Government Licence v3.0

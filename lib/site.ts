@@ -1,3 +1,6 @@
+/** The site's name, as shown in the logo, page titles and text. */
+export const SITE_NAME = "Know Your Practice";
+
 /** The region the site covers: NHS West Yorkshire ICB's five areas. */
 export const REGION = "West Yorkshire";
 

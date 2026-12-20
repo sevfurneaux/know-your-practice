@@ -1,6 +1,6 @@
 /**
  * Source registry: where each NHS England publication lives, which files we
- * use, and how their real columns map to Access Atlas's model.
+ * use, and how their real columns map to the site's model.
  *
  * Checked against the real September 2026 files: see docs/data-notes.md.
  */

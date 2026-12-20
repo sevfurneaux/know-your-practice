@@ -2,7 +2,7 @@
  * Output schemas: the shape of the processed JSON in `data/processed/`.
  *
  * Shared by the pipeline (which writes and validates these files) and the
- * site (which reads them). These are Access Atlas shapes, not NHS rows.
+ * site (which reads them). These are the site's own shapes, not NHS rows.
  */
 import { z } from "zod";
 

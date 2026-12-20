@@ -14,6 +14,7 @@ import {
 } from "@/lib/data/load";
 import { areaSeries, englandSeries } from "@/lib/data/timeline";
 import { formatPeriod } from "@/lib/format";
+import { SITE_NAME } from "@/lib/site";
 
 /** Every ordered pair of different areas, for the static Compare pages. */
 export function comparePairs(): [string, string][] {
@@ -123,7 +124,7 @@ export function CompareAreas({ aSlug, bSlug }: { aSlug: string; bSlug: string })
         <h2>Why we don&apos;t say which area is better</h2>
         <p style={{ maxWidth: "46rem" }}>
           More recorded appointments can mean more need, an older population, different recording
-          habits, or better availability. These figures can&apos;t tell those apart, so Access Atlas
+          habits, or better availability. These figures can&apos;t tell those apart, so {SITE_NAME}
           shows the numbers and their limits rather than a verdict.
         </p>
       </section>

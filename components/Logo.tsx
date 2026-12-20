@@ -1,4 +1,6 @@
-/** The Access Atlas mark and name. The page decides whether it links home. */
+import { SITE_NAME } from "@/lib/site";
+
+/** The site's mark and name. The page decides whether it links home. */
 export function Logo({ size = 28 }: { size?: number }) {
   return (
     <>
@@ -13,7 +15,7 @@ export function Logo({ size = 28 }: { size?: number }) {
           strokeLinejoin="round"
         />
       </svg>
-      <span>Access Atlas</span>
+      <span>{SITE_NAME}</span>
     </>
   );
 }

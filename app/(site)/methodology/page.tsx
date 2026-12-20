@@ -5,11 +5,11 @@ import { STEADY } from "@/lib/data/questions";
 import { getManifest, getPeriod } from "@/lib/data/load";
 import { formatDate, formatInteger, formatPeriod, formatRate } from "@/lib/format";
 import { SMALL_LIST_THRESHOLD, STUDENT_PRACTICES } from "@/pipeline/comparability";
+import { SITE_NAME } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Methodology",
-  description:
-    "How Access Atlas works out its figures, with worked examples, and what the figures can't tell you.",
+  description: `How ${SITE_NAME} works out its figures, with worked examples, and what the figures can't tell you.`,
 };
 
 export default function MethodologyPage() {

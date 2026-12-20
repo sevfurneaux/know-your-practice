@@ -3,6 +3,7 @@ import { Inter, Source_Serif_4 } from "next/font/google";
 import { SiteFooter } from "@/components/SiteFooter";
 import { getPeriod } from "@/lib/data/load";
 import "./globals.css";
+import { SITE_NAME } from "@/lib/site";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -15,7 +16,7 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Access Atlas", template: "%s · Access Atlas" },
+  title: { default: SITE_NAME, template: `%s · ${SITE_NAME}` },
   description:
     "An independent guide to how GP practices in West Yorkshire book, staff and see patients, built from published NHS England data. Not an NHS service.",
 };

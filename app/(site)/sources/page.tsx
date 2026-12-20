@@ -3,11 +3,11 @@ import Link from "next/link";
 import { getMap, getTimeline } from "@/lib/data/load";
 import type { Check, SourceStatus } from "@/lib/data/schemas";
 import { formatDate, formatInteger, formatPeriod, listWords } from "@/lib/format";
+import { SITE_NAME } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Data sources",
-  description:
-    "Where Access Atlas's figures come from, when they were downloaded, and the checks every month passes.",
+  description: `Where ${SITE_NAME}'s figures come from, when they were downloaded, and the checks every month passes.`,
 };
 
 function formatBytes(bytes: number): string {
@@ -54,7 +54,7 @@ export default function SourcesPage() {
       <section className="stack">
         <h1>Data sources</h1>
         <p className="lede">
-          Every figure on Access Atlas comes from files NHS England publishes. This page lists each
+          Every figure on {SITE_NAME} comes from files NHS England publishes. This page lists each
           file, when it was downloaded and the checks it passed. See the{" "}
           <Link href="/methodology">methodology</Link> for how the figures are worked out.
         </p>
@@ -239,7 +239,7 @@ export default function SourcesPage() {
           <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">
             Open Government Licence v3.0
           </a>
-          . Access Atlas is independent and isn&apos;t affiliated with the NHS. The code is open on{" "}
+          . {SITE_NAME} is independent and isn&apos;t affiliated with the NHS. The code is open on{" "}
           <a href="https://github.com/sevfurneaux/access-atlas">GitHub</a>.
         </p>
       </section>

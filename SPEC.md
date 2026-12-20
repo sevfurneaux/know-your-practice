@@ -1,6 +1,6 @@
-# Access Atlas: implementation specification (v2, Next.js)
+# Know Your Practice: implementation specification (v2, Next.js)
 
-**Project:** Access Atlas
+**Project:** Know Your Practice (originally Access Atlas)
 **Type:** Next.js web application, mostly statically generated, with one server route for AI
 **Status:** Ready to start Milestone 1
 **Primary geography:** Leeds and Bradford
@@ -12,7 +12,7 @@
 
 ## 1. Product objective
 
-Access Atlas is an **independent** public-facing app that helps people understand NHS GP appointment activity in their area, starting with Leeds and Bradford.
+Know Your Practice is an **independent** public-facing app that helps people understand NHS GP appointment activity in their area, starting with Leeds and Bradford.
 
 Questions it answers:
 
@@ -39,7 +39,7 @@ It must use **real public NHS data**. It must never show synthetic or illustrati
 
 - It is **not an NHS service**. Say so in the header or footer, and on the About and Methodology pages.
 - **Don't use the NHS logo, the NHS blue header or the NHS.UK frontend styling.** The NHS identity guidelines don't allow it for non-NHS services.
-- You may follow good practice from the NHS and GOV.UK design systems (plain language, accessible forms and tables, content patterns), but with Access Atlas's own visual identity.
+- You may follow good practice from the NHS and GOV.UK design systems (plain language, accessible forms and tables, content patterns), but with Know Your Practice's own visual identity.
 
 ---
 

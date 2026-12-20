@@ -76,7 +76,7 @@ export async function build({ period, refresh }: { period: string; refresh: bool
   const monthLabel = appointmentMonthLabel(period);
   const snapshot = patientSnapshotDate(period);
 
-  log(`Access Atlas data build for ${period}`);
+  log(`Know Your Practice data build for ${period}`);
   log(`  Downloading ${APPOINTMENTS.title} …`);
   const appointmentFiles = await acquire(APPOINTMENTS, period, RAW, { refresh });
   log(`  Downloading ${PATIENTS.title} …`);

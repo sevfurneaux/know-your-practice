@@ -8,7 +8,7 @@ import type { ReadableStream as WebReadableStream } from "node:stream/web";
 import { DataError } from "./normalise";
 import type { SourceSpec } from "./sources";
 
-const USER_AGENT = "AccessAtlas/0.1 (independent open data project; build-time data pipeline)";
+const USER_AGENT = "KnowYourPractice/0.1 (independent open data project; build-time data pipeline)";
 
 export type FileKind = "zip" | "csv";
 

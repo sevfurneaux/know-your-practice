@@ -28,6 +28,7 @@ import {
   practiceName,
   shareLevel,
 } from "@/lib/format";
+import { SITE_NAME } from "@/lib/site";
 
 /**
  * Every page is prerendered from generateStaticParams, so the HTML is complete
@@ -355,7 +356,7 @@ export default async function Page({ params }: PageProps<"/practice/[odsCode]">)
         </ul>
         <p className="small muted">
           The NHS GP Patient Survey asks patients how easy it is to get an appointment, and
-          publishes results for each practice. Access Atlas doesn&apos;t include it yet.
+          publishes results for each practice. {SITE_NAME} doesn&apos;t include it yet.
         </p>
       </section>
 
