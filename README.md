@@ -6,10 +6,11 @@ An independent guide to NHS GP appointment activity, starting with Leeds and Bra
 
 ## Status
 
-Work in progress. No figures are published on a website yet.
+Work in progress. The site runs locally but isn't deployed yet.
 
 - **Done:** the data pipeline (Milestone 1). It loads NHS England's September 2026 files, validates every row, and matches NHS England's published national total exactly (34,134,084 appointments). See [docs/data-notes.md](docs/data-notes.md) for what the data looks like and the decisions it led to.
-- **Next:** the Leeds and Bradford pages (Milestone 2).
+- **Done:** the Leeds and Bradford pages (Milestone 2). Each area page shows the spread of practices as a dot plot, booking intervals, delivery modes and a sortable practice table, with "not comparable" practices marked. The Compare page is built but stays held until three months of data are loaded.
+- **Next:** the overview, practice and sources pages (Milestone 3).
 
 See [SPEC.md](SPEC.md) for the full specification and milestones.
 

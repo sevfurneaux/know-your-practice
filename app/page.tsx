@@ -1,18 +1,44 @@
+import Link from "next/link";
+import { getPeriod } from "@/lib/data/load";
+import { formatInteger, formatPeriod } from "@/lib/format";
+
 export default function Home() {
+  const data = getPeriod();
   return (
-    <main style={{ maxWidth: "var(--content-width)", margin: "0 auto", padding: "4rem 1.5rem" }}>
-      <p style={{ margin: 0, color: "var(--colour-muted)" }}>Work in progress</p>
-      <h1 style={{ fontSize: "clamp(2.25rem, 5vw, 3.25rem)", margin: "0.5rem 0 1rem" }}>
-        Access Atlas
-      </h1>
-      <p style={{ fontSize: "1.25rem", maxWidth: "40rem", margin: "0 0 1.5rem" }}>
-        Understanding NHS access, one area at a time.
+    <>
+      <section className="stack" style={{ paddingTop: "1rem" }}>
+        <p className="muted">Work in progress</p>
+        <h1>Understanding NHS access, one area at a time.</h1>
+        <p className="lede">
+          Access Atlas explains published NHS England data on GP practice appointments, starting
+          with Leeds and Bradford. It shows what the figures can and can&apos;t tell you, and never
+          ranks practices or areas.
+        </p>
+      </section>
+
+      <section aria-labelledby="areas" className="stack">
+        <h2 id="areas">Explore an area</h2>
+        <div className="grid">
+          {data.areas.map((area) => (
+            <Link key={area.slug} href={`/explore/${area.slug}`} className="card-link">
+              <strong>{area.name}</strong>
+              <span className="small muted">
+                {area.coverage.practicesExpected} practices ·{" "}
+                {formatInteger(area.coverage.patientsExpected)} registered patients
+              </span>
+            </Link>
+          ))}
+          <Link href="/compare" className="card-link">
+            <strong>Compare areas</strong>
+            <span className="small muted">Available once three months of data are loaded</span>
+          </Link>
+        </div>
+      </section>
+
+      <p className="small muted">
+        Latest data: {formatPeriod(data.period)}. England recorded{" "}
+        {formatInteger(data.england.appointments)} GP practice appointments that month.
       </p>
-      <p style={{ maxWidth: "40rem", margin: 0 }}>
-        An independent project using published NHS England data.{" "}
-        <strong>Not an NHS service.</strong> No figures are shown yet: the data pipeline is still
-        being built.
-      </p>
-    </main>
+    </>
   );
 }

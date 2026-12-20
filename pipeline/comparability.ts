@@ -12,13 +12,6 @@
  */
 import type { NotComparableReason } from "@/lib/data/schemas";
 
-export const REASON_TEXT: Record<NotComparableReason, string> = {
-  "student-list":
-    "Most patients are students. Many register before they arrive or stay registered after they leave, so the registered list overstates who uses the practice, especially at the start and end of term.",
-  "small-list":
-    "Fewer than 1,000 registered patients, so a small change in appointments moves the rate a lot.",
-};
-
 /** Below this many registered patients, a practice's rate is flagged as not comparable. */
 export const SMALL_LIST_THRESHOLD = 1_000;
 
