@@ -144,7 +144,7 @@ England's per-1,000 figure is 34,134,084 ÷ 63,119,653 × 1,000.
 
 **Leeds varies widely between practices.** The lowest rates are 196 and 202 per 1,000, at two large practices (38,133 and 22,083 patients). The highest is 1,001. In Bradford the range is 421 to 1,106.
 
-Very low figures like these are more likely to mean incomplete recording than a real difference in access. The spec already says not to rank practices. These outliers suggest also showing the **spread** across practices, not just the area total, and adding a methodology note explaining what a very low figure can mean.
+The lowest, B86110, is **Leeds Student Medical Practice**. A student list in September includes many people who have registered but not yet arrived, or who have left. So a very low figure can come from the denominator (who is on the list) as well as from recording, and neither means poor access. The spec already says not to rank practices. These outliers suggest also showing the **spread** across practices, not just the area total, and adding a methodology note explaining what a very low figure can mean.
 
 ## Decisions for the pipeline
 

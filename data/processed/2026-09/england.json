@@ -1,0 +1,44 @@
+{
+  "appointments": 34134084,
+  "intervals": {
+    "Same Day": 15358891,
+    "1 Day": 2489596,
+    "2 to 7 Days": 5609935,
+    "8 to 14 Days": 4106560,
+    "15 to 21 Days": 2574514,
+    "22 to 28 Days": 1833734,
+    "More than 28 Days": 2134073,
+    "Unknown / Data Issue": 26781
+  },
+  "modes": {
+    "Face-to-Face": 20460059,
+    "Telephone": 8189198,
+    "Video Conference/Online": 4237711,
+    "Home Visit": 395426,
+    "Unknown": 851690
+  },
+  "statuses": {
+    "Attended": 30513904,
+    "DNA": 1439040,
+    "Unknown": 2181140
+  },
+  "hcpTypes": {
+    "GP": 15423696,
+    "Other Practice staff": 17852112,
+    "Unknown": 858276
+  },
+  "name": "England",
+  "description": "All GP practices in England that report appointment data.",
+  "reportingPeriod": "2026-09",
+  "appointmentsIncluded": 34134084,
+  "registeredPatientsIncluded": 63042756,
+  "appointmentsPer1000": 541.4433975570485,
+  "coverage": {
+    "practicesExpected": 6128,
+    "practicesIncluded": 6100,
+    "practiceCoverage": 0.9954308093994778,
+    "patientsExpected": 63119653,
+    "patientsIncluded": 63042756,
+    "patientCoverage": 0.9987817265091745
+  }
+}

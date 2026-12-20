@@ -1,0 +1,4 @@
+APPOINTMENT_MONTH,APPT_STATUS,HCP_TYPE,APPT_MODE,SERVICE_SETTING,CONTEXT_TYPE,NATIONAL_CATEGORY,APPOINTMENTS
+AUG2026,Attended,GP,Face-to-Face,General Practice,Care Related Encounter,Planned Clinics,999
+SEP2026,Attended,GP,Face-to-Face,General Practice,Care Related Encounter,Planned Clinics,200
+SEP2026,DNA,GP,Telephone,General Practice,Care Related Encounter,Clinical Triage,5
