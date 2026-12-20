@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { STEADY } from "@/lib/data/questions";
 import { getManifest, getPeriod } from "@/lib/data/load";
 import { formatDate, formatInteger, formatPeriod, formatRate } from "@/lib/format";
 import { SMALL_LIST_THRESHOLD, STUDENT_PRACTICES } from "@/pipeline/comparability";
@@ -190,6 +191,23 @@ export default function MethodologyPage() {
           &ldquo;Our reading&rdquo;. Readings describe how a practice seems to work, never how good
           it is, and they&apos;re interpretations of published figures, not NHS advice. Practices
           that aren&apos;t comparable get no readings.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>Practices nearby, and changes over a year</h2>
+        <p>
+          &ldquo;Practices nearby&rdquo; are those with a postcode in the same postcode district,
+          such as LS6. Where there are fewer than three, we use the practice&apos;s primary care
+          network instead. They&apos;re listed by name, never ranked. Being nearby doesn&apos;t mean
+          a practice covers your address or is taking new patients.
+        </p>
+        <p>
+          &ldquo;Has it changed in the last year?&rdquo; compares the latest month with the same
+          month a year earlier, so the time of year doesn&apos;t distort it. Changes in appointments
+          per patient smaller than {Math.round(STEADY * 100)}% either way are described as about the
+          same. A change can come from how a practice records appointments, not only how many it
+          offers.
         </p>
       </section>
 
