@@ -122,7 +122,7 @@ export default async function Page({ params }: PageProps<"/explore/[area]">) {
           {lists.map((l) => (
             <section key={l.measure} aria-labelledby={`pref-${l.measure}`} className="pref">
               <div className="pref__head">
-                <h3 id={`pref-${l.measure}`}>{l.want}</h3>
+                <h3 id={`pref-${l.measure}`}>{l.title}</h3>
                 <p className="small muted">Share of appointments {l.what}</p>
               </div>
               <ol>
@@ -141,7 +141,7 @@ export default async function Page({ params }: PageProps<"/explore/[area]">) {
               <Link
                 href={`/explore/${area.slug}/${l.slug}`}
                 className="pref__more"
-                aria-label={`See all ${l.total} practices: ${l.want.toLowerCase()}`}
+                aria-label={`See all ${l.total} practices: ${l.title}`}
               >
                 See all {l.total} practices →
               </Link>

@@ -33,7 +33,7 @@ export async function generateMetadata(
   const pref = getPreference(prefSlug);
   if (!data || !pref) return {};
   return {
-    title: `${pref.want} · ${data.area.name}`,
+    title: `${pref.title} · ${data.area.name}`,
     description: `${data.area.name} GP practices by share of appointments ${pref.what}, from published NHS England data.`,
   };
 }
@@ -63,9 +63,9 @@ export default async function Page({ params }: PageProps<"/explore/[area]/[prefe
       <section className="stack">
         <p className="breadcrumb">
           <Link href="/">Overview</Link> › <Link href={`/explore/${area.slug}`}>{area.name}</Link> ›{" "}
-          {pref.want}
+          {pref.title}
         </p>
-        <h1>{pref.want}</h1>
+        <h1>{pref.title}</h1>
         <p className="lede">
           {area.name} practices by share of appointments {pref.what}, {period}.
         </p>
@@ -88,11 +88,11 @@ export default async function Page({ params }: PageProps<"/explore/[area]/[prefe
       </section>
 
       <nav aria-labelledby="also" className="stack">
-        <h2 id="also">Other things that might matter to you</h2>
+        <h2 id="also">Other ways to compare practices</h2>
         <ul className="pref-links">
           {PREFERENCES.filter((p) => p.slug !== pref.slug).map((p) => (
             <li key={p.slug}>
-              <Link href={`/explore/${area.slug}/${p.slug}`}>{p.want}</Link>
+              <Link href={`/explore/${area.slug}/${p.slug}`}>{p.title}</Link>
             </li>
           ))}
           <li>

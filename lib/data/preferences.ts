@@ -16,7 +16,8 @@ export const LIST_LENGTH = 5;
 export interface Preference {
   slug: string;
   measure: ShareMeasure;
-  want: string;
+  /** The list and page title, such as "Same-day appointments". */
+  title: string;
   what: string;
   /** What the measure means for a patient, and its limits. */
   explain: string;
@@ -26,30 +27,30 @@ export const PREFERENCES: Preference[] = [
   {
     slug: "same-day",
     measure: "sameDay",
-    want: "To get a same-day appointment",
+    title: "Same-day appointments",
     what: "that were same-day",
     explain: `Practices with a high share give many same-day appointments. If you need to be seen, contacting them early in the day may matter more than booking ahead. ${SAME_DAY_NOTE}`,
   },
   {
-    slug: "plan-ahead",
+    slug: "booked-ahead",
     measure: "bookedAhead",
-    want: "To plan ahead",
+    title: "Appointments booked ahead",
     what: "booked a week or more ahead",
     explain:
       "Practices with a high share book more appointments in advance, such as reviews, follow-ups and planned care. They may suit people who like to plan, and it may be harder to get a same-day appointment.",
   },
   {
-    slug: "see-a-gp",
+    slug: "with-a-gp",
     measure: "gp",
-    want: "To see a GP",
+    title: "Appointments with a GP",
     what: "with a GP",
     explain:
       "Practices with a high share give more of their appointments with a GP. Elsewhere, more are with nurses, pharmacists and other professionals, who are often the right person for the problem.",
   },
   {
-    slug: "in-person",
+    slug: "face-to-face",
     measure: "faceToFace",
-    want: "To be seen in person",
+    title: "Face-to-face appointments",
     what: "face to face",
     explain:
       "Practices with a high share see more patients in person. Elsewhere, more appointments are by phone, video or online.",
