@@ -775,8 +775,14 @@ a:hover {
 
 /* Homepage: centred text and search on a light grey-blue background */
 
+/* A faint light glow behind the heading, fading into grey-blue. Muted text
+   stays above 4.5:1 at the darkest point (#e3ebf3). */
 body:has(.home) {
-  background: #e8eef4;
+  background-color: #e8eef4;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 50% 0%, #f6f9fc 0%, rgb(246 249 252 / 0%) 100%),
+    linear-gradient(180deg, #edf2f7 0%, #e3ebf3 100%);
+  background-attachment: fixed;
 }
 
 .home {
@@ -801,12 +807,6 @@ body:has(.home) {
   font-size: 1.2rem;
   color: var(--colour-muted);
   margin-bottom: 0.75rem;
-}
-
-.home__note {
-  max-width: 34rem;
-  font-size: 0.9rem;
-  color: var(--colour-muted);
 }
 
 /* Practice pages: questions */
@@ -1224,4 +1224,36 @@ body:has(.home) {
   .share-badge {
     border: 1px solid CanvasText;
   }
+}
+
+/* Homepage: no navigation; logo centred above the heading */
+
+body:has(.home) .site-header {
+  display: none;
+}
+
+.home__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--colour-primary-dark);
+  margin-bottom: 0.5rem;
+}
+
+.home__brand svg {
+  color: var(--colour-primary);
+}
+
+.home__notice {
+  margin-top: 1.5rem;
+  padding: 0.5rem 1.1rem;
+  border-radius: 1.25rem;
+  background: var(--colour-surface);
+  border: 1px solid var(--colour-border-strong);
+  font-size: 0.875rem;
+  color: var(--colour-text);
+  max-width: 40rem;
 }

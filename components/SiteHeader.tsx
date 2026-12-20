@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Logo } from "./Logo";
 import { NavLink } from "./NavLink";
 
 export function SiteHeader({ areas }: { areas: { slug: string; name: string }[] }) {
@@ -9,18 +10,7 @@ export function SiteHeader({ areas }: { areas: { slug: string; name: string }[] 
       </a>
       <div className="container site-header__bar">
         <Link href="/" className="brand">
-          <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
-            <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" strokeWidth="2.5" />
-            <path
-              d="M8 18 L12 12 L16 15 L20 9"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-          <span>Access Atlas</span>
+          <Logo />
         </Link>
         <nav aria-label="Main">
           <ul className="nav-list">

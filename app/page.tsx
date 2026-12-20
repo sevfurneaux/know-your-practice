@@ -1,12 +1,9 @@
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { PracticeSearch } from "@/components/PracticeSearch";
-import { getManifest, getPeriod, getSearchIndex } from "@/lib/data/load";
-import { formatPeriod } from "@/lib/format";
+import { getPeriod, getSearchIndex } from "@/lib/data/load";
 
 export default function Home() {
-  const { periods } = getManifest();
-  const first = formatPeriod(periods[0]);
-  const last = formatPeriod(periods[periods.length - 1]);
   const { areas: areaMetrics, practices } = getPeriod();
   const areas = areaMetrics.map((a) => ({
     slug: a.slug,
@@ -16,6 +13,9 @@ export default function Home() {
 
   return (
     <div className="home">
+      <p className="home__brand">
+        <Logo size={40} />
+      </p>
       <h1>Same city, very different GP practices.</h1>
       <p className="home__lede">
         Your practice matters more than your postcode. Find yours to see how it books, staffs and
@@ -35,9 +35,9 @@ export default function Home() {
           ))}
         </ul>
       </nav>
-      <p className="home__note">
-        Leeds and Bradford District and Craven, {first} to {last}. Built from NHS England&apos;s
-        published data. Not an NHS service.
+      <p className="home__notice">
+        An independent project using published NHS England data.{" "}
+        <strong>Not an NHS service.</strong>
       </p>
     </div>
   );
