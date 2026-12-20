@@ -1055,20 +1055,37 @@ a:hover {
   text-decoration: underline;
 }
 
+/* Light grey with dark teal text: #0f4e63 on #eef1f4 is 8.2:1, and on
+   #dfe6ec (hover) 7.4:1. */
 .pref__more {
   margin-top: auto;
   align-self: flex-start;
-  padding: 0.5rem 1rem;
-  border: 1px solid var(--colour-border-strong);
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid transparent;
   border-radius: 999px;
+  background: #eef1f4;
+  color: var(--colour-primary-dark);
   font-weight: 600;
   text-decoration: none;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
 }
 
 .pref__more:hover,
 .pref__more:focus-visible {
-  border-color: var(--colour-primary);
-  background: var(--colour-primary-soft);
+  border-color: var(--colour-border-strong);
+  background: #dfe6ec;
+  color: var(--colour-primary-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pref__more {
+    transition: none;
+  }
 }
 
 .practice-table th[scope="row"] {
