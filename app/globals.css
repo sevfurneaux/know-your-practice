@@ -694,3 +694,116 @@ a:hover {
   font-weight: 700;
   line-height: 1.2;
 }
+
+.readings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.readings li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--colour-border-strong);
+  max-width: 50rem;
+}
+
+.reading {
+  background: var(--colour-warning-soft);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+}
+
+/* Practice search */
+
+.search {
+  background: var(--colour-surface);
+  border: 2px solid var(--colour-primary);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 46rem;
+}
+
+.search__label {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+.search__input {
+  height: 3rem;
+  width: 100%;
+  border: 2px solid var(--colour-text);
+  border-radius: 8px;
+  padding: 0 0.9rem;
+  font: inherit;
+  font-size: 1.1rem;
+}
+
+.search__results {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--colour-border);
+}
+
+.search__result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  padding: 0.75rem 0.25rem;
+  border-bottom: 1px solid var(--colour-border);
+  text-decoration: none;
+  color: var(--colour-text);
+}
+
+.search__result:hover .search__name,
+.search__result:focus-visible .search__name {
+  text-decoration: underline;
+}
+
+.search__name {
+  font-weight: 600;
+  color: var(--colour-primary);
+}
+
+.missed {
+  border-left: 4px solid var(--colour-secondary);
+  max-width: 46rem;
+}
+
+@media (max-width: 40rem) {
+  .site-header__bar {
+    padding-top: 0.75rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .site-header nav {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .nav-list {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
+
+  .nav-link {
+    padding: 0.55rem 0.7rem;
+  }
+
+  .page {
+    padding-top: 1.25rem;
+    gap: 1.5rem;
+  }
+}

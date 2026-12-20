@@ -17,6 +17,8 @@ import {
   PeriodManifest,
   PracticeMetrics,
 } from "./schemas";
+import type { SearchEntry } from "./search";
+import { practiceName } from "@/lib/format";
 
 const ROOT = path.join(process.cwd(), "data", "processed");
 
@@ -133,4 +135,24 @@ export function getPracticeHistory(odsCode: string) {
     inLatestPeriod: latestSeen.period === latestPeriod,
     latestPeriod,
   };
+}
+
+/** Search index: every practice in any loaded month, with its most recent details. */
+export function getSearchIndex(): SearchEntry[] {
+  const months = getTimeline();
+  const latestPeriod = months[months.length - 1].period;
+  const latest = new Map<string, { practice: PracticeMetrics; areaName: string; period: string }>();
+  for (const m of months) {
+    for (const p of m.practices) {
+      const areaName = m.areas.find((a) => a.slug === p.area)?.name ?? p.area;
+      latest.set(p.odsCode, { practice: p, areaName, period: m.period });
+    }
+  }
+  return [...latest.values()].map(({ practice, areaName, period }) => ({
+    odsCode: practice.odsCode,
+    name: practiceName(practice.name),
+    postcode: practice.postcode,
+    areaName,
+    current: period === latestPeriod,
+  }));
 }

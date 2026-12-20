@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { Callout, MetricCard } from "@/components/Callout";
+import { PracticeSearch } from "@/components/PracticeSearch";
 import { SourceNote } from "@/components/SourceNote";
 import { practiceShareRange, shareOf, type ShareMeasure } from "@/lib/data/describe";
-import { canCompare, getManifest, getPeriod } from "@/lib/data/load";
+import { canCompare, getManifest, getPeriod, getSearchIndex, getTimeline } from "@/lib/data/load";
 import { formatInteger, formatPercent, formatPeriod, formatRate } from "@/lib/format";
 
 const STANDOUTS: { key: ShareMeasure; what: string }[] = [
@@ -21,6 +22,12 @@ export default function Home() {
   const period = formatPeriod(data.period);
   const { england } = data;
   const months = manifest.periods.length;
+  const timeline = getTimeline();
+  const missedLatest = data.areas.reduce((sum, a) => sum + a.statuses.DNA, 0);
+  const missedAll = timeline.reduce(
+    (sum, m) => sum + m.areas.reduce((s, a) => s + a.statuses.DNA, 0),
+    0,
+  );
 
   return (
     <>
@@ -28,12 +35,13 @@ export default function Home() {
         <p className="muted">Understanding NHS access, one area at a time</p>
         <h1>Same city, very different GP practices.</h1>
         <p className="lede">
-          Access Atlas explains NHS England&apos;s published data on GP practice appointments in
-          Leeds and Bradford. Practices in the same area work in very different ways, and an area
-          average hides that. The site shows the differences, and what the figures can and
-          can&apos;t tell you. It never ranks practices or areas.
+          <strong>Your practice matters more than your postcode.</strong> Practices in the same area
+          book, staff and see patients in very different ways, and an area average hides that. Find
+          yours to see how it works, using NHS England&apos;s published data.
         </p>
       </section>
+
+      <PracticeSearch index={getSearchIndex()} />
 
       <Callout tone="context" title="Read this first">
         <p>
@@ -77,6 +85,19 @@ export default function Home() {
         </div>
         <p className="small muted">
           Leaves out practices that aren&apos;t comparable, such as student practices.
+        </p>
+      </section>
+
+      <section aria-labelledby="missed" className="panel missed">
+        <h2 id="missed">If you can&apos;t make it, cancel</h2>
+        <p>
+          In {period}, <strong className="num">{formatInteger(missedLatest)}</strong> GP practice
+          appointments in Leeds and Bradford District and Craven were missed. Over the last {months}{" "}
+          months, that&apos;s <strong className="num">{formatInteger(missedAll)}</strong>.
+        </p>
+        <p className="muted">
+          Each one could have gone to someone else. If you can&apos;t make an appointment, let your
+          practice know, by phone, online or through the NHS App.
         </p>
       </section>
 

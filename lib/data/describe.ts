@@ -98,18 +98,20 @@ export function describePosition(
   return `${formatRate(rate)} per 1,000 is within the middle half of ${areaName} practices (${range}).`;
 }
 
-export type ShareMeasure = "gp" | "sameDay" | "faceToFace" | "missed";
+export type ShareMeasure = "gp" | "sameDay" | "bookedAhead" | "faceToFace" | "missed";
 
+/** Each measure's count, as a share of the same total. "Booked ahead" is 8 or more days. */
 export function shareOf(b: AppointmentBreakdown, measure: ShareMeasure): number | null {
   if (b.appointments === 0) return null;
-  const count =
-    measure === "gp"
-      ? b.hcpTypes.GP
-      : measure === "sameDay"
-        ? b.intervals["Same Day"]
-        : measure === "faceToFace"
-          ? b.modes["Face-to-Face"]
-          : b.statuses.DNA;
+  const i = b.intervals;
+  const count = {
+    gp: () => b.hcpTypes.GP,
+    sameDay: () => i["Same Day"],
+    bookedAhead: () =>
+      i["8 to 14 Days"] + i["15 to 21 Days"] + i["22 to 28 Days"] + i["More than 28 Days"],
+    faceToFace: () => b.modes["Face-to-Face"],
+    missed: () => b.statuses.DNA,
+  }[measure]();
   return count / b.appointments;
 }
 

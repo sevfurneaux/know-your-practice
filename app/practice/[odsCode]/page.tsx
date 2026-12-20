@@ -9,6 +9,7 @@ import { TrendChart } from "@/components/TrendChart";
 import { describePosition, shareOf, type ShareMeasure } from "@/lib/data/describe";
 import { CONTEXT_NOTE, REASON_LABELS } from "@/lib/data/labels";
 import { getAllPracticeCodes, getPeriod, getPracticeHistory } from "@/lib/data/load";
+import { practiceReadings } from "@/lib/data/reading";
 import {
   formatDate,
   formatInteger,
@@ -43,6 +44,7 @@ export async function generateMetadata(props: PageProps<"/practice/[odsCode]">):
 const MEASURES: { key: ShareMeasure; label: string }[] = [
   { key: "gp", label: "With a GP" },
   { key: "sameDay", label: "On the day of booking" },
+  { key: "bookedAhead", label: "Booked a week or more ahead" },
   { key: "faceToFace", label: "Face to face" },
   { key: "missed", label: "Missed (patient didn't attend)" },
 ];
@@ -70,6 +72,7 @@ export default async function Page({ params }: PageProps<"/practice/[odsCode]">)
     comparable,
   );
   const monthsPresent = history.filter((h) => h.practice).length;
+  const readings = practiceReadings(practice, areaPractices, area.name);
 
   const dots = areaPractices
     .filter((p) => p.appointmentsPer1000 !== null)
@@ -156,6 +159,40 @@ export default async function Page({ params }: PageProps<"/practice/[odsCode]">)
           }
         />
       </section>
+
+      {readings && (
+        <section aria-labelledby="standout" className="panel">
+          <div className="stack" style={{ gap: "0.4rem" }}>
+            <h2 id="standout">What stands out</h2>
+            <p className="muted small">
+              Compared with comparable {area.name} practices in {period}.
+            </p>
+          </div>
+          {readings.length === 0 ? (
+            <p>
+              On booking time, who you see, face-to-face appointments and missed appointments, this
+              practice is within the middle half of {area.name} practices.
+            </p>
+          ) : (
+            <ul className="readings">
+              {readings.map((r) => (
+                <li key={r.measure}>
+                  <p>{r.fact}</p>
+                  {r.meaning && (
+                    <p className="reading">
+                      <strong>Our reading:</strong> {r.meaning}
+                    </p>
+                  )}
+                </li>
+              ))}
+            </ul>
+          )}
+          <p className="small muted">
+            Our readings are interpretations of the published figures, not NHS advice. They describe
+            how the practice seems to work, not how good it is.
+          </p>
+        </section>
+      )}
 
       <Callout tone="context" title="Read this first">
         <p>

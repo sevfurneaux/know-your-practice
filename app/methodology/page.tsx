@@ -178,6 +178,22 @@ export default function MethodologyPage() {
       </section>
 
       <section className="stack">
+        <h2>Our readings</h2>
+        <p>
+          Practice pages have a &ldquo;What stands out&rdquo; section. A measure appears there only
+          when the practice is outside the middle half of comparable practices in its own area that
+          month: on the day of booking, booked a week or more ahead, with a GP, face to face, or
+          missed. &ldquo;More than at three in four practices&rdquo; means above the upper quartile.
+        </p>
+        <p>
+          Where it helps, we add a short reading of what that might mean for a patient, labelled
+          &ldquo;Our reading&rdquo;. Readings describe how a practice seems to work, never how good
+          it is, and they&apos;re interpretations of published figures, not NHS advice. Practices
+          that aren&apos;t comparable get no readings.
+        </p>
+      </section>
+
+      <section className="stack">
         <h2>Why there&apos;s no score or ranking</h2>
         <p>
           More recorded appointments can mean more need, an older population, more long-term
