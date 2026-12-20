@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LIST_LENGTH, POOLED_MONTHS } from "@/lib/data/preferences";
 import { STEADY } from "@/lib/data/questions";
 import { getManifest, getPeriod } from "@/lib/data/load";
 import { formatDate, formatInteger, formatPeriod, formatRate } from "@/lib/format";
@@ -191,6 +192,21 @@ export default function MethodologyPage() {
           &ldquo;Our reading&rdquo;. Readings describe how a practice seems to work, never how good
           it is, and they&apos;re interpretations of published figures, not NHS advice. Practices
           that aren&apos;t comparable get no readings.
+        </p>
+      </section>
+
+      <section className="stack">
+        <h2>Finding a practice that suits you</h2>
+        <p>
+          Area pages list the {LIST_LENGTH} practices with the highest share of appointments for
+          each of four preferences: on the day of booking, booked a week or more ahead, with a GP,
+          and face to face. Shares are pooled over the last {POOLED_MONTHS} months, adding up each
+          practice&apos;s appointments, so one unusual month doesn&apos;t put a practice on a list.
+        </p>
+        <p>
+          Only practices that are comparable and have appointments in all {POOLED_MONTHS} months are
+          listed. Ties are broken by name. The lists match practices to what a patient wants. They
+          don&apos;t rank practices overall, and a practice that isn&apos;t listed isn&apos;t worse.
         </p>
       </section>
 

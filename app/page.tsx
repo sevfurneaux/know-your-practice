@@ -1,11 +1,18 @@
+import Link from "next/link";
 import { PracticeSearch } from "@/components/PracticeSearch";
-import { getManifest, getSearchIndex } from "@/lib/data/load";
+import { getManifest, getPeriod, getSearchIndex } from "@/lib/data/load";
 import { formatPeriod } from "@/lib/format";
 
 export default function Home() {
   const { periods } = getManifest();
   const first = formatPeriod(periods[0]);
   const last = formatPeriod(periods[periods.length - 1]);
+  const { areas: areaMetrics, practices } = getPeriod();
+  const areas = areaMetrics.map((a) => ({
+    slug: a.slug,
+    name: a.name,
+    practices: practices.filter((p) => p.area === a.slug).length,
+  }));
 
   return (
     <div className="home">
@@ -15,15 +22,19 @@ export default function Home() {
         sees patients.
       </p>
       <PracticeSearch index={getSearchIndex()} />
-      <div className="home__questions">
-        <p>For each practice, we answer:</p>
+      <nav aria-label="Browse by area" className="home__areas">
+        <p>Or browse every practice in an area:</p>
         <ul>
-          <li>How do I get an appointment here?</li>
-          <li>Can I get an appointment when I need one?</li>
-          <li>Has it changed in the last year?</li>
-          <li>How does it compare with practices nearby?</li>
+          {areas.map((a) => (
+            <li key={a.slug}>
+              <Link href={`/explore/${a.slug}`} className="home__area">
+                {a.name}
+                <span className="small">{a.practices} practices</span>
+              </Link>
+            </li>
+          ))}
         </ul>
-      </div>
+      </nav>
       <p className="home__note">
         Leeds and Bradford District and Craven, {first} to {last}. Built from NHS England&apos;s
         published data. Not an NHS service.

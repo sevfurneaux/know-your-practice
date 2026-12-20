@@ -897,33 +897,6 @@ body:has(.home) {
   gap: 0.35rem;
 }
 
-.home__questions {
-  width: 100%;
-  max-width: 40rem;
-  text-align: left;
-  color: var(--colour-muted);
-}
-
-.home__questions p {
-  font-weight: 600;
-  color: var(--colour-text);
-  margin-bottom: 0.4rem;
-}
-
-.home__questions ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
-  gap: 0.4rem 1.5rem;
-}
-
-.home__questions li::before {
-  content: "→ ";
-  color: var(--colour-primary);
-}
-
 .expect-card .chip {
   white-space: normal;
 }
@@ -931,4 +904,122 @@ body:has(.home) {
 .expect-card .chip {
   border-radius: 8px;
   align-self: flex-start;
+}
+
+.home__areas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--colour-muted);
+}
+
+.home__areas ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home__area {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  padding: 0.65rem 1.1rem;
+  border: 2px solid var(--colour-primary);
+  border-radius: 999px;
+  background: var(--colour-surface);
+  color: var(--colour-primary-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home__area span {
+  font-weight: 400;
+  color: var(--colour-muted);
+}
+
+.home__area:hover {
+  background: var(--colour-primary-soft);
+}
+
+@media (max-width: 40rem) {
+  .home__areas ul,
+  .home__areas li {
+    width: 100%;
+  }
+
+  .home__areas ul {
+    flex-direction: column;
+  }
+
+  .home__area {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
+    border-radius: 14px;
+  }
+}
+
+/* Area pages: practices matched to preferences */
+
+.prefs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+.pref {
+  background: var(--colour-surface);
+  border: 1px solid var(--colour-border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.pref h3 {
+  font-size: 1.1rem;
+}
+
+.pref ol {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: pref;
+}
+
+.pref li {
+  counter-increment: pref;
+  display: grid;
+  grid-template-columns: 1.4rem 1fr auto;
+  gap: 0.5rem;
+  align-items: baseline;
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--colour-border);
+}
+
+.pref li::before {
+  content: counter(pref);
+  color: var(--colour-muted);
+  font-size: 0.85rem;
+}
+
+.pref li .num {
+  font-weight: 600;
+}
+
+.practice-table th[scope="row"] {
+  min-width: 15rem;
+}
+
+.practice-table th[scope="row"] .chip {
+  margin-top: 0.3rem;
+  white-space: normal;
 }

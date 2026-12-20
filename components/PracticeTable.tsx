@@ -10,20 +10,31 @@ export interface PracticeRow {
   patients: number | null;
   appointments: number;
   rate: number | null;
+  /** Shares pooled over recent months; null when there were no appointments. */
+  sameDay: number | null;
+  bookedAhead: number | null;
+  gp: number | null;
+  faceToFace: number | null;
   status: "complete" | "no-patient-count" | "no-appointment-data";
   /** Short reasons, e.g. "student list". Empty when comparable. */
   notComparable: string[];
 }
 
-type Key = "name" | "patients" | "appointments" | "rate";
+type Key = "name" | "sameDay" | "bookedAhead" | "gp" | "faceToFace" | "rate" | "patients";
 
 const integer = new Intl.NumberFormat("en-GB", { maximumFractionDigits: 0 });
+const percent = new Intl.NumberFormat("en-GB", { style: "percent", maximumFractionDigits: 0 });
+
+const SHARE_KEYS = ["sameDay", "bookedAhead", "gp", "faceToFace"] as const;
 
 const COLUMNS: { key: Key; label: string; numeric: boolean }[] = [
   { key: "name", label: "Practice", numeric: false },
-  { key: "patients", label: "Registered patients", numeric: true },
-  { key: "appointments", label: "Appointments", numeric: true },
+  { key: "sameDay", label: "On the day", numeric: true },
+  { key: "bookedAhead", label: "Booked ahead", numeric: true },
+  { key: "gp", label: "With a GP", numeric: true },
+  { key: "faceToFace", label: "Face to face", numeric: true },
   { key: "rate", label: "Per 1,000 patients", numeric: true },
+  { key: "patients", label: "Patients", numeric: true },
 ];
 
 function Missing() {
@@ -46,7 +57,19 @@ function compare(a: PracticeRow, b: PracticeRow, key: Key): number {
   return av - bv;
 }
 
-export function PracticeTable({ rows, areaName }: { rows: PracticeRow[]; areaName: string }) {
+export function PracticeTable({
+  rows,
+  areaName,
+  sharePeriod,
+  ratePeriod,
+}: {
+  rows: PracticeRow[];
+  areaName: string;
+  /** e.g. "August to October 2026", for the share columns. */
+  sharePeriod: string;
+  /** e.g. "October 2026", for per 1,000 and patients. */
+  ratePeriod: string;
+}) {
   const [sort, setSort] = useState<{ key: Key; direction: "ascending" | "descending" }>({
     key: "name",
     direction: "ascending",
@@ -95,9 +118,10 @@ export function PracticeTable({ rows, areaName }: { rows: PracticeRow[]; areaNam
         Showing {visible.length} of {rows.length} practices.
       </p>
       <div className="table-wrap">
-        <table className="data-table">
+        <table className="data-table practice-table">
           <caption className="visually-hidden">
-            Practices in {areaName}. Select a column heading to sort.
+            Practices in {areaName}. Shares of appointments are for {sharePeriod}; appointments per
+            1,000 patients and patients are for {ratePeriod}. Select a column heading to sort.
           </caption>
           <thead>
             <tr>
@@ -116,7 +140,6 @@ export function PracticeTable({ rows, areaName }: { rows: PracticeRow[]; areaNam
                   </button>
                 </th>
               ))}
-              <th scope="col">Data</th>
             </tr>
           </thead>
           <tbody>
@@ -128,17 +151,22 @@ export function PracticeTable({ rows, areaName }: { rows: PracticeRow[]; areaNam
                     {r.odsCode}
                     {r.postcode ? ` · ${r.postcode}` : ""}
                   </div>
-                </th>
-                <td className="right num">
-                  {r.patients === null ? <Missing /> : integer.format(r.patients)}
-                </td>
-                <td className="right num">
-                  {r.status === "no-appointment-data" ? (
-                    <Missing />
-                  ) : (
-                    integer.format(r.appointments)
+                  {r.notComparable.length > 0 && (
+                    <span className="chip chip--neutral">
+                      Not comparable: {r.notComparable.join(", ")}
+                    </span>
                   )}
-                </td>
+                  {r.status !== "complete" && (
+                    <span className="chip chip--warning">
+                      {r.status === "no-patient-count" ? "No patient count" : "No appointment data"}
+                    </span>
+                  )}
+                </th>
+                {SHARE_KEYS.map((k) => (
+                  <td key={k} className="right num">
+                    {r[k] === null ? <Missing /> : percent.format(r[k])}
+                  </td>
+                ))}
                 <td className="right num">
                   {r.rate === null ? (
                     <Missing />
@@ -153,24 +181,14 @@ export function PracticeTable({ rows, areaName }: { rows: PracticeRow[]; areaNam
                     </>
                   )}
                 </td>
-                <td>
-                  {r.notComparable.length > 0 ? (
-                    <span className="chip chip--neutral">
-                      Not comparable: {r.notComparable.join(", ")}
-                    </span>
-                  ) : r.status === "complete" ? (
-                    <span className="chip chip--ok">Complete</span>
-                  ) : (
-                    <span className="chip chip--warning">
-                      {r.status === "no-patient-count" ? "No patient count" : "No appointment data"}
-                    </span>
-                  )}
+                <td className="right num">
+                  {r.patients === null ? <Missing /> : integer.format(r.patients)}
                 </td>
               </tr>
             ))}
             {visible.length === 0 && (
               <tr>
-                <td colSpan={5}>No practices match “{query}”.</td>
+                <td colSpan={COLUMNS.length}>No practices match “{query}”.</td>
               </tr>
             )}
           </tbody>
