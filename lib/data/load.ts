@@ -87,3 +87,8 @@ export function getArea(slug: string, period?: string) {
 export function canCompare(): boolean {
   return getManifest().periods.length >= MIN_PERIODS_TO_COMPARE;
 }
+
+/** Every loaded month, oldest first, for month-by-month views. */
+export function getTimeline(): PeriodData[] {
+  return [...getManifest().periods].sort().map((period) => getPeriod(period));
+}

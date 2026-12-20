@@ -543,3 +543,82 @@ a:hover {
     display: block;
   }
 }
+
+/* Line charts over months */
+
+.trend {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 0.5rem;
+}
+
+.trend__y {
+  position: relative;
+}
+
+.trend__y span {
+  position: absolute;
+  right: 0;
+  transform: translateY(-50%);
+  white-space: nowrap;
+}
+
+.trend__plot {
+  position: relative;
+  height: clamp(11rem, 30vw, 16rem);
+}
+
+.trend__plot svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.trend__point {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 2px solid var(--colour-surface);
+  transform: translate(-50%, -50%);
+  box-sizing: content-box;
+}
+
+.trend__x {
+  position: relative;
+  height: 1.6rem;
+}
+
+.trend__x span {
+  position: absolute;
+  top: 0.4rem;
+  white-space: nowrap;
+}
+
+.legend-line {
+  display: inline-block;
+  width: 1.4rem;
+  border-top: 3px solid currentColor;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+
+.details-summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--colour-primary);
+}
+
+.grid--trends {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+}
+
+@media (max-width: 40rem) {
+  .trend__x-mid,
+  .trend__point {
+    display: none;
+  }
+}

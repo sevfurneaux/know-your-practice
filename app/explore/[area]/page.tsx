@@ -7,9 +7,11 @@ import { Callout, MetricCard } from "@/components/Callout";
 import { PracticeTable, type PracticeRow } from "@/components/PracticeTable";
 import { SourceNote } from "@/components/SourceNote";
 import { SpreadPlot } from "@/components/SpreadPlot";
+import { TrendChart } from "@/components/TrendChart";
 import { describeNotComparable, describeSpread } from "@/lib/data/describe";
 import { CONTEXT_NOTE, METRIC_DESCRIPTION, REASON_LABELS } from "@/lib/data/labels";
-import { getArea, getPeriod } from "@/lib/data/load";
+import { getArea, getPeriod, getTimeline } from "@/lib/data/load";
+import { areaSeries, describeRange, describeSeason, englandSeries } from "@/lib/data/timeline";
 import { NOT_COMPARABLE_REASONS } from "@/lib/data/schemas";
 import {
   formatDate,
@@ -78,6 +80,10 @@ async function AreaContent({ params }: { params: PageProps<"/explore/[area]">["p
     }));
 
   const spreadSentence = describeSpread(area);
+  const months = getTimeline();
+  const series = areaSeries(months, area.slug);
+  const englandTrend = englandSeries(months);
+  const season = series ? describeSeason(series) : null;
   const notComparableSentence = describeNotComparable(area.practicesNotComparable);
 
   return (
@@ -169,6 +175,53 @@ async function AreaContent({ params }: { params: PageProps<"/explore/[area]">["p
           <p className="small muted">{METRIC_DESCRIPTION}</p>
         </div>
       </section>
+
+      {series && series.points.length > 1 && (
+        <section aria-labelledby="over-time" className="panel">
+          <div className="stack" style={{ gap: "0.4rem" }}>
+            <h2 id="over-time">Month by month</h2>
+            <p className="muted">
+              Appointments per 1,000 registered patients at the median practice,{" "}
+              {describeRange(series)}. The shaded band shows the middle half of comparable
+              practices.
+            </p>
+          </div>
+          <TrendChart
+            series={[
+              {
+                label: area.name,
+                colour: "#176b87",
+                points: series.points.map((p) => ({
+                  period: p.period,
+                  value: p.spread?.median ?? null,
+                  low: p.spread?.lowerQuartile ?? null,
+                  high: p.spread?.upperQuartile ?? null,
+                })),
+              },
+              {
+                label: "England",
+                colour: "#5c6676",
+                dashed: true,
+                points: englandTrend.points.map((p) => ({
+                  period: p.period,
+                  value: p.spread?.median ?? null,
+                })),
+              },
+            ]}
+            periods={englandTrend.points.map((p) => p.period)}
+            format={formatRate}
+            valueLabel="Median practice, appointments per 1,000 registered patients"
+            caption="Line: median practice. Band: middle half of practices."
+            summary={season ?? ""}
+          />
+          {season && (
+            <p style={{ borderTop: "1px solid var(--colour-border)", paddingTop: "1rem" }}>
+              {season} Activity usually rises in autumn, when vaccination clinics run, and dips in
+              holiday months.
+            </p>
+          )}
+        </section>
+      )}
 
       <section className="grid" aria-label="Appointment breakdowns">
         <IntervalBars breakdown={area} />

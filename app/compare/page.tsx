@@ -1,10 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Callout } from "@/components/Callout";
+import { CompareOverTime } from "@/components/CompareOverTime";
 import { CompareView } from "@/components/CompareView";
 import { SourceNote } from "@/components/SourceNote";
 import { CONTEXT_NOTE } from "@/lib/data/labels";
-import { MIN_PERIODS_TO_COMPARE, canCompare, getManifest, getPeriod } from "@/lib/data/load";
+import {
+  MIN_PERIODS_TO_COMPARE,
+  canCompare,
+  getManifest,
+  getPeriod,
+  getTimeline,
+} from "@/lib/data/load";
+import { areaSeries, englandSeries } from "@/lib/data/timeline";
 import { formatPeriod } from "@/lib/format";
 
 export const metadata: Metadata = {
@@ -17,7 +25,10 @@ export default function ComparePage() {
   const data = getPeriod();
   const [a, b] = data.areas;
   const comparison = data.comparisons.find((c) => c.areas[0] === a.slug && c.areas[1] === b.slug);
-  const ready = canCompare() && comparison;
+  const months = getTimeline();
+  const seriesA = areaSeries(months, a.slug);
+  const seriesB = areaSeries(months, b.slug);
+  const ready = canCompare() && comparison && seriesA && seriesB;
 
   return (
     <>
@@ -38,7 +49,15 @@ export default function ComparePage() {
       </Callout>
 
       {ready ? (
-        <CompareView a={a} b={b} comparison={comparison} practices={data.practices} />
+        <>
+          <CompareOverTime
+            a={seriesA}
+            b={seriesB}
+            england={englandSeries(months)}
+            months={months}
+          />
+          <CompareView a={a} b={b} comparison={comparison} practices={data.practices} />
+        </>
       ) : (
         <section
           aria-labelledby="not-yet"

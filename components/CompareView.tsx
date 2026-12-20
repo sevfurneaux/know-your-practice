@@ -1,10 +1,9 @@
 import { describeOverlap, describeSpread } from "@/lib/data/describe";
 import type { AreaComparison, AreaMetrics, PracticeMetrics } from "@/lib/data/schemas";
-import { formatPercent, formatRate } from "@/lib/format";
+import { formatPercent, formatPeriod, formatRate } from "@/lib/format";
 import { Callout } from "./Callout";
+import { AREA_COLOURS } from "./CompareOverTime";
 import { SpreadPlot } from "./SpreadPlot";
-
-const COLOURS = ["#176b87", "#b45a1c"];
 
 function dots(practices: PracticeMetrics[], slug: string) {
   return practices
@@ -17,7 +16,7 @@ function dots(practices: PracticeMetrics[], slug: string) {
     }));
 }
 
-/** The full comparison of two areas, used once enough months are loaded. */
+/** Practice-by-practice comparison of two areas for one month. */
 export function CompareView({
   a,
   b,
@@ -31,53 +30,37 @@ export function CompareView({
 }) {
   const overlap = describeOverlap(comparison, a, b);
   const coverageGap = Math.abs(a.coverage.patientCoverage - b.coverage.patientCoverage);
-  const rows: [string, (m: AreaMetrics) => string, string][] = [
-    [
-      "Took place on the day of booking",
-      (m) => formatPercent(m.intervals["Same Day"] / m.appointments),
-      "Mixes urgent care with routine appointments booked on the day. Not a measure of speed.",
-    ],
-    [
-      "Face to face",
-      (m) => formatPercent(m.modes["Face-to-Face"] / m.appointments),
-      "Practices record online consultations differently.",
-    ],
-    [
-      "With a GP",
-      (m) => formatPercent(m.hcpTypes.GP / m.appointments),
-      "The rest are with nurses, pharmacists and other practice staff.",
-    ],
-    [
-      "Patient coverage",
-      (m) => formatPercent(m.coverage.patientCoverage),
-      "Share of registered patients at included practices.",
-    ],
-  ];
+  const period = formatPeriod(comparison.reportingPeriod);
 
   return (
     <>
       {coverageGap > 0.05 && (
         <Callout tone="warning" title="Coverage differs">
           <p>
-            Patient coverage is {formatPercent(a.coverage.patientCoverage)} in {a.name} and{" "}
-            {formatPercent(b.coverage.patientCoverage)} in {b.name}, so compare with care.
+            Patient coverage in {period} is {formatPercent(a.coverage.patientCoverage)} in {a.name}{" "}
+            and {formatPercent(b.coverage.patientCoverage)} in {b.name}, so compare with care.
           </p>
         </Callout>
       )}
 
-      <section aria-labelledby="ranges" className="panel">
-        <h2 id="ranges">How practices compare</h2>
+      <section aria-labelledby="latest" className="panel">
+        <div className="stack" style={{ gap: "0.4rem" }}>
+          <h2 id="latest">Practice by practice, {period}</h2>
+          <p className="muted">
+            Appointments per 1,000 registered patients at each practice in the latest month.
+          </p>
+        </div>
         <SpreadPlot
           rows={[
             {
               label: a.name,
-              colour: COLOURS[0],
+              colour: AREA_COLOURS[0],
               spread: a.practiceSpread,
               practices: dots(practices, a.slug),
             },
             {
               label: b.name,
-              colour: COLOURS[1],
+              colour: AREA_COLOURS[1],
               spread: b.practiceSpread,
               practices: dots(practices, b.slug),
             },
@@ -96,36 +79,6 @@ export function CompareView({
             Across all practices, the area figures are {formatRate(a.appointmentsPer1000)} per 1,000
             for {a.name} and {formatRate(b.appointmentsPer1000)} for {b.name}.
           </p>
-        </div>
-      </section>
-
-      <section aria-labelledby="other" className="stack">
-        <h2 id="other">Other measures</h2>
-        <div className="table-wrap">
-          <table className="data-table">
-            <thead>
-              <tr>
-                <th scope="col">Measure</th>
-                <th scope="col" className="right">
-                  {a.name}
-                </th>
-                <th scope="col" className="right">
-                  {b.name}
-                </th>
-                <th scope="col">Read with</th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map(([label, value, note]) => (
-                <tr key={label}>
-                  <th scope="row">{label}</th>
-                  <td className="right num">{value(a)}</td>
-                  <td className="right num">{value(b)}</td>
-                  <td className="small muted">{note}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
         </div>
       </section>
     </>
