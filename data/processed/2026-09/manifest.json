@@ -1,8 +1,8 @@
 {
   "reportingPeriod": "2026-09",
   "patientSnapshotDate": "2026-09-01",
-  "builtAt": "2026-12-20T08:49:15.252Z",
-  "pipelineSeconds": 9,
+  "builtAt": "2026-12-20T09:01:41.207Z",
+  "pipelineSeconds": 6.3,
   "sources": [
     {
       "id": "appointments",
@@ -129,6 +129,11 @@
       "detail": "0 duplicate(s)"
     },
     {
+      "name": "Hand-maintained student practice list is up to date",
+      "passed": true,
+      "detail": "All listed practices found, none missing"
+    },
+    {
       "name": "Every breakdown sums to the appointment total",
       "passed": true,
       "detail": "Intervals, modes, statuses and staff types"
@@ -138,6 +143,7 @@
     "england.json",
     "areas.json",
     "practices.json",
-    "matching-report.json"
+    "matching-report.json",
+    "comparisons.json"
   ]
 }

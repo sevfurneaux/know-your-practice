@@ -7,6 +7,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { z } from "zod";
 import {
+  AreaComparison,
   AreaMetrics,
   EnglandMetrics,
   MatchingReport,
@@ -23,6 +24,7 @@ const areas = load("areas.json", z.array(AreaMetrics));
 const practices = load("practices.json", z.array(PracticeMetrics));
 const matching = load("matching-report.json", MatchingReport);
 const manifest = load("manifest.json", PeriodManifest);
+const comparisons = load("comparisons.json", z.array(AreaComparison));
 
 describe("September 2026 processed data", () => {
   it("matches NHS England's published national total", () => {
@@ -52,6 +54,30 @@ describe("September 2026 processed data", () => {
     ]).toEqual(["36J", 494_344, 661_514]);
     expect(Math.round(leeds.appointmentsPer1000!)).toBe(518);
     expect(Math.round(bradford.appointmentsPer1000!)).toBe(747);
+  });
+
+  it("flags the two student practices and leaves them out of the spread", () => {
+    const flagged = practices.filter((p) => p.notComparable.length).map((p) => p.odsCode);
+    expect(flagged.sort()).toEqual(["B83051", "B86110"]);
+    const [leeds, bradford] = areas;
+    expect([leeds.practicesNotComparable, leeds.practiceSpread!.practices]).toEqual([1, 83]);
+    expect([bradford.practicesNotComparable, bradford.practiceSpread!.practices]).toEqual([1, 54]);
+    expect(Math.round(leeds.practiceSpread!.min)).toBe(202);
+  });
+
+  it("describes the overlap between Leeds and Bradford from the data", () => {
+    expect(comparisons).toEqual([
+      {
+        reportingPeriod: "2026-09",
+        areas: ["leeds", "bradford-district-and-craven"],
+        fullRangesOverlap: true,
+        middleHalvesOverlap: false,
+        aboveOtherMedian: [
+          { area: "leeds", practices: 12, of: 83 },
+          { area: "bradford-district-and-craven", practices: 49, of: 54 },
+        ],
+      },
+    ]);
   });
 
   it("lists every practice in both areas", () => {

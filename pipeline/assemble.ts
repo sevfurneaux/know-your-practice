@@ -3,13 +3,22 @@
  * ODS code and builds the output records. Pure functions, no I/O.
  */
 import type {
+  AreaComparison,
   AreaMetrics,
   EnglandMetrics,
   MatchingReport,
+  NotComparableReason,
   PracticeMetrics,
 } from "@/lib/data/schemas";
+import { notComparableReasons } from "./comparability";
 import { addBreakdown, coverage, emptyBreakdown, per1000, spread } from "./metrics";
 import type { AppointmentPractice, RegisteredPractice } from "./read";
+
+/** Decides whether a practice's rate is comparable. Swappable in tests. */
+export type Classify = (
+  odsCode: string,
+  registeredPatients: number | null,
+) => NotComparableReason[];
 
 export interface AreaDefinition {
   slug: string;
@@ -65,6 +74,7 @@ export function buildPractices(
   appointments: Map<string, AppointmentPractice>,
   patients: Map<string, RegisteredPractice>,
   areas: readonly AreaDefinition[],
+  classify: Classify = notComparableReasons,
 ): PracticeMetrics[] {
   const areaBySubIcb = new Map(areas.map((a) => [a.subIcbCode, a.slug]));
   const codes = new Set<string>();
@@ -100,6 +110,7 @@ export function buildPractices(
         : registeredPatients === null
           ? "no-patient-count"
           : "complete",
+      notComparable: classify(code, registeredPatients),
       ...breakdown,
     };
   });
@@ -112,14 +123,18 @@ interface Totals {
   patientsExpected: number;
   practicesExpected: number;
   practicesIncluded: number;
+  /** Rates of comparable practices only. */
   rates: number[];
+  practicesNotComparable: number;
 }
 
 function total(
   practices: Iterable<{
+    code: string;
     appointments?: AppointmentPractice;
     patients?: RegisteredPractice;
   }>,
+  classify: Classify,
 ): Totals {
   const t: Totals = {
     breakdown: emptyBreakdown(),
@@ -129,8 +144,9 @@ function total(
     practicesExpected: 0,
     practicesIncluded: 0,
     rates: [],
+    practicesNotComparable: 0,
   };
-  for (const { appointments, patients } of practices) {
+  for (const { code, appointments, patients } of practices) {
     t.practicesExpected++;
     if (patients) t.patientsExpected += patients.registeredPatients;
     if (appointments) addBreakdown(t.breakdown, appointments);
@@ -138,7 +154,8 @@ function total(
       t.practicesIncluded++;
       t.appointmentsIncluded += appointments.appointments;
       t.patientsIncluded += patients.registeredPatients;
-      t.rates.push(per1000(appointments.appointments, patients.registeredPatients)!);
+      if (classify(code, patients.registeredPatients).length) t.practicesNotComparable++;
+      else t.rates.push(per1000(appointments.appointments, patients.registeredPatients)!);
     }
   }
   return t;
@@ -153,6 +170,7 @@ function joined(
   for (const [code, p] of appointments) if (include(p.subIcbCode)) codes.add(code);
   for (const [code, p] of patients) if (include(p.subIcbCode)) codes.add(code);
   return [...codes].map((code) => ({
+    code,
     appointments: appointments.get(code),
     patients: patients.get(code),
   }));
@@ -163,8 +181,12 @@ export function buildArea(
   appointments: Map<string, AppointmentPractice>,
   patients: Map<string, RegisteredPractice>,
   reportingPeriod: string,
+  classify: Classify = notComparableReasons,
 ): AreaMetrics {
-  const t = total(joined(appointments, patients, (code) => code === area.subIcbCode));
+  const t = total(
+    joined(appointments, patients, (code) => code === area.subIcbCode),
+    classify,
+  );
   return {
     slug: area.slug,
     name: area.name,
@@ -176,6 +198,7 @@ export function buildArea(
     registeredPatientsIncluded: t.patientsIncluded,
     appointmentsPer1000: per1000(t.appointmentsIncluded, t.patientsIncluded),
     practiceSpread: spread(t.rates),
+    practicesNotComparable: t.practicesNotComparable,
     coverage: coverage(
       t.practicesExpected,
       t.practicesIncluded,
@@ -189,8 +212,12 @@ export function buildEngland(
   appointments: Map<string, AppointmentPractice>,
   patients: Map<string, RegisteredPractice>,
   reportingPeriod: string,
+  classify: Classify = (_code, patients) => notComparableReasons("", patients),
 ): EnglandMetrics {
-  const t = total(joined(appointments, patients, () => true));
+  const t = total(
+    joined(appointments, patients, () => true),
+    classify,
+  );
   return {
     name: "England",
     description: "All GP practices in England that report appointment data.",
@@ -199,11 +226,53 @@ export function buildEngland(
     appointmentsIncluded: t.appointmentsIncluded,
     registeredPatientsIncluded: t.patientsIncluded,
     appointmentsPer1000: per1000(t.appointmentsIncluded, t.patientsIncluded),
+    practiceSpread: spread(t.rates),
+    practicesNotComparable: t.practicesNotComparable,
     coverage: coverage(
       t.practicesExpected,
       t.practicesIncluded,
       t.patientsExpected,
       t.patientsIncluded,
     ),
+  };
+}
+
+function overlaps(aLow: number, aHigh: number, bLow: number, bHigh: number): boolean {
+  return aLow <= bHigh && bLow <= aHigh;
+}
+
+/**
+ * How two areas' comparable practice rates overlap. Returns null when either
+ * area has no comparable practices.
+ */
+export function compareAreas(
+  a: AreaMetrics,
+  b: AreaMetrics,
+  practices: PracticeMetrics[],
+): AreaComparison | null {
+  const sa = a.practiceSpread;
+  const sb = b.practiceSpread;
+  if (!sa || !sb) return null;
+  const ratesIn = (slug: string) =>
+    practices
+      .filter((p) => p.area === slug && p.notComparable.length === 0)
+      .map((p) => p.appointmentsPer1000)
+      .filter((r): r is number => r !== null);
+  const ra = ratesIn(a.slug);
+  const rb = ratesIn(b.slug);
+  return {
+    reportingPeriod: a.reportingPeriod,
+    areas: [a.slug, b.slug],
+    fullRangesOverlap: overlaps(sa.min, sa.max, sb.min, sb.max),
+    middleHalvesOverlap: overlaps(
+      sa.lowerQuartile,
+      sa.upperQuartile,
+      sb.lowerQuartile,
+      sb.upperQuartile,
+    ),
+    aboveOtherMedian: [
+      { area: a.slug, practices: ra.filter((r) => r > sb.median).length, of: ra.length },
+      { area: b.slug, practices: rb.filter((r) => r > sa.median).length, of: rb.length },
+    ],
   };
 }

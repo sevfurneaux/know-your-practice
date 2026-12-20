@@ -152,6 +152,25 @@ describe("areas", () => {
   });
 });
 
+describe("not comparable practices", () => {
+  const flagA00001 = (code: string) =>
+    code === "A00001" ? (["student-list"] as const).slice() : [];
+
+  it("leaves them out of the spread but keeps them in the area totals", () => {
+    const leeds = buildArea(AREAS[0], appts.practices, pats.practices, "2026-09", flagA00001);
+    expect(leeds.appointments).toBe(100);
+    expect(leeds.appointmentsPer1000).toBe(90);
+    expect(leeds.practiceSpread).toBeNull();
+    expect(leeds.practicesNotComparable).toBe(1);
+  });
+
+  it("flags them on the practice record", () => {
+    const list = buildPractices(appts.practices, pats.practices, AREAS, flagA00001);
+    expect(list.find((p) => p.odsCode === "A00001")!.notComparable).toEqual(["student-list"]);
+    expect(list.find((p) => p.odsCode === "B00001")!.notComparable).toEqual([]);
+  });
+});
+
 describe("practices", () => {
   it("lists every practice in the areas with a data status, and none from elsewhere", () => {
     const list = buildPractices(appts.practices, pats.practices, AREAS);

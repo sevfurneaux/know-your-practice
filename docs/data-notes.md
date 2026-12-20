@@ -158,3 +158,29 @@ The lowest, B86110, is **Leeds Student Medical Practice**. A student list in Sep
    - the patient file has only `GP/ALL/ALL` rows;
    - every Sub-ICB the site uses exists in the data.
 7. **Size:** about 20 MB to download and about 200 MB of September CSV to stream. This is comfortable for GitHub Actions.
+
+## Comparability flags (added after the first build)
+
+The pipeline flags practices whose rate isn't comparable (`pipeline/comparability.ts`). Flagged practices stay in area totals, so totals still match NHS England's, but are left out of the spread of practice rates.
+
+- **Student lists**, kept by hand because the files have no list-type field:
+  - `B86110` Leeds Student Medical Practice (196 per 1,000)
+  - `B83051` Bradford Student Health Service (726 per 1,000)
+
+  Both are flagged because of the type of list, not their figures. Bradford's is close to its area median. Each build fails if a listed practice disappears, or if a practice whose name contains "student" or "university" isn't on the list.
+
+- **Small lists**, under 1,000 patients: none in either area in September 2026. The smallest has 2,272.
+- **Not yet decided:**
+  - `Y02002` One Medicare LLP – The Light (LS1, 202 per 1,000) is a city-centre practice with a low rate, but nothing in the data says what kind of list it has, so it isn't flagged.
+  - Practices serving specific groups (for example people experiencing homelessness) aren't flagged either. Each needs evidence before it's added.
+
+**September 2026 with the flags applied:**
+
+|                               |      Leeds | Bradford District and Craven |
+| ----------------------------- | ---------: | ---------------------------: |
+| Comparable practices          |         83 |                           54 |
+| Lowest                        |        202 |                          421 |
+| Middle half                   | 426 to 631 |                   649 to 904 |
+| Median                        |        530 |                          745 |
+| Highest                       |      1,001 |                        1,106 |
+| Above the other area's median |   12 of 83 |                     49 of 54 |

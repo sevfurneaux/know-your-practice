@@ -12,6 +12,7 @@ import path from "node:path";
 import { parseArgs } from "node:util";
 import { z } from "zod";
 import {
+  AreaComparison,
   AreaMetrics,
   EnglandMetrics,
   Manifest,
@@ -23,7 +24,8 @@ import {
   type SourceStatus,
 } from "@/lib/data/schemas";
 import { acquire, type Downloaded } from "./acquire";
-import { buildArea, buildEngland, buildPractices, matchPractices } from "./assemble";
+import { buildArea, buildEngland, buildPractices, compareAreas, matchPractices } from "./assemble";
+import { reviewStudentList } from "./comparability";
 import { DataError } from "./normalise";
 import { readAppointments, readNationalTotal, readPatients } from "./read";
 import {
@@ -104,6 +106,8 @@ export async function build({ period, refresh }: { period: string; refresh: bool
   const england = buildEngland(appts.practices, pats.practices, period);
   const areas = AREAS.map((area) => buildArea(area, appts.practices, pats.practices, period));
   const practices = buildPractices(appts.practices, pats.practices, AREAS);
+  const comparison = compareAreas(areas[0], areas[1], practices);
+  const studentReview = reviewStudentList(practices);
 
   const checks: Check[] = [
     {
@@ -128,6 +132,19 @@ export async function build({ period, refresh }: { period: string; refresh: bool
       name: "No duplicate practices in the registered-patients file",
       passed: matching.duplicatePatientRows.length === 0,
       detail: `${matching.duplicatePatientRows.length} duplicate(s)`,
+    },
+    {
+      name: "Hand-maintained student practice list is up to date",
+      passed: studentReview.missing.length === 0 && studentReview.unlisted.length === 0,
+      detail:
+        [
+          studentReview.missing.length &&
+            `listed but not found: ${studentReview.missing.join(", ")}`,
+          studentReview.unlisted.length &&
+            `name suggests a student list but not listed: ${studentReview.unlisted.join(", ")}`,
+        ]
+          .filter(Boolean)
+          .join("; ") || "All listed practices found, none missing",
     },
     {
       name: "Every breakdown sums to the appointment total",
@@ -196,6 +213,12 @@ export async function build({ period, refresh }: { period: string; refresh: bool
     await writeJson(tempDir, "areas.json", z.array(AreaMetrics), areas),
     await writeJson(tempDir, "practices.json", z.array(PracticeMetrics), practices),
     await writeJson(tempDir, "matching-report.json", MatchingReport, matching),
+    await writeJson(
+      tempDir,
+      "comparisons.json",
+      z.array(AreaComparison),
+      comparison ? [comparison] : [],
+    ),
   ];
   const pipelineSeconds = Math.round((performance.now() - started) / 100) / 10;
   await writeJson(tempDir, "manifest.json", PeriodManifest, {
@@ -234,6 +257,25 @@ export async function build({ period, refresh }: { period: string; refresh: bool
       `  ${a.name}: ${integer.format(a.appointments)} appointments, ` +
         `${a.coverage.practicesIncluded}/${a.coverage.practicesExpected} practices, ` +
         `${(a.coverage.patientCoverage * 100).toFixed(1)}% of patients`,
+    );
+  }
+  for (const a of areas) {
+    const s = a.practiceSpread;
+    if (s) {
+      log(
+        `  ${a.name} spread (${s.practices} comparable, ${a.practicesNotComparable} not comparable): ` +
+          `${Math.round(s.min)} / ${Math.round(s.lowerQuartile)} / ${Math.round(s.median)} / ` +
+          `${Math.round(s.upperQuartile)} / ${Math.round(s.max)} per 1,000`,
+      );
+    }
+  }
+  if (comparison) {
+    log(
+      `  Overlap: full ranges ${comparison.fullRangesOverlap ? "overlap" : "don't overlap"}, ` +
+        `middle halves ${comparison.middleHalvesOverlap ? "overlap" : "don't overlap"}; ` +
+        comparison.aboveOtherMedian
+          .map((x) => `${x.practices} of ${x.of} ${x.area} practices above the other's median`)
+          .join(", "),
     );
   }
   log(

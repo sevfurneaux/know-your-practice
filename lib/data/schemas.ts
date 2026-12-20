@@ -34,6 +34,15 @@ export const STATUSES = ["Attended", "DNA", "Unknown"] as const;
 
 export const HCP_TYPES = ["GP", "Other Practice staff", "Unknown"] as const;
 
+/**
+ * Why a practice's rate isn't comparable with other practices. Flagged
+ * practices are still shown and still count towards area totals, but are left
+ * out of the spread of practice rates. See pipeline/comparability.ts.
+ */
+export const NOT_COMPARABLE_REASONS = ["student-list", "small-list"] as const;
+export const NotComparableReason = z.enum(NOT_COMPARABLE_REASONS);
+export type NotComparableReason = z.infer<typeof NotComparableReason>;
+
 const count = z.number().int().nonnegative();
 
 function countsOf<T extends readonly [string, ...string[]]>(keys: T) {
@@ -73,6 +82,8 @@ export const PracticeMetrics = AppointmentBreakdown.extend({
   /** Unrounded. Null when there is no usable denominator. */
   appointmentsPer1000: z.number().nonnegative().nullable(),
   dataStatus: z.enum(["complete", "no-patient-count", "no-appointment-data"]),
+  /** Empty when the practice is comparable. */
+  notComparable: z.array(NotComparableReason),
 });
 export type PracticeMetrics = z.infer<typeof PracticeMetrics>;
 
@@ -107,17 +118,37 @@ export const AreaMetrics = AppointmentBreakdown.extend({
   registeredPatientsIncluded: count,
   /** Unrounded. Uses included practices only, so numerator and denominator match. */
   appointmentsPer1000: z.number().nonnegative().nullable(),
+  /** Spread of practice rates, leaving out practices that aren't comparable. */
   practiceSpread: Spread.nullable(),
+  /** Practices with a rate that were left out of the spread as not comparable. */
+  practicesNotComparable: count,
   coverage: Coverage,
 });
 export type AreaMetrics = z.infer<typeof AreaMetrics>;
 
-export const EnglandMetrics = AreaMetrics.omit({
-  slug: true,
-  subIcbCode: true,
-  practiceSpread: true,
-});
+/**
+ * England has no hand-maintained student list, so its spread leaves out only
+ * practices flagged by rule (small lists).
+ */
+export const EnglandMetrics = AreaMetrics.omit({ slug: true, subIcbCode: true });
 export type EnglandMetrics = z.infer<typeof EnglandMetrics>;
+
+/**
+ * How two areas' practice rates overlap, from comparable practices only. The
+ * site turns these into a sentence, so it never assumes the answer.
+ */
+export const AreaComparison = z.object({
+  reportingPeriod: Period,
+  areas: z.tuple([z.string(), z.string()]),
+  fullRangesOverlap: z.boolean(),
+  middleHalvesOverlap: z.boolean(),
+  /** For each area: how many of its comparable practices are above the other area's median. */
+  aboveOtherMedian: z.tuple([
+    z.object({ area: z.string(), practices: count, of: count }),
+    z.object({ area: z.string(), practices: count, of: count }),
+  ]),
+});
+export type AreaComparison = z.infer<typeof AreaComparison>;
 
 export const MatchingReport = z.object({
   reportingPeriod: Period,

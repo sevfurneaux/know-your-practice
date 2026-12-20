@@ -37,7 +37,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 9477,
     "appointmentsPer1000": 818.1914107840033,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 12734,
@@ -77,7 +78,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 15650,
     "appointmentsPer1000": 813.6741214057508,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3642,
@@ -117,7 +119,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 5753,
     "appointmentsPer1000": 633.0610116460978,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6416,
@@ -157,7 +160,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 6760,
     "appointmentsPer1000": 949.112426035503,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 16942,
@@ -197,7 +201,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 19831,
     "appointmentsPer1000": 854.318995512077,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 9391,
@@ -237,7 +242,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 9961,
     "appointmentsPer1000": 942.7768296355788,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7424,
@@ -277,7 +283,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 10793,
     "appointmentsPer1000": 687.853238209951,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 10179,
@@ -317,7 +324,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 13750,
     "appointmentsPer1000": 740.290909090909,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4318,
@@ -357,7 +365,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 8813,
     "appointmentsPer1000": 489.95801656643596,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5364,
@@ -397,7 +406,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 8764,
     "appointmentsPer1000": 612.0492925604747,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 8786,
@@ -437,7 +447,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 12411,
     "appointmentsPer1000": 707.920393199581,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6178,
@@ -477,7 +488,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 7288,
     "appointmentsPer1000": 847.6948408342481,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4408,
@@ -517,7 +529,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 10129,
     "appointmentsPer1000": 435.1860993187877,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2436,
@@ -557,7 +570,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 4383,
     "appointmentsPer1000": 555.7837097878165,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4075,
@@ -597,7 +611,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 5764,
     "appointmentsPer1000": 706.9743233865371,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4579,
@@ -637,7 +652,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 10889,
     "appointmentsPer1000": 420.5161171824777,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5151,
@@ -677,7 +693,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 10298,
     "appointmentsPer1000": 500.1942124684404,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3028,
@@ -717,7 +734,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 3903,
     "appointmentsPer1000": 775.8134768127081,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3558,
@@ -757,7 +775,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 4338,
     "appointmentsPer1000": 820.1936376210235,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 56262,
@@ -797,7 +816,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 86490,
     "appointmentsPer1000": 650.5029483177246,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6699,
@@ -837,7 +857,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 6729,
     "appointmentsPer1000": 995.5416852429781,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 10195,
@@ -877,7 +898,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 15638,
     "appointmentsPer1000": 651.9375879268449,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 9358,
@@ -917,7 +939,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 9901,
     "appointmentsPer1000": 945.1570548429452,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 18574,
@@ -957,7 +980,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 18447,
     "appointmentsPer1000": 1006.8845882799371,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 17936,
@@ -997,7 +1021,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 24233,
     "appointmentsPer1000": 740.1477324309825,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 10262,
@@ -1037,7 +1062,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 14136,
     "appointmentsPer1000": 725.9479343520092,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4698,
@@ -1077,7 +1103,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 9218,
     "appointmentsPer1000": 509.65502278151445,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 12427,
@@ -1117,7 +1144,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 12281,
     "appointmentsPer1000": 1011.8882827131341,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6169,
@@ -1157,7 +1185,10 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 8502,
     "appointmentsPer1000": 725.5939778875559,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": [
+      "student-list"
+    ]
   },
   {
     "appointments": 21702,
@@ -1197,7 +1228,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 23164,
     "appointmentsPer1000": 936.8848212743914,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 29661,
@@ -1237,7 +1269,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 30950,
     "appointmentsPer1000": 958.3521809369952,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5024,
@@ -1277,7 +1310,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 8614,
     "appointmentsPer1000": 583.2365915950778,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7708,
@@ -1317,7 +1351,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 8658,
     "appointmentsPer1000": 890.2748902748903,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5926,
@@ -1357,7 +1392,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 9144,
     "appointmentsPer1000": 648.0752405949256,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 32477,
@@ -1397,7 +1433,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 58455,
     "appointmentsPer1000": 555.5897699084767,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 10695,
@@ -1437,7 +1474,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 11502,
     "appointmentsPer1000": 929.8382889932185,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5675,
@@ -1477,7 +1515,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 7771,
     "appointmentsPer1000": 730.2792433406254,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2833,
@@ -1517,7 +1556,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 4713,
     "appointmentsPer1000": 601.1033312115426,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7404,
@@ -1557,7 +1597,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 11815,
     "appointmentsPer1000": 626.661024121879,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 9163,
@@ -1597,7 +1638,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 9903,
     "appointmentsPer1000": 925.2751691406644,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3220,
@@ -1637,7 +1679,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 3546,
     "appointmentsPer1000": 908.0654258319233,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3196,
@@ -1677,7 +1720,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 4265,
     "appointmentsPer1000": 749.3552168815943,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 15079,
@@ -1717,7 +1761,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 16878,
     "appointmentsPer1000": 893.4115416518545,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5466,
@@ -1757,7 +1802,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 6352,
     "appointmentsPer1000": 860.5163727959698,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2044,
@@ -1797,7 +1843,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 3188,
     "appointmentsPer1000": 641.1543287327478,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 10715,
@@ -1837,7 +1884,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 10110,
     "appointmentsPer1000": 1059.841740850643,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2959,
@@ -1877,7 +1925,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 3096,
     "appointmentsPer1000": 955.7493540051679,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7870,
@@ -1917,7 +1966,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 11233,
     "appointmentsPer1000": 700.6142615507879,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3104,
@@ -1957,7 +2007,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 4756,
     "appointmentsPer1000": 652.6492851135408,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6676,
@@ -1997,7 +2048,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 7715,
     "appointmentsPer1000": 865.3272845106934,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3665,
@@ -2037,7 +2089,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 5326,
     "appointmentsPer1000": 688.133683815246,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2674,
@@ -2077,7 +2130,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 3972,
     "appointmentsPer1000": 673.2124874118832,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4603,
@@ -2117,7 +2171,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 5468,
     "appointmentsPer1000": 841.8068763716167,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3234,
@@ -2157,7 +2212,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 2923,
     "appointmentsPer1000": 1106.3975367772837,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 8562,
@@ -2197,7 +2253,8 @@
     "area": "leeds",
     "registeredPatients": 14365,
     "appointmentsPer1000": 596.0320222763662,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6345,
@@ -2237,7 +2294,8 @@
     "area": "leeds",
     "registeredPatients": 16220,
     "appointmentsPer1000": 391.1837237977805,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5117,
@@ -2277,7 +2335,8 @@
     "area": "leeds",
     "registeredPatients": 8524,
     "appointmentsPer1000": 600.3050211168465,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2560,
@@ -2317,7 +2376,8 @@
     "area": "leeds",
     "registeredPatients": 5426,
     "appointmentsPer1000": 471.8024327312938,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 10217,
@@ -2357,7 +2417,8 @@
     "area": "leeds",
     "registeredPatients": 15018,
     "appointmentsPer1000": 680.3169529897456,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4377,
@@ -2397,7 +2458,8 @@
     "area": "leeds",
     "registeredPatients": 9341,
     "appointmentsPer1000": 468.5793812225672,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7391,
@@ -2437,7 +2499,8 @@
     "area": "leeds",
     "registeredPatients": 18983,
     "appointmentsPer1000": 389.34836432597587,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5086,
@@ -2477,7 +2540,8 @@
     "area": "leeds",
     "registeredPatients": 10044,
     "appointmentsPer1000": 506.3719633612107,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4504,
@@ -2517,7 +2581,8 @@
     "area": "leeds",
     "registeredPatients": 9515,
     "appointmentsPer1000": 473.35785601681556,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 10285,
@@ -2557,7 +2622,8 @@
     "area": "leeds",
     "registeredPatients": 19228,
     "appointmentsPer1000": 534.8970251716247,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6492,
@@ -2597,7 +2663,8 @@
     "area": "leeds",
     "registeredPatients": 19629,
     "appointmentsPer1000": 330.7351367874064,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5567,
@@ -2637,7 +2704,8 @@
     "area": "leeds",
     "registeredPatients": 13318,
     "appointmentsPer1000": 418.00570656254695,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5448,
@@ -2677,7 +2745,8 @@
     "area": "leeds",
     "registeredPatients": 13804,
     "appointmentsPer1000": 394.6682121124312,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 15808,
@@ -2717,7 +2786,8 @@
     "area": "leeds",
     "registeredPatients": 18234,
     "appointmentsPer1000": 866.9518481956784,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 13401,
@@ -2757,7 +2827,8 @@
     "area": "leeds",
     "registeredPatients": 16369,
     "appointmentsPer1000": 818.6816543466309,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4016,
@@ -2797,7 +2868,8 @@
     "area": "leeds",
     "registeredPatients": 7256,
     "appointmentsPer1000": 553.4729878721058,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7645,
@@ -2837,7 +2909,8 @@
     "area": "leeds",
     "registeredPatients": 19934,
     "appointmentsPer1000": 383.5156014849002,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5361,
@@ -2877,7 +2950,8 @@
     "area": "leeds",
     "registeredPatients": 11138,
     "appointmentsPer1000": 481.32519303286045,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 8619,
@@ -2917,7 +2991,8 @@
     "area": "leeds",
     "registeredPatients": 13950,
     "appointmentsPer1000": 617.8494623655913,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5944,
@@ -2957,7 +3032,8 @@
     "area": "leeds",
     "registeredPatients": 9613,
     "appointmentsPer1000": 618.3293456777282,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3900,
@@ -2997,7 +3073,8 @@
     "area": "leeds",
     "registeredPatients": 10548,
     "appointmentsPer1000": 369.73833902161545,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2953,
@@ -3037,7 +3114,8 @@
     "area": "leeds",
     "registeredPatients": 5152,
     "appointmentsPer1000": 573.1754658385094,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3981,
@@ -3077,7 +3155,8 @@
     "area": "leeds",
     "registeredPatients": 5745,
     "appointmentsPer1000": 692.9503916449086,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3635,
@@ -3117,7 +3196,8 @@
     "area": "leeds",
     "registeredPatients": 10363,
     "appointmentsPer1000": 350.76715236900515,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 8790,
@@ -3157,7 +3237,8 @@
     "area": "leeds",
     "registeredPatients": 18541,
     "appointmentsPer1000": 474.084461463783,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6684,
@@ -3197,7 +3278,8 @@
     "area": "leeds",
     "registeredPatients": 11824,
     "appointmentsPer1000": 565.2909336941814,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3512,
@@ -3237,7 +3319,8 @@
     "area": "leeds",
     "registeredPatients": 6864,
     "appointmentsPer1000": 511.6550116550117,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4064,
@@ -3277,7 +3360,8 @@
     "area": "leeds",
     "registeredPatients": 9227,
     "appointmentsPer1000": 440.44651566056143,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6664,
@@ -3317,7 +3401,8 @@
     "area": "leeds",
     "registeredPatients": 10937,
     "appointmentsPer1000": 609.307854073329,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5017,
@@ -3357,7 +3442,8 @@
     "area": "leeds",
     "registeredPatients": 10426,
     "appointmentsPer1000": 481.2008440437368,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 8435,
@@ -3397,7 +3483,8 @@
     "area": "leeds",
     "registeredPatients": 9521,
     "appointmentsPer1000": 885.9363512236109,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6266,
@@ -3437,7 +3524,8 @@
     "area": "leeds",
     "registeredPatients": 7614,
     "appointmentsPer1000": 822.9577094825322,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7073,
@@ -3477,7 +3565,8 @@
     "area": "leeds",
     "registeredPatients": 15660,
     "appointmentsPer1000": 451.66028097062576,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 10216,
@@ -3517,7 +3606,8 @@
     "area": "leeds",
     "registeredPatients": 10201,
     "appointmentsPer1000": 1001.4704440741104,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 17777,
@@ -3557,7 +3647,8 @@
     "area": "leeds",
     "registeredPatients": 28244,
     "appointmentsPer1000": 629.408015861776,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7106,
@@ -3597,7 +3688,8 @@
     "area": "leeds",
     "registeredPatients": 14587,
     "appointmentsPer1000": 487.1460889833413,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5349,
@@ -3637,7 +3729,8 @@
     "area": "leeds",
     "registeredPatients": 9754,
     "appointmentsPer1000": 548.3904039368465,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 12891,
@@ -3677,7 +3770,8 @@
     "area": "leeds",
     "registeredPatients": 20405,
     "appointmentsPer1000": 631.7569223229601,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6936,
@@ -3717,7 +3811,8 @@
     "area": "leeds",
     "registeredPatients": 14921,
     "appointmentsPer1000": 464.8482005227532,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5016,
@@ -3757,7 +3852,8 @@
     "area": "leeds",
     "registeredPatients": 12153,
     "appointmentsPer1000": 412.73759565539376,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5806,
@@ -3797,7 +3893,8 @@
     "area": "leeds",
     "registeredPatients": 6183,
     "appointmentsPer1000": 939.0263626071487,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4731,
@@ -3837,7 +3934,8 @@
     "area": "leeds",
     "registeredPatients": 13549,
     "appointmentsPer1000": 349.17706103771496,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 8644,
@@ -3877,7 +3975,8 @@
     "area": "leeds",
     "registeredPatients": 19955,
     "appointmentsPer1000": 433.17464294662994,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 9878,
@@ -3917,7 +4016,8 @@
     "area": "leeds",
     "registeredPatients": 16116,
     "appointmentsPer1000": 612.9312484487466,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7738,
@@ -3957,7 +4057,8 @@
     "area": "leeds",
     "registeredPatients": 10889,
     "appointmentsPer1000": 710.6254017816145,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2520,
@@ -3997,7 +4098,8 @@
     "area": "leeds",
     "registeredPatients": 4666,
     "appointmentsPer1000": 540.0771538791256,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7251,
@@ -4037,7 +4139,8 @@
     "area": "leeds",
     "registeredPatients": 8225,
     "appointmentsPer1000": 881.580547112462,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5513,
@@ -4077,7 +4180,8 @@
     "area": "leeds",
     "registeredPatients": 16985,
     "appointmentsPer1000": 324.58051221666176,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 9946,
@@ -4117,7 +4221,8 @@
     "area": "leeds",
     "registeredPatients": 14454,
     "appointmentsPer1000": 688.1140168811402,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 8319,
@@ -4157,7 +4262,8 @@
     "area": "leeds",
     "registeredPatients": 16758,
     "appointmentsPer1000": 496.41962047977086,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4308,
@@ -4197,7 +4303,8 @@
     "area": "leeds",
     "registeredPatients": 7632,
     "appointmentsPer1000": 564.4654088050315,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4813,
@@ -4237,7 +4344,8 @@
     "area": "leeds",
     "registeredPatients": 13138,
     "appointmentsPer1000": 366.34190896635715,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3386,
@@ -4277,7 +4385,8 @@
     "area": "leeds",
     "registeredPatients": 4488,
     "appointmentsPer1000": 754.4563279857398,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5722,
@@ -4317,7 +4426,8 @@
     "area": "leeds",
     "registeredPatients": 8251,
     "appointmentsPer1000": 693.4916979760029,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 11321,
@@ -4357,7 +4467,8 @@
     "area": "leeds",
     "registeredPatients": 14316,
     "appointmentsPer1000": 790.7935177423861,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5259,
@@ -4397,7 +4508,8 @@
     "area": "leeds",
     "registeredPatients": 13920,
     "appointmentsPer1000": 377.80172413793105,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2389,
@@ -4437,7 +4549,8 @@
     "area": "leeds",
     "registeredPatients": 6979,
     "appointmentsPer1000": 342.31265224244163,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3672,
@@ -4477,7 +4590,8 @@
     "area": "leeds",
     "registeredPatients": 6048,
     "appointmentsPer1000": 607.1428571428571,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3592,
@@ -4517,7 +4631,8 @@
     "area": "leeds",
     "registeredPatients": 6778,
     "appointmentsPer1000": 529.949837710239,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4828,
@@ -4557,7 +4672,8 @@
     "area": "leeds",
     "registeredPatients": 5693,
     "appointmentsPer1000": 848.0590198489373,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2397,
@@ -4597,7 +4713,8 @@
     "area": "leeds",
     "registeredPatients": 4850,
     "appointmentsPer1000": 494.22680412371136,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3014,
@@ -4637,7 +4754,8 @@
     "area": "leeds",
     "registeredPatients": 5458,
     "appointmentsPer1000": 552.2169292781239,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4641,
@@ -4677,7 +4795,8 @@
     "area": "leeds",
     "registeredPatients": 7347,
     "appointmentsPer1000": 631.6864026133115,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 1754,
@@ -4717,7 +4836,8 @@
     "area": "leeds",
     "registeredPatients": 3478,
     "appointmentsPer1000": 504.31282346175965,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3000,
@@ -4757,7 +4877,8 @@
     "area": "leeds",
     "registeredPatients": 9290,
     "appointmentsPer1000": 322.9278794402584,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5580,
@@ -4797,7 +4918,8 @@
     "area": "leeds",
     "registeredPatients": 17533,
     "appointmentsPer1000": 318.2570010836708,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3521,
@@ -4837,7 +4959,8 @@
     "area": "leeds",
     "registeredPatients": 7623,
     "appointmentsPer1000": 461.89164370982553,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2195,
@@ -4877,7 +5000,8 @@
     "area": "leeds",
     "registeredPatients": 6580,
     "appointmentsPer1000": 333.58662613981767,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2879,
@@ -4917,7 +5041,8 @@
     "area": "leeds",
     "registeredPatients": 7309,
     "appointmentsPer1000": 393.89793405390617,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 7469,
@@ -4957,7 +5082,10 @@
     "area": "leeds",
     "registeredPatients": 38133,
     "appointmentsPer1000": 195.86709674035612,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": [
+      "student-list"
+    ]
   },
   {
     "appointments": 1053,
@@ -4997,7 +5125,8 @@
     "area": "leeds",
     "registeredPatients": 2747,
     "appointmentsPer1000": 383.327266108482,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2031,
@@ -5037,7 +5166,8 @@
     "area": "leeds",
     "registeredPatients": 3528,
     "appointmentsPer1000": 575.6802721088435,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 1667,
@@ -5077,7 +5207,8 @@
     "area": "leeds",
     "registeredPatients": 2486,
     "appointmentsPer1000": 670.555108608206,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 967,
@@ -5117,7 +5248,8 @@
     "area": "leeds",
     "registeredPatients": 2272,
     "appointmentsPer1000": 425.61619718309856,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 6761,
@@ -5157,7 +5289,8 @@
     "area": "leeds",
     "registeredPatients": 11437,
     "appointmentsPer1000": 591.1515257497596,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4410,
@@ -5197,7 +5330,8 @@
     "area": "leeds",
     "registeredPatients": 5579,
     "appointmentsPer1000": 790.4642409033877,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3300,
@@ -5237,7 +5371,8 @@
     "area": "leeds",
     "registeredPatients": 7747,
     "appointmentsPer1000": 425.9713437459662,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 1814,
@@ -5277,7 +5412,8 @@
     "area": "leeds",
     "registeredPatients": 2671,
     "appointmentsPer1000": 679.1463871209285,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 5441,
@@ -5317,7 +5453,8 @@
     "area": "leeds",
     "registeredPatients": 6877,
     "appointmentsPer1000": 791.1880180311183,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 3963,
@@ -5357,7 +5494,8 @@
     "area": "leeds",
     "registeredPatients": 6973,
     "appointmentsPer1000": 568.3350064534634,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2715,
@@ -5397,7 +5535,8 @@
     "area": "leeds",
     "registeredPatients": 4942,
     "appointmentsPer1000": 549.3727235936867,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 1580,
@@ -5437,7 +5576,8 @@
     "area": "leeds",
     "registeredPatients": 2990,
     "appointmentsPer1000": 528.428093645485,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 2628,
@@ -5477,7 +5617,8 @@
     "area": "bradford-district-and-craven",
     "registeredPatients": 3467,
     "appointmentsPer1000": 758.0040380732622,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4469,
@@ -5517,7 +5658,8 @@
     "area": "leeds",
     "registeredPatients": 22083,
     "appointmentsPer1000": 202.37286600552463,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   },
   {
     "appointments": 4124,
@@ -5557,6 +5699,7 @@
     "area": "leeds",
     "registeredPatients": 8712,
     "appointmentsPer1000": 473.3700642791552,
-    "dataStatus": "complete"
+    "dataStatus": "complete",
+    "notComparable": []
   }
 ]

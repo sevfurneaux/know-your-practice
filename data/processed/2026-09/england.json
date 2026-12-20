@@ -33,6 +33,15 @@
   "appointmentsIncluded": 34134084,
   "registeredPatientsIncluded": 63042756,
   "appointmentsPer1000": 541.4433975570485,
+  "practiceSpread": {
+    "practices": 6077,
+    "min": 88.63473909935668,
+    "lowerQuartile": 426.1363636363636,
+    "median": 512.8274812479617,
+    "upperQuartile": 631.9964082609997,
+    "max": 2925.988023952096
+  },
+  "practicesNotComparable": 23,
   "coverage": {
     "practicesExpected": 6128,
     "practicesIncluded": 6100,
