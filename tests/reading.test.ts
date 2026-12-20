@@ -51,7 +51,7 @@ describe("practiceReadings", () => {
     const r = practiceReadings(p, [...typical, p], "Testshire")!;
     expect(r.map((x) => x.measure)).toContain("sameDay");
     expect(r.find((x) => x.measure === "sameDay")!.fact).toBe(
-      "80% of appointments here were on the day they were booked. That's more than at three in four Testshire practices.",
+      "80% of appointments here were same-day, booked and held on the same day. That's more than at three in four Testshire practices.",
     );
   });
 

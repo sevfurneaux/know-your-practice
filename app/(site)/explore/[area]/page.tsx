@@ -121,12 +121,17 @@ export default async function Page({ params }: PageProps<"/explore/[area]">) {
         <div className="prefs">
           {lists.map((l) => (
             <section key={l.measure} aria-labelledby={`pref-${l.measure}`} className="pref">
-              <h3 id={`pref-${l.measure}`}>{l.want}</h3>
-              <p className="small muted">Share of appointments {l.what}</p>
+              <div className="pref__head">
+                <h3 id={`pref-${l.measure}`}>{l.want}</h3>
+                <p className="small muted">Share of appointments {l.what}</p>
+              </div>
               <ol>
                 {l.practices.map((p) => (
                   <li key={p.odsCode}>
-                    <Link href={`/practice/${p.odsCode}`}>{practiceName(p.name)}</Link>
+                    <span className="pref__practice">
+                      <Link href={`/practice/${p.odsCode}`}>{practiceName(p.name)}</Link>
+                      {p.postcode && <span className="small muted num">{p.postcode}</span>}
+                    </span>
                     <span className={`share-badge share-badge--${shareLevel(p.share)} num`}>
                       {formatPercent(p.share, 0)}
                     </span>

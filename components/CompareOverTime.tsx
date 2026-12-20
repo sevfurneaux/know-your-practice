@@ -24,8 +24,8 @@ const QUESTIONS: { key: ShareKey; title: string; what: string; note: string }[] 
   {
     key: "sameDay",
     title: "How do practices book?",
-    what: "of appointments on the day they were booked",
-    note: `Share of appointments on the day they were booked. ${SAME_DAY_NOTE}`,
+    what: "of appointments same-day",
+    note: `Share of appointments that were same-day. ${SAME_DAY_NOTE}`,
   },
   {
     key: "faceToFace",

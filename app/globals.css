@@ -982,30 +982,37 @@ a:hover {
   }
 }
 
-/* Area pages: practices matched to preferences */
+/* Area pages: practices matched to preferences. Two columns on wide
+   screens, so practice names fit on one line. */
 
 .prefs {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr));
+  gap: 1.25rem;
 }
 
 .pref {
   background: var(--colour-surface);
   border: 1px solid var(--colour-border);
   border-radius: var(--radius);
-  padding: 1rem 1.1rem;
+  padding: 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 1rem;
+}
+
+.pref__head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
 }
 
 .pref h3 {
-  font-size: 1.1rem;
+  font-size: 1.25rem;
 }
 
 .pref ol {
-  margin: 0.4rem 0 0;
+  margin: 0;
   padding: 0;
   list-style: none;
   counter-reset: pref;
@@ -1014,21 +1021,54 @@ a:hover {
 .pref li {
   counter-increment: pref;
   display: grid;
-  grid-template-columns: 1.4rem 1fr auto;
-  gap: 0.5rem;
-  align-items: baseline;
-  padding: 0.45rem 0;
+  grid-template-columns: 1.5rem 1fr auto;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.7rem 0;
   border-top: 1px solid var(--colour-border);
+}
+
+.pref li:last-child {
+  border-bottom: 1px solid var(--colour-border);
 }
 
 .pref li::before {
   content: counter(pref);
   color: var(--colour-muted);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
 }
 
-.pref li .num {
+.pref__practice {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+/* A list of links, so they don't need underlines to stand out; they get one on hover. */
+.pref__practice a {
   font-weight: 600;
+  text-decoration: none;
+}
+
+.pref__practice a:hover,
+.pref__practice a:focus-visible {
+  text-decoration: underline;
+}
+
+.pref__more {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--colour-border-strong);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pref__more:hover,
+.pref__more:focus-visible {
+  border-color: var(--colour-primary);
+  background: var(--colour-primary-soft);
 }
 
 .practice-table th[scope="row"] {
@@ -1133,12 +1173,6 @@ a:hover {
 
 .pref-links a:hover {
   border-color: var(--colour-primary);
-}
-
-.pref__more {
-  margin-top: auto;
-  padding-top: 0.5rem;
-  font-weight: 600;
 }
 
 @media (max-width: 40rem) {

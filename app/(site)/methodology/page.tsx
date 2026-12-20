@@ -182,10 +182,11 @@ export default function MethodologyPage() {
       <section className="stack">
         <h2>Our readings</h2>
         <p>
-          Practice pages have a &ldquo;What stands out&rdquo; section. A measure appears there only
-          when the practice is outside the middle half of comparable practices in its own area that
-          month: on the day of booking, booked a week or more ahead, with a GP, face to face, or
-          missed. &ldquo;More than at three in four practices&rdquo; means above the upper quartile.
+          Practice pages open with &ldquo;How do I get an appointment here?&rdquo;. Each measure
+          there says whether the practice is typical for its area, or above or below the middle half
+          of comparable practices that month: same-day, booked a week or more ahead, with a GP, face
+          to face, and missed. &ldquo;Same-day&rdquo; means booked and held on the same day.
+          &ldquo;Higher than at 3 in 4 practices&rdquo; means above the upper quartile.
         </p>
         <p>
           Where it helps, we add a short reading of what that might mean for a patient, labelled
@@ -199,8 +200,8 @@ export default function MethodologyPage() {
         <h2>Finding a practice that suits you</h2>
         <p>
           Area pages list the {LIST_LENGTH} practices with the highest share of appointments for
-          each of four preferences: on the day of booking, booked a week or more ahead, with a GP,
-          and face to face. Shares are pooled over the last {POOLED_MONTHS} months, adding up each
+          each of four preferences: same-day, booked a week or more ahead, with a GP, and face to
+          face. Shares are pooled over the last {POOLED_MONTHS} months, adding up each
           practice&apos;s appointments, so one unusual month doesn&apos;t put a practice on a list.
         </p>
         <p>

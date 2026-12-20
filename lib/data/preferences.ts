@@ -26,9 +26,9 @@ export const PREFERENCES: Preference[] = [
   {
     slug: "same-day",
     measure: "sameDay",
-    want: "To be seen on the day",
-    what: "on the day they were booked",
-    explain: `Practices with a high share give many appointments on the day people get in touch. If you need to be seen, contacting them early in the day may matter more than booking ahead. ${SAME_DAY_NOTE}`,
+    want: "To get a same-day appointment",
+    what: "that were same-day",
+    explain: `Practices with a high share give many same-day appointments. If you need to be seen, contacting them early in the day may matter more than booking ahead. ${SAME_DAY_NOTE}`,
   },
   {
     slug: "plan-ahead",
@@ -36,7 +36,7 @@ export const PREFERENCES: Preference[] = [
     want: "To plan ahead",
     what: "booked a week or more ahead",
     explain:
-      "Practices with a high share book more appointments in advance, such as reviews, follow-ups and planned care. They may suit people who like to plan, and it may be harder to be seen on the day.",
+      "Practices with a high share book more appointments in advance, such as reviews, follow-ups and planned care. They may suit people who like to plan, and it may be harder to get a same-day appointment.",
   },
   {
     slug: "see-a-gp",

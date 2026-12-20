@@ -25,13 +25,13 @@ const RULES: Partial<
   sameDay: {
     high: (pct, area) => ({
       measure: "sameDay",
-      fact: `${pct} of appointments here were on the day they were booked. That's more than at three in four ${area} practices.`,
+      fact: `${pct} of appointments here were same-day, booked and held on the same day. That's more than at three in four ${area} practices.`,
       meaning:
-        "The practice seems to offer many appointments on the day. If you need to be seen, getting in touch early in the day may matter more here than booking ahead.",
+        "The practice seems to offer many same-day appointments. If you need to be seen, getting in touch early in the day may matter more here than booking ahead.",
     }),
     low: (pct, area) => ({
       measure: "sameDay",
-      fact: `${pct} of appointments here were on the day they were booked. That's fewer than at three in four ${area} practices.`,
+      fact: `${pct} of appointments here were same-day, booked and held on the same day. That's fewer than at three in four ${area} practices.`,
       meaning:
         "Routine appointments may need booking ahead. It's worth asking how the practice handles problems that can't wait.",
     }),
@@ -96,7 +96,7 @@ export function practiceReadings(
     const rule = side ? RULES[measure]?.[side] : undefined;
     if (rule) readings.push(rule(formatPercent(value, 0), areaName));
   }
-  // "Few on the day" and "many booked ahead" say the same thing; keep the clearer one.
+  // "Few same-day" and "many booked ahead" say the same thing; keep the clearer one.
   if (readings.some((r) => r.measure === "bookedAhead")) {
     return readings.filter((r) => !(r.measure === "sameDay" && r.fact.includes("fewer")));
   }

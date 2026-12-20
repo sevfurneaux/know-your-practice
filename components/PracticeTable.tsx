@@ -29,7 +29,7 @@ const SHARE_KEYS = ["sameDay", "bookedAhead", "gp", "faceToFace"] as const;
 
 const COLUMNS: { key: Key; label: string; numeric: boolean }[] = [
   { key: "name", label: "Practice", numeric: false },
-  { key: "sameDay", label: "On the day", numeric: true },
+  { key: "sameDay", label: "Same-day", numeric: true },
   { key: "bookedAhead", label: "Booked ahead", numeric: true },
   { key: "gp", label: "With a GP", numeric: true },
   { key: "faceToFace", label: "Face to face", numeric: true },

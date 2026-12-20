@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export const instant = false;
 
 const FACTS: { measure: ShareMeasure; label: string }[] = [
-  { measure: "sameDay", label: "on the day" },
+  { measure: "sameDay", label: "same-day" },
   { measure: "gp", label: "with a GP" },
   { measure: "faceToFace", label: "face to face" },
 ];

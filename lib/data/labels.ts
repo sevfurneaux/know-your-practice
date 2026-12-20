@@ -41,7 +41,7 @@ export const METRIC_DESCRIPTION =
   "An indicator of recorded appointment activity relative to the registered patient population. It does not measure appointment availability or unmet demand.";
 
 export const SAME_DAY_NOTE =
-  '"Same day" includes both urgent care and routine appointments booked on the day, so it isn\'t a measure of speed.';
+  "\"Same-day\" means booked and held on the same day. It includes both urgent care and routine appointments booked that day, so it isn't a measure of how quickly you'll be seen.";
 
 export const CONTEXT_NOTE =
   "Areas with higher need, such as more long-term illness or deprivation, usually record more appointments. Who is on practice lists and how practices record appointments matter too.";

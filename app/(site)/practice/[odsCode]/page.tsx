@@ -53,7 +53,7 @@ export async function generateMetadata(props: PageProps<"/practice/[odsCode]">):
 
 const MEASURES: { key: ShareMeasure; label: string }[] = [
   { key: "gp", label: "With a GP" },
-  { key: "sameDay", label: "On the day of booking" },
+  { key: "sameDay", label: "Same-day" },
   { key: "bookedAhead", label: "Booked a week or more ahead" },
   { key: "faceToFace", label: "Face to face" },
   { key: "missed", label: "Missed (patient didn't attend)" },
@@ -283,7 +283,7 @@ export default async function Page({ params }: PageProps<"/practice/[odsCode]">)
             <ExpectCard
               label="When"
               value={shareOf(practice, "sameDay")}
-              what="of appointments were on the day they were booked."
+              what="of appointments were same-day, booked and held on the same day."
               extras={[
                 { value: shareOf(practice, "bookedAhead"), text: "booked a week or more ahead" },
               ]}
@@ -449,7 +449,7 @@ export default async function Page({ params }: PageProps<"/practice/[odsCode]">)
                   <tr>
                     <th scope="col">Practice</th>
                     <th scope="col" className="right">
-                      On the day
+                      Same-day
                     </th>
                     <th scope="col" className="right">
                       With a GP
