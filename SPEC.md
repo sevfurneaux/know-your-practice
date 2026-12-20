@@ -223,21 +223,38 @@ Use the exact categories from the source (face to face, telephone, video, online
 
 Only once a second period is loaded with consistent definitions. Never infer a trend from one month.
 
+### F. Comparability safeguards
+
+Added after inspecting the real September 2026 data (`docs/data-notes.md`). The figures are accurate, but an area total on its own is easy to misread. In September 2026 Leeds recorded 518 appointments per 1,000 registered patients and Bradford District and Craven 747. That gap mostly reflects need, list make-up and recording practice, not how easy it is to get an appointment.
+
+- **Lead with the spread, not a single number.** Wherever an area figure appears, show the range of practice rates (lowest, quartiles, median, highest) next to it or before it. In September 2026 the full ranges overlapped (Leeds 196 to 1,001, Bradford District and Craven 421 to 1,106) but the middle halves didn't (424 to 630 against 649 to 901), so typical Bradford practices did record more. Describe the overlap from the data, never assume it.
+- **Flag practices that aren't comparable.** Mark them with a reason, and show them, but leave them out of the spread and say so:
+  - **student or university practices**, from a hand-maintained, documented list (Leeds Student Medical Practice, B86110, had 196 per 1,000 in September because many registered students hadn't arrived or had left);
+  - **very small lists**, under 1,000 registered patients;
+  - **closed or merging practices**, once ODS status is loaded.
+    The area total still includes them, so it stays consistent with NHS England's totals.
+- **Context comes before comparison.** Every comparison carries the plain-English caveat above the figures, not below: "Areas with higher need usually record more appointments. These figures don't show which area is easier to get an appointment in."
+- **Hold the Compare page until there are 3 or more months** with consistent definitions. Until then it shows a "not enough months yet" state, with a link to each area's own page.
+- **No difference column for the per-1,000 rate.** Describe the difference in words, alongside the ranges.
+- **"Same day" needs a note.** It mixes urgent care with routine appointments booked on the day, so never present it as "faster".
+- **More than half of appointments aren't with a GP**, so say "GP practice appointments", not "GP appointments".
+- **Later:** add deprivation (IMD) and age profile as background context only, never as an adjustment to the figures.
+
 ---
 
 ## 7. Pages
 
 All pages are statically generated from the processed JSON. Each figure shows its source and reporting period.
 
-| Route                 | Purpose                      | Key content                                                                                                                                                                                   |
-| --------------------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/`                   | Overview                     | Intro ("Understanding NHS access, one area at a time."), national figures for the period, entry points for Leeds and Bradford, a short note on limitations                                    |
-| `/explore/[area]`     | Explore an area              | Area summary and coverage, appointments per 1,000, booking intervals, mode breakdown, a sortable practice table linking to practice pages                                                     |
-| `/compare`            | Leeds compared with Bradford | Side-by-side measures, absolute values and relative differences, a warning when coverage differs materially. **Never call an area better or worse just because it records more appointments** |
-| `/practice/[odsCode]` | Practice detail              | Name, ODS code, patients, activity, per-1,000 rate, intervals, modes, completeness. No made-up history                                                                                        |
-| `/sources`            | Data sources                 | For each source: link, period, retrieval time, file hash, status, coverage, limitations; plus the matching report                                                                             |
-| `/methodology`        | Methodology                  | Matching, totals, denominators, geography, coverage, formulas with worked examples, why there's no quality score, how the AI works and what it can't do                                       |
-| `/ask` (Milestone 4)  | Ask the data                 | See section 10                                                                                                                                                                                |
+| Route                 | Purpose                      | Key content                                                                                                                                                                                                                                                                  |
+| --------------------- | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                   | Overview                     | Intro ("Understanding NHS access, one area at a time."), national figures for the period, entry points for Leeds and Bradford, a short note on limitations                                                                                                                   |
+| `/explore/[area]`     | Explore an area              | Area summary and coverage, the spread of practice rates (before the area figure), booking intervals, mode breakdown, a sortable practice table with "not comparable" flags, linking to practice pages                                                                        |
+| `/compare`            | Leeds compared with Bradford | Context first, then the two areas' practice ranges side by side, then supporting measures, and a warning when coverage differs materially. Held until 3 or more months are loaded (see 6F). **Never call an area better or worse just because it records more appointments** |
+| `/practice/[odsCode]` | Practice detail              | Name, ODS code, patients, activity, per-1,000 rate shown within its area's range, intervals, modes, completeness, and a "not comparable" banner with the reason where it applies. No made-up history                                                                         |
+| `/sources`            | Data sources                 | For each source: link, period, retrieval time, file hash, status, coverage, limitations; plus the matching report                                                                                                                                                            |
+| `/methodology`        | Methodology                  | Matching, totals, denominators, geography, coverage, formulas with worked examples, why there's no quality score, how the AI works and what it can't do                                                                                                                      |
+| `/ask` (Milestone 4)  | Ask the data                 | See section 10                                                                                                                                                                                                                                                               |
 
 Keep the selected area when moving between pages (via the URL, not hidden state).
 
