@@ -1,0 +1,144 @@
+{
+  "reportingPeriod": "2026-02",
+  "patientSnapshotDate": "2026-02-01",
+  "builtAt": "2026-12-20T09:51:18.525Z",
+  "pipelineSeconds": 7.6,
+  "sources": [
+    {
+      "id": "appointments",
+      "title": "Appointments in General Practice",
+      "publisher": "NHS England",
+      "publicationUrl": "https://digital.nhs.uk/data-and-information/publications/statistical/appointments-in-general-practice/february-2026",
+      "status": "loaded",
+      "reason": null,
+      "files": [
+        {
+          "name": "Practice_Level_Crosstab_Feb_26.zip",
+          "url": "https://files.digital.nhs.uk/BC/A65BD0/Practice_Level_Crosstab_Feb_26.zip",
+          "retrievedAt": "2026-12-20T09:51:11.874Z",
+          "contentType": "application/zip",
+          "bytes": 19888847,
+          "sha256": "2ab22c1edb10a0c0c766e134fe47fe808d79109c0ef8ed0ac094ec8c0e0951d7",
+          "entriesUsed": [
+            {
+              "name": "Practice_Level_Crosstab_Feb_26.csv",
+              "bytes": 191762444,
+              "rows": 1016942
+            }
+          ]
+        },
+        {
+          "name": "National_Overview.csv",
+          "url": "https://files.digital.nhs.uk/32/DE73B6/National_Overview.csv",
+          "retrievedAt": "2026-12-20T09:51:12.277Z",
+          "contentType": "text/csv",
+          "bytes": 6115770,
+          "sha256": "c607dcfbac527ae06b914c2df070a4b417f50c3b8c7c25c7b79ac0128cb5d64c",
+          "entriesUsed": []
+        }
+      ],
+      "limitations": [
+        "Counts appointments recorded in GP practice systems. Recording practice varies between practices.",
+        "Includes appointments with all practice staff, not only GPs.",
+        "Shows recorded activity. It does not measure appointment availability or unmet demand."
+      ]
+    },
+    {
+      "id": "patients",
+      "title": "Patients Registered at a GP Practice",
+      "publisher": "NHS England",
+      "publicationUrl": "https://digital.nhs.uk/data-and-information/publications/statistical/patients-registered-at-a-gp-practice/february-2026",
+      "status": "loaded",
+      "reason": null,
+      "files": [
+        {
+          "name": "gp-reg-pat-prac-all.zip",
+          "url": "https://files.digital.nhs.uk/BE/05436A/gp-reg-pat-prac-all.zip",
+          "retrievedAt": "2026-12-20T09:51:12.656Z",
+          "contentType": "application/zip",
+          "bytes": 73784,
+          "sha256": "32fe463b1d398738ecad3c9bd367b0b8d5a1a757c738449ccc53b8d0a6a75031",
+          "entriesUsed": [
+            {
+              "name": "gp-reg-pat-prac-all.csv",
+              "bytes": 463773,
+              "rows": 6170
+            }
+          ]
+        },
+        {
+          "name": "gp-reg-pat-prac-map.zip",
+          "url": "https://files.digital.nhs.uk/F0/38E270/gp-reg-pat-prac-map.zip",
+          "retrievedAt": "2026-12-20T09:51:12.917Z",
+          "contentType": "application/zip",
+          "bytes": 130203,
+          "sha256": "5916a2a9b463820c42ea3ec3ffa22ff9a4cf0715490da0aa3a34ac788a3e14ba",
+          "entriesUsed": [
+            {
+              "name": "gp-reg-pat-prac-map.csv",
+              "bytes": 1478698,
+              "rows": 6170
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Registered lists can include people who have moved away or died and not yet been removed."
+      ]
+    },
+    {
+      "id": "ods",
+      "title": "Organisation Data Service (ODS)",
+      "publisher": "NHS England",
+      "publicationUrl": "https://digital.nhs.uk/developer/api-catalogue/organisation-data-service-fhir",
+      "status": "not-used",
+      "reason": "Not used yet. Practice names, postcodes and Sub-ICB codes come from the registered-patients mapping file. Practice open or closed status will be added from ODS later.",
+      "files": [],
+      "limitations": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "Practice-level total matches NHS England's national total",
+      "passed": true,
+      "detail": "Practice level 30,838,457, national 30,838,457"
+    },
+    {
+      "name": "Leeds (15F) is present in both sources",
+      "passed": true,
+      "detail": "86 of 86 practices included"
+    },
+    {
+      "name": "Bradford District and Craven (36J) is present in both sources",
+      "passed": true,
+      "detail": "58 of 58 practices included"
+    },
+    {
+      "name": "No practice is in a different Sub-ICB in each source",
+      "passed": true,
+      "detail": "0 disagreement(s)"
+    },
+    {
+      "name": "No duplicate practices in the registered-patients file",
+      "passed": true,
+      "detail": "0 duplicate(s)"
+    },
+    {
+      "name": "Hand-maintained student practice list is up to date",
+      "passed": true,
+      "detail": "All listed practices found, none missing"
+    },
+    {
+      "name": "Every breakdown sums to the appointment total",
+      "passed": true,
+      "detail": "Intervals, modes, statuses and staff types"
+    }
+  ],
+  "files": [
+    "england.json",
+    "areas.json",
+    "practices.json",
+    "matching-report.json",
+    "comparisons.json"
+  ]
+}

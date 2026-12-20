@@ -26,12 +26,14 @@ const bradford = data.areas.find((a) => a.slug === "bradford-district-and-craven
 
 describe("loading processed data", () => {
   it("finds the latest period from the manifest", () => {
-    expect(getManifest().latestPeriod).toBe("2026-09");
-    expect(getPeriod().period).toBe("2026-09");
+    const { latestPeriod, periods } = getManifest();
+    expect(periods).toContain("2026-09");
+    expect(latestPeriod).toBe([...periods].sort().at(-1));
+    expect(getPeriod().period).toBe(latestPeriod);
   });
 
   it("returns an area with only its own practices", () => {
-    const area = getArea("leeds")!;
+    const area = getArea("leeds", "2026-09")!;
     expect(area.practices).toHaveLength(84);
     expect(area.practices.every((p) => p.area === "leeds")).toBe(true);
   });
@@ -41,8 +43,7 @@ describe("loading processed data", () => {
   });
 
   it("holds comparisons until enough months are loaded", () => {
-    expect(getManifest().periods.length).toBeLessThan(MIN_PERIODS_TO_COMPARE);
-    expect(canCompare()).toBe(false);
+    expect(canCompare()).toBe(getManifest().periods.length >= MIN_PERIODS_TO_COMPARE);
   });
 });
 

@@ -1,0 +1,23 @@
+[
+  {
+    "reportingPeriod": "2026-06",
+    "areas": [
+      "leeds",
+      "bradford-district-and-craven"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": false,
+    "aboveOtherMedian": [
+      {
+        "area": "leeds",
+        "practices": 12,
+        "of": 83
+      },
+      {
+        "area": "bradford-district-and-craven",
+        "practices": 52,
+        "of": 55
+      }
+    ]
+  }
+]

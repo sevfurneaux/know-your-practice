@@ -127,14 +127,14 @@ export interface PatientsResult {
 
 /** Reads registered-patient totals and practice details for one snapshot date. */
 export async function readPatients(
-  totalsZip: string,
-  mappingZip: string,
+  totalsFile: string,
+  mappingFile: string,
   snapshotDate: string,
 ): Promise<PatientsResult> {
   const practices = new Map<string, RegisteredPractice>();
   const duplicates: string[] = [];
 
-  const totals = await withSingleCsv(totalsZip, async (entry) => {
+  const totals = await withSingleCsv(totalsFile, async (entry) => {
     let rows = 0;
     for await (const raw of readCsv(await entry.open(), {
       required: COLUMNS.patientTotals,
@@ -164,7 +164,7 @@ export async function readPatients(
     return { name: entry.name, bytes: entry.bytes, rows };
   });
 
-  const mapping = await withSingleCsv(mappingZip, async (entry) => {
+  const mapping = await withSingleCsv(mappingFile, async (entry) => {
     let rows = 0;
     for await (const raw of readCsv(await entry.open(), {
       required: COLUMNS.patientMapping,

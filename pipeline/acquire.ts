@@ -6,11 +6,20 @@ import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import type { ReadableStream as WebReadableStream } from "node:stream/web";
 import { DataError } from "./normalise";
-import type { FileSpec, SourceSpec } from "./sources";
+import type { SourceSpec } from "./sources";
 
 const USER_AGENT = "AccessAtlas/0.1 (independent open data project; build-time data pipeline)";
 
-const ALLOWED_TYPES: Record<FileSpec["kind"], string[]> = {
+export type FileKind = "zip" | "csv";
+
+/** A file's kind, from the extension in its URL. */
+export function fileKind(url: string): FileKind {
+  const ext = new URL(url).pathname.toLowerCase().split(".").pop();
+  if (ext === "zip" || ext === "csv") return ext;
+  throw new DataError(`Expected a .zip or .csv file, got ${url}`);
+}
+
+const ALLOWED_TYPES: Record<FileKind, string[]> = {
   zip: ["application/zip", "application/x-zip-compressed", "application/octet-stream"],
   csv: ["text/csv", "application/csv", "application/octet-stream", "text/plain"],
 };
@@ -88,7 +97,6 @@ function fileNameFromUrl(url: string): string {
 export async function download(
   key: string,
   url: string,
-  kind: FileSpec["kind"],
   dir: string,
   { refresh = false } = {},
 ): Promise<Downloaded> {
@@ -107,6 +115,7 @@ export async function download(
     }
   }
 
+  const kind = fileKind(url);
   const response = await fetchChecked(url);
   const contentType = (response.headers.get("content-type") ?? "").split(";")[0].trim();
   if (!ALLOWED_TYPES[kind].includes(contentType)) {
@@ -151,7 +160,7 @@ export async function acquire(
   const dir = path.join(rawRoot, period, source.id);
   const result = new Map<string, Downloaded>();
   for (const file of source.files) {
-    result.set(file.key, await download(file.key, picked.get(file.key)!, file.kind, dir, options));
+    result.set(file.key, await download(file.key, picked.get(file.key)!, dir, options));
   }
   return result;
 }

@@ -1,0 +1,112 @@
+[
+  {
+    "appointments": 436112,
+    "intervals": {
+      "Same Day": 193157,
+      "1 Day": 30327,
+      "2 to 7 Days": 65326,
+      "8 to 14 Days": 56871,
+      "15 to 21 Days": 39152,
+      "22 to 28 Days": 25539,
+      "More than 28 Days": 25441,
+      "Unknown / Data Issue": 299
+    },
+    "modes": {
+      "Face-to-Face": 285276,
+      "Telephone": 84479,
+      "Video Conference/Online": 50786,
+      "Home Visit": 5038,
+      "Unknown": 10533
+    },
+    "statuses": {
+      "Attended": 394485,
+      "DNA": 18998,
+      "Unknown": 22629
+    },
+    "hcpTypes": {
+      "GP": 216292,
+      "Other Practice staff": 211149,
+      "Unknown": 8671
+    },
+    "slug": "leeds",
+    "name": "Leeds",
+    "description": "NHS West Yorkshire ICB, Leeds Sub-ICB location (15F).",
+    "subIcbCode": "15F",
+    "reportingPeriod": "2025-12",
+    "appointmentsIncluded": 436112,
+    "registeredPatientsIncluded": 946388,
+    "appointmentsPer1000": 460.81733918857805,
+    "practiceSpread": {
+      "practices": 85,
+      "min": 184.20107719928185,
+      "lowerQuartile": 401.2956851240679,
+      "median": 471.55858930602955,
+      "upperQuartile": 566.7380006114339,
+      "max": 868.5714285714286
+    },
+    "practicesNotComparable": 1,
+    "coverage": {
+      "practicesExpected": 86,
+      "practicesIncluded": 86,
+      "practiceCoverage": 1,
+      "patientsExpected": 946388,
+      "patientsIncluded": 946388,
+      "patientCoverage": 1
+    }
+  },
+  {
+    "appointments": 424151,
+    "intervals": {
+      "Same Day": 195629,
+      "1 Day": 41617,
+      "2 to 7 Days": 67195,
+      "8 to 14 Days": 48526,
+      "15 to 21 Days": 29879,
+      "22 to 28 Days": 17468,
+      "More than 28 Days": 23551,
+      "Unknown / Data Issue": 286
+    },
+    "modes": {
+      "Face-to-Face": 273859,
+      "Telephone": 77574,
+      "Video Conference/Online": 55415,
+      "Home Visit": 4018,
+      "Unknown": 13285
+    },
+    "statuses": {
+      "Attended": 384954,
+      "DNA": 14121,
+      "Unknown": 25076
+    },
+    "hcpTypes": {
+      "GP": 159072,
+      "Other Practice staff": 253758,
+      "Unknown": 11321
+    },
+    "slug": "bradford-district-and-craven",
+    "name": "Bradford District and Craven",
+    "description": "NHS West Yorkshire ICB, Bradford District and Craven Sub-ICB location (36J). Includes Craven, in North Yorkshire.",
+    "subIcbCode": "36J",
+    "reportingPeriod": "2025-12",
+    "appointmentsIncluded": 424151,
+    "registeredPatientsIncluded": 669172,
+    "appointmentsPer1000": 633.8445123226913,
+    "practiceSpread": {
+      "practices": 57,
+      "min": 366.26195732156,
+      "lowerQuartile": 542.4686077754017,
+      "median": 628.2389413288913,
+      "upperQuartile": 758.2293832293833,
+      "max": 980.8429118773946
+    },
+    "practicesNotComparable": 1,
+    "coverage": {
+      "practicesExpected": 58,
+      "practicesIncluded": 58,
+      "practiceCoverage": 1,
+      "patientsExpected": 669172,
+      "patientsIncluded": 669172,
+      "patientCoverage": 1
+    }
+  }
+]

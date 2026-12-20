@@ -47,9 +47,11 @@ const BASE = "https://digital.nhs.uk/data-and-information/publications/statistic
 export interface FileSpec {
   /** Stable key used in the code. */
   key: string;
-  /** Matches the file name in the link on the publication page. */
+  /**
+   * Matches the file name in the link on the publication page. The extension
+   * (.zip or .csv) decides how the file is checked and read.
+   */
   pattern: RegExp;
-  kind: "zip" | "csv";
 }
 
 export interface SourceSpec {
@@ -72,9 +74,8 @@ export const APPOINTMENTS: SourceSpec = {
     {
       key: "practiceLevel",
       pattern: /\/Practice_Level_Crosstab_[A-Za-z]{3}_\d{2}\.zip$/,
-      kind: "zip",
     },
-    { key: "nationalOverview", pattern: /\/National_Overview\.csv$/, kind: "csv" },
+    { key: "nationalOverview", pattern: /\/National_Overview\.csv$/ },
   ],
   limitations: [
     "Counts appointments recorded in GP practice systems. Recording practice varies between practices.",
@@ -91,8 +92,10 @@ export const PATIENTS: SourceSpec = {
   publicationUrl: (period) =>
     `${BASE}/patients-registered-at-a-gp-practice/${publicationSlug(period)}`,
   files: [
-    { key: "totals", pattern: /\/gp-reg-pat-prac-all\.zip$/, kind: "zip" },
-    { key: "mapping", pattern: /\/gp-reg-pat-prac-map\.zip$/, kind: "zip" },
+    // Some months publish plain CSVs instead of ZIPs, and the mapping file
+    // sometimes has a version suffix (gp-reg-pat-prac-map_V3.csv, April 2026).
+    { key: "totals", pattern: /\/gp-reg-pat-prac-all\.(zip|csv)$/ },
+    { key: "mapping", pattern: /\/gp-reg-pat-prac-map(_V\d+)?\.(zip|csv)$/ },
   ],
   limitations: [
     "Registered lists can include people who have moved away or died and not yet been removed.",

@@ -1,4 +1,6 @@
 import { createReadStream } from "node:fs";
+import { stat } from "node:fs/promises";
+import path from "node:path";
 import type { Readable } from "node:stream";
 import { parse } from "csv-parse";
 import yauzl from "yauzl";
@@ -84,11 +86,22 @@ export async function withZip<T>(
   }
 }
 
-/** Opens the one CSV inside a ZIP, failing if there isn't exactly one. */
+/**
+ * Opens the one CSV in a file that is either a plain CSV or a ZIP holding
+ * exactly one CSV.
+ */
 export async function withSingleCsv<T>(
   file: string,
   callback: (entry: ZipEntry) => Promise<T>,
 ): Promise<T> {
+  if (file.toLowerCase().endsWith(".csv")) {
+    const { size } = await stat(file);
+    return callback({
+      name: path.basename(file),
+      bytes: size,
+      open: async () => createReadStream(file),
+    });
+  }
   return withZip(file, async (entries) => {
     if (entries.length !== 1) {
       throw new DataError(`Expected one CSV in ${file}, found ${entries.length}`);
