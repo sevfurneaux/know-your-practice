@@ -112,34 +112,41 @@ function ExpectCard({
 }) {
   return (
     <div className="expect-card">
-      <p className="expect-card__label">{label}</p>
+      <h3 className="expect-card__label">{label}</h3>
       <div className="expect-card__main">
         <Badge value={value} size="lg" />
         <p>{what}</p>
       </div>
-      {extras.length > 0 && (
-        <ul className="expect-card__extras">
-          {extras.map((x) => (
-            <li key={x.text}>
-              <Badge value={x.value} size="sm" />
-              <span>{x.text}</span>
-            </li>
-          ))}
-        </ul>
-      )}
-      {note && <p className="small muted">{note}</p>}
-      {position && (
+      {/* Always five parts, so the cards can share rows and line up. */}
+      <div className="expect-card__details">
+        {extras.length > 0 && (
+          <ul className="expect-card__extras">
+            {extras.map((x) => (
+              <li key={x.text}>
+                <Badge value={x.value} size="sm" />
+                <span>{x.text}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+        {note && <p className="small muted">{note}</p>}
+      </div>
+      {position ? (
         <p className={`expect-card__position expect-card__position--${position}`}>
           <span aria-hidden="true">
             {position === "high" ? "↑" : position === "low" ? "↓" : "≈"}
           </span>{" "}
           {positionLabel(position)}
         </p>
+      ) : (
+        <div />
       )}
-      {reading?.meaning && (
+      {reading?.meaning ? (
         <p className="expect-card__reading">
           <strong>Our reading:</strong> {reading.meaning}
         </p>
+      ) : (
+        <div />
       )}
     </div>
   );

@@ -55,7 +55,9 @@ export function RankedList({
   return (
     <div className="stack">
       <div className="field ranked__filter">
-        <label htmlFor={`${id}-q`}>Practices near you</label>
+        <h2>
+          <label htmlFor={`${id}-q`}>Practices near you</label>
+        </h2>
         <input
           id={`${id}-q`}
           type="search"

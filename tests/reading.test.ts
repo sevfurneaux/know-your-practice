@@ -55,10 +55,12 @@ describe("practiceReadings", () => {
     );
   });
 
-  it("gives a fact without a reading where none is needed", () => {
+  it("reads a high share with a GP", () => {
     const p = practice("P2", { gp: 90 });
     const r = practiceReadings(p, [...typical, p], "Testshire")!;
-    expect(r).toEqual([expect.objectContaining({ measure: "gp", meaning: null })]);
+    expect(r).toEqual([
+      expect.objectContaining({ measure: "gp", meaning: expect.stringContaining("say so") }),
+    ]);
   });
 
   it("doesn't repeat itself when few are same day because many are booked ahead", () => {

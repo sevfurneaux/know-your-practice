@@ -48,7 +48,8 @@ const RULES: Partial<
     high: (pct, area) => ({
       measure: "gp",
       fact: `${pct} of appointments here were with a GP. That's more than at three in four ${area} practices.`,
-      meaning: null,
+      meaning:
+        "GPs see more of the appointments here than at most practices nearby. If you'd like to see a GP, say so when you book.",
     }),
     low: (pct, area) => ({
       measure: "gp",
@@ -58,6 +59,12 @@ const RULES: Partial<
     }),
   },
   faceToFace: {
+    high: (pct, area) => ({
+      measure: "faceToFace",
+      fact: `${pct} of appointments here were face to face. That's more than at three in four ${area} practices.`,
+      meaning:
+        "Expect to be seen in person more often than at most practices nearby. If a phone call would suit you, you can ask for one.",
+    }),
     low: (pct, area) => ({
       measure: "faceToFace",
       fact: `${pct} of appointments here were face to face. That's fewer than at three in four ${area} practices.`,

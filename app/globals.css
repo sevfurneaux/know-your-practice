@@ -697,9 +697,12 @@ a:hover {
   text-align: left;
 }
 
+/* Same serif as the page headings. */
 .search__label {
-  font-weight: 600;
-  font-size: 1.05rem;
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  line-height: 1.2;
 }
 
 .search__input {
@@ -857,12 +860,10 @@ a:hover {
   border-radius: 10px;
 }
 
+/* Same serif as the section headings. */
 .expect-card__label {
-  font-size: 0.85rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--colour-muted);
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 1.3rem;
 }
 
 .expect-card__value {
@@ -1220,6 +1221,15 @@ a:hover {
   }
 }
 
+/* The filter's label is also the section heading, so it takes the h2 style. */
+.ranked__filter {
+  gap: 0.6rem;
+}
+
+.ranked__filter label {
+  font: inherit;
+}
+
 .ranked__filter input {
   width: 100%;
   max-width: 26rem;
@@ -1484,11 +1494,20 @@ a:hover {
   color: var(--colour-primary-dark);
 }
 
+/* A light yellow panel. Body text on #fdf6d8 is well above 4.5:1. */
 .expect-card__reading {
   font-size: 0.9rem;
   color: var(--colour-text);
-  padding-left: 0.75rem;
-  border-left: 3px solid var(--colour-warning);
+  padding: 0.75rem 0.9rem;
+  background: #fdf6d8;
+  border: 1px solid #f0e2a8;
+  border-radius: 10px;
+}
+
+@media (forced-colors: active) {
+  .expect-card__reading {
+    border-color: CanvasText;
+  }
 }
 
 /* Practice pages: location, ODS code and network under the heading */
@@ -1526,4 +1545,31 @@ a:hover {
 .practice-meta__map:focus-visible {
   border-color: var(--colour-primary);
   color: var(--colour-primary-dark);
+}
+
+/* The search placeholder only gives examples; the hint above the field
+   says what to type. #5b6676 on white is 5.9:1. */
+.search__input::placeholder {
+  color: #5b6676;
+  opacity: 1;
+}
+
+/* The three cards share five rows (heading, figure, details, position,
+   reading), so each part starts at the same height across the cards. */
+@supports (grid-template-rows: subgrid) {
+  .expect-grid {
+    row-gap: 0;
+  }
+
+  .expect-card {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    row-gap: 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .expect-card__reading {
+    align-self: start;
+  }
 }

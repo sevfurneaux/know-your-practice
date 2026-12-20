@@ -48,6 +48,7 @@ export function PracticeSearch({
           name="q"
           type="search"
           className="search__input"
+          placeholder="Like Newton Surgery or LS6"
           value={query}
           onChange={(e) => {
             setQuery(e.target.value);
