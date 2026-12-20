@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { PreferenceList } from "@/lib/data/preferences";
-import { formatPercent, practiceName, shareLevel } from "@/lib/format";
+import { ShareBadge } from "@/components/ShareBadge";
+import { practiceName } from "@/lib/format";
 
 /** One list of practices with the highest share for a preference, as on area pages. */
 export function PreferenceCard({
@@ -27,9 +28,7 @@ export function PreferenceCard({
               <Link href={`/practice/${p.odsCode}`}>{practiceName(p.name)}</Link>
               {p.postcode && <span className="small muted num">{p.postcode}</span>}
             </span>
-            <span className={`share-badge share-badge--${shareLevel(p.share)} num`}>
-              {formatPercent(p.share, 0)}
-            </span>
+            <ShareBadge share={p.share} were={list.were} practice={practiceName(p.name)} />
           </li>
         ))}
       </ol>

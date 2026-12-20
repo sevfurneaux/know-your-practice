@@ -1691,3 +1691,60 @@ a:hover {
     line-height: 1.2;
   }
 }
+
+/* Share tooltips: the sentence sits above the circle, right-aligned so it
+   stays inside the card. It's always in the page for screen readers. */
+.share-tip {
+  position: relative;
+}
+
+.share-tip__text {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.5rem);
+  z-index: 5;
+  width: max-content;
+  max-width: 15rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 8px;
+  background: var(--colour-text);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: left;
+  box-shadow: 0 4px 12px rgb(24 33 47 / 20%);
+  /* Hidden with opacity and clip, not visibility, so screen readers still read it. */
+  opacity: 0;
+  clip-path: inset(50%);
+  pointer-events: none;
+  transition: opacity 0.12s ease;
+}
+
+/* A small arrow pointing at the circle. */
+.share-tip__text::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 1.1rem;
+  border: 6px solid transparent;
+  border-top-color: var(--colour-text);
+}
+
+.share-tip:hover .share-tip__text,
+li:focus-within .share-tip__text {
+  opacity: 1;
+  clip-path: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .share-tip__text {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .share-tip__text {
+    border: 1px solid CanvasText;
+  }
+}

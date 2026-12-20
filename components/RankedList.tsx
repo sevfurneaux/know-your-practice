@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useId, useMemo, useState } from "react";
-import { shareLevel } from "@/lib/format";
+import { ShareBadge } from "@/components/ShareBadge";
 
 export interface RankedEntry {
   odsCode: string;
@@ -26,12 +26,13 @@ function district(postcode: string | null): string {
 export function RankedList({
   entries,
   middle,
-  what,
+  were,
   areaName,
 }: {
   entries: RankedEntry[];
   middle: { low: number; high: number } | null;
-  what: string;
+  /** Completes "…appointments at X were …", such as "same-day". */
+  were: string;
   areaName: string;
 }) {
   const [query, setQuery] = useState("");
@@ -100,10 +101,7 @@ export function RankedList({
                 />
               )}
             </span>
-            <span className={`ranked__share share-badge share-badge--${shareLevel(e.share)} num`}>
-              {percent.format(e.share)}
-              <span className="visually-hidden"> of appointments {what}</span>
-            </span>
+            <ShareBadge share={e.share} were={were} practice={e.name} className="ranked__share" />
           </li>
         ))}
       </ol>

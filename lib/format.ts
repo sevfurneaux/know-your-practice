@@ -104,3 +104,40 @@ export function periodRange(from: string, to: string): string {
   if (from === to) return b;
   return from.slice(0, 4) === to.slice(0, 4) ? `${a.split(" ")[0]} to ${b}` : `${a} to ${b}`;
 }
+
+/** Simple fractions people read easily, from "1 in 10" to "9 in 10". */
+const FRACTIONS: [number, number][] = [
+  [1, 10],
+  [1, 5],
+  [1, 4],
+  [1, 3],
+  [2, 5],
+  [1, 2],
+  [3, 5],
+  [2, 3],
+  [3, 4],
+  [4, 5],
+  [9, 10],
+];
+
+/**
+ * A share in words, such as "about 3 in 4" for 0.75 or "about 2 in 3" for
+ * 0.68. Uses the nearest simple fraction; very small or large shares say so.
+ */
+export function shareInWords(share: number): string {
+  if (share < 0.05) return "fewer than 1 in 20";
+  if (share < 0.08) return "fewer than 1 in 10";
+  if (share > 0.97) return "almost all";
+  if (share >= 0.93) return "more than 9 in 10";
+  const [n, d] = FRACTIONS.reduce((best, f) =>
+    Math.abs(f[0] / f[1] - share) < Math.abs(best[0] / best[1] - share) ? f : best,
+  );
+  return `about ${n} in ${d}`;
+}
+
+/** "About 3 in 4 appointments at Newton Surgery were same-day (75%)." */
+export function shareSentence(share: number, were: string, practice: string): string {
+  const words = shareInWords(share);
+  const phrase = words === "almost all" ? "almost all appointments" : `${words} appointments`;
+  return `${phrase[0].toUpperCase()}${phrase.slice(1)} at ${practice} were ${were} (${formatPercent(share, 0)}).`;
+}

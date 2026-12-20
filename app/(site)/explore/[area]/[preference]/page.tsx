@@ -76,7 +76,7 @@ export default async function Page({ params }: PageProps<"/explore/[area]/[prefe
         <RankedList
           entries={ranking.practices.map((p) => ({ ...p, name: practiceName(p.name) }))}
           middle={ranking.middle}
-          what={pref.what}
+          were={pref.were}
           areaName={area.name}
         />
         <p className="small muted">

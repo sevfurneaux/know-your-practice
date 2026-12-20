@@ -3,6 +3,8 @@ import {
   formatDate,
   formatInteger,
   formatPercent,
+  shareInWords,
+  shareSentence,
   formatPeriod,
   formatRate,
   listWords,
@@ -71,5 +73,33 @@ describe("shareLevel", () => {
     expect([0, 0.19, 0.2, 0.39, 0.4, 0.6, 0.79, 0.8, 1].map(shareLevel)).toEqual([
       1, 1, 2, 2, 3, 4, 4, 5, 5,
     ]);
+  });
+});
+
+describe("shareInWords", () => {
+  it("uses the nearest simple fraction", () => {
+    expect(shareInWords(0.75)).toBe("about 3 in 4");
+    expect(shareInWords(0.68)).toBe("about 2 in 3");
+    expect(shareInWords(0.6)).toBe("about 3 in 5");
+    expect(shareInWords(0.5)).toBe("about 1 in 2");
+    expect(shareInWords(0.12)).toBe("about 1 in 10");
+  });
+
+  it("says so at the extremes", () => {
+    expect(shareInWords(0.98)).toBe("almost all");
+    expect(shareInWords(0.02)).toBe("fewer than 1 in 20");
+    expect(shareInWords(0.95)).toBe("more than 9 in 10");
+    expect(shareInWords(0.06)).toBe("fewer than 1 in 10");
+  });
+});
+
+describe("shareSentence", () => {
+  it("reads as a sentence with the percentage", () => {
+    expect(shareSentence(0.75, "same-day", "Newton Surgery")).toBe(
+      "About 3 in 4 appointments at Newton Surgery were same-day (75%).",
+    );
+    expect(shareSentence(0.98, "face to face", "Dr Raja")).toBe(
+      "Almost all appointments at Dr Raja were face to face (98%).",
+    );
   });
 });
