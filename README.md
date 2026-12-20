@@ -1,7 +1,5 @@
 # Know Your Practice
 
-Formerly Access Atlas. The repository keeps its original name.
-
 An independent guide to how GP practices across West Yorkshire book, staff and see patients, built from published NHS England data. It covers the five areas of NHS West Yorkshire: Leeds, Bradford District and Craven, Calderdale, Kirklees and Wakefield (257 practices).
 
 > **Not an NHS service.** Know Your Practice is an independent project and is not affiliated with or endorsed by the NHS.
