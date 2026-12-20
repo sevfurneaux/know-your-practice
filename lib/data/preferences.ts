@@ -18,6 +18,8 @@ export interface Preference {
   measure: ShareMeasure;
   /** The list and page title, such as "Same-day appointments". */
   title: string;
+  /** A short link label, such as "Same-day". */
+  short: string;
   what: string;
   /** What the measure means for a patient, and its limits. */
   explain: string;
@@ -28,6 +30,7 @@ export const PREFERENCES: Preference[] = [
     slug: "same-day",
     measure: "sameDay",
     title: "Same-day appointments",
+    short: "Same-day",
     what: "that were same-day",
     explain: `Practices with a high share give many same-day appointments. If you need to be seen, contacting them early in the day may matter more than booking ahead. ${SAME_DAY_NOTE}`,
   },
@@ -35,6 +38,7 @@ export const PREFERENCES: Preference[] = [
     slug: "booked-ahead",
     measure: "bookedAhead",
     title: "Appointments booked ahead",
+    short: "Booked ahead",
     what: "booked a week or more ahead",
     explain:
       "Practices with a high share book more appointments in advance, such as reviews, follow-ups and planned care. They may suit people who like to plan, and it may be harder to get a same-day appointment.",
@@ -43,6 +47,7 @@ export const PREFERENCES: Preference[] = [
     slug: "with-a-gp",
     measure: "gp",
     title: "Appointments with a GP",
+    short: "With a GP",
     what: "with a GP",
     explain:
       "Practices with a high share give more of their appointments with a GP. Elsewhere, more are with nurses, pharmacists and other professionals, who are often the right person for the problem.",
@@ -51,6 +56,7 @@ export const PREFERENCES: Preference[] = [
     slug: "face-to-face",
     measure: "faceToFace",
     title: "Face-to-face appointments",
+    short: "Face to face",
     what: "face to face",
     explain:
       "Practices with a high share see more patients in person. Elsewhere, more appointments are by phone, video or online.",

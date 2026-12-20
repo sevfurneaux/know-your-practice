@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { IntervalBars, ModeBar } from "@/components/Breakdowns";
 import { Callout } from "@/components/Callout";
 import { PracticeTable, type PracticeRow } from "@/components/PracticeTable";
+import { PreferenceCard } from "@/components/PreferenceCard";
 import { SourceNote } from "@/components/SourceNote";
 import { TrendChart } from "@/components/TrendChart";
 import { describeNotComparable } from "@/lib/data/describe";
@@ -13,15 +14,7 @@ import { shareOf } from "@/lib/data/describe";
 import { getArea, getPeriod, getTimeline } from "@/lib/data/load";
 import { areaSeries, describeRange, describeSeason, englandSeries } from "@/lib/data/timeline";
 import { NOT_COMPARABLE_REASONS } from "@/lib/data/schemas";
-import { formatPercent, formatPeriod, formatRate, practiceName, shareLevel } from "@/lib/format";
-
-/** "August 2026" and "October 2026" → "August to October 2026". */
-function periodRange(from: string, to: string): string {
-  const a = formatPeriod(from);
-  const b = formatPeriod(to);
-  if (from === to) return b;
-  return from.slice(0, 4) === to.slice(0, 4) ? `${a.split(" ")[0]} to ${b}` : `${a} to ${b}`;
-}
+import { formatPercent, formatPeriod, formatRate, periodRange, practiceName } from "@/lib/format";
 
 /** Below this share of registered patients covered, the page shows a coverage warning. */
 const COVERAGE_WARNING = 0.95;
@@ -120,32 +113,7 @@ export default async function Page({ params }: PageProps<"/explore/[area]">) {
         </div>
         <div className="prefs">
           {lists.map((l) => (
-            <section key={l.measure} aria-labelledby={`pref-${l.measure}`} className="pref">
-              <div className="pref__head">
-                <h3 id={`pref-${l.measure}`}>{l.title}</h3>
-                <p className="small muted">Share of appointments {l.what}</p>
-              </div>
-              <ol>
-                {l.practices.map((p) => (
-                  <li key={p.odsCode}>
-                    <span className="pref__practice">
-                      <Link href={`/practice/${p.odsCode}`}>{practiceName(p.name)}</Link>
-                      {p.postcode && <span className="small muted num">{p.postcode}</span>}
-                    </span>
-                    <span className={`share-badge share-badge--${shareLevel(p.share)} num`}>
-                      {formatPercent(p.share, 0)}
-                    </span>
-                  </li>
-                ))}
-              </ol>
-              <Link
-                href={`/explore/${area.slug}/${l.slug}`}
-                className="pref__more"
-                aria-label={`See all ${l.total} practices: ${l.title}`}
-              >
-                See all {l.total} practices →
-              </Link>
-            </section>
+            <PreferenceCard key={l.measure} list={l} areaSlug={area.slug} idPrefix="pref" />
           ))}
         </div>
         <p className="small muted">

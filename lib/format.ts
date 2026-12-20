@@ -96,3 +96,11 @@ export function practiceName(name: string): string {
 export function shareLevel(share: number): 1 | 2 | 3 | 4 | 5 {
   return Math.min(5, Math.max(1, Math.floor(share * 5) + 1)) as 1 | 2 | 3 | 4 | 5;
 }
+
+/** "August 2026" and "October 2026" → "August to October 2026". */
+export function periodRange(from: string, to: string): string {
+  const a = formatPeriod(from);
+  const b = formatPeriod(to);
+  if (from === to) return b;
+  return from.slice(0, 4) === to.slice(0, 4) ? `${a.split(" ")[0]} to ${b}` : `${a} to ${b}`;
+}
