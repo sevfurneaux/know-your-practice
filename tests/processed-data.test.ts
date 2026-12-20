@@ -56,17 +56,27 @@ describe("September 2026 processed data", () => {
     expect(Math.round(bradford.appointmentsPer1000!)).toBe(747);
   });
 
-  it("flags the two student practices and leaves them out of the spread", () => {
-    const flagged = practices.filter((p) => p.notComparable.length).map((p) => p.odsCode);
-    expect(flagged.sort()).toEqual(["B83051", "B86110"]);
+  it("flags the three student practices and leaves them out of the spread", () => {
+    const students = practices
+      .filter((p) => p.notComparable.includes("student-list"))
+      .map((p) => p.odsCode);
+    expect(students.sort()).toEqual(["B83051", "B85062", "B86110"]);
     const [leeds, bradford] = areas;
     expect([leeds.practicesNotComparable, leeds.practiceSpread!.practices]).toEqual([1, 83]);
     expect([bradford.practicesNotComparable, bradford.practiceSpread!.practices]).toEqual([1, 54]);
     expect(Math.round(leeds.practiceSpread!.min)).toBe(202);
   });
 
+  it("compares every pair of the five areas", () => {
+    expect(comparisons).toHaveLength(10);
+  });
+
   it("describes the overlap between Leeds and Bradford from the data", () => {
-    expect(comparisons).toEqual([
+    expect(
+      comparisons.filter(
+        (c) => c.areas[0] === "leeds" && c.areas[1] === "bradford-district-and-craven",
+      ),
+    ).toEqual([
       {
         reportingPeriod: "2026-09",
         areas: ["leeds", "bradford-district-and-craven"],
@@ -80,9 +90,13 @@ describe("September 2026 processed data", () => {
     ]);
   });
 
-  it("lists every practice in both areas", () => {
-    expect(practices.filter((p) => p.area === "leeds")).toHaveLength(84);
-    expect(practices.filter((p) => p.area === "bradford-district-and-craven")).toHaveLength(55);
+  it("lists every practice in each area", () => {
+    const count = (area: string) => practices.filter((p) => p.area === area).length;
+    expect(count("leeds")).toBe(84);
+    expect(count("bradford-district-and-craven")).toBe(55);
+    expect(count("calderdale")).toBe(20);
+    expect(count("kirklees")).toBe(65);
+    expect(count("wakefield")).toBe(34);
   });
 
   it("records where every file came from", () => {

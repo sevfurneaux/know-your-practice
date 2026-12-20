@@ -157,7 +157,8 @@ export const COLUMNS = {
 /**
  * Areas shown on the site. The source files name Sub-ICB locations only as
  * "NHS West Yorkshire ICB - <code>", so the names here are maintained by hand.
- * Codes confirmed from practice postcodes (docs/data-notes.md).
+ * Codes confirmed from practice postcodes (docs/data-notes.md): 15F LS,
+ * 36J BD, 02T HX, X2C4Y HD and Dewsbury WF, 03R WF.
  */
 export const AREAS = [
   {
@@ -172,5 +173,24 @@ export const AREAS = [
     subIcbCode: "36J",
     description:
       "NHS West Yorkshire ICB, Bradford District and Craven Sub-ICB location (36J). Includes Craven, in North Yorkshire.",
+  },
+  {
+    slug: "calderdale",
+    name: "Calderdale",
+    subIcbCode: "02T",
+    description: "NHS West Yorkshire ICB, Calderdale Sub-ICB location (02T).",
+  },
+  {
+    slug: "kirklees",
+    name: "Kirklees",
+    subIcbCode: "X2C4Y",
+    description:
+      "NHS West Yorkshire ICB, Kirklees Sub-ICB location (X2C4Y). Includes Huddersfield and Dewsbury.",
+  },
+  {
+    slug: "wakefield",
+    name: "Wakefield",
+    subIcbCode: "03R",
+    description: "NHS West Yorkshire ICB, Wakefield Sub-ICB location (03R).",
   },
 ] as const;

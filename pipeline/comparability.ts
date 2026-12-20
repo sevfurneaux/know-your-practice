@@ -32,6 +32,12 @@ export const STUDENT_PRACTICES: readonly { odsCode: string; name: string; eviden
     evidence:
       "Named as a student health service in NHS England's practice mapping file; postcode BD5 0HR.",
   },
+  {
+    odsCode: "B85062",
+    name: "University Health Centre",
+    evidence:
+      "Named as a university health centre in NHS England's practice mapping file; postcode HD1 3AL, on the University of Huddersfield campus.",
+  },
 ];
 
 const studentCodes = new Set(STUDENT_PRACTICES.map((p) => p.odsCode));

@@ -108,5 +108,170 @@
       "patientsIncluded": 669723,
       "patientCoverage": 1
     }
+  },
+  {
+    "appointments": 147542,
+    "intervals": {
+      "Same Day": 58284,
+      "1 Day": 9541,
+      "2 to 7 Days": 22760,
+      "8 to 14 Days": 19236,
+      "15 to 21 Days": 11516,
+      "22 to 28 Days": 9407,
+      "More than 28 Days": 16679,
+      "Unknown / Data Issue": 119
+    },
+    "modes": {
+      "Face-to-Face": 103272,
+      "Telephone": 28498,
+      "Video Conference/Online": 10405,
+      "Home Visit": 1325,
+      "Unknown": 4042
+    },
+    "statuses": {
+      "Attended": 130961,
+      "DNA": 7209,
+      "Unknown": 9372
+    },
+    "hcpTypes": {
+      "GP": 53762,
+      "Other Practice staff": 90521,
+      "Unknown": 3259
+    },
+    "slug": "calderdale",
+    "name": "Calderdale",
+    "description": "NHS West Yorkshire ICB, Calderdale Sub-ICB location (02T).",
+    "subIcbCode": "02T",
+    "reportingPeriod": "2025-10",
+    "appointmentsIncluded": 147542,
+    "registeredPatientsIncluded": 225974,
+    "appointmentsPer1000": 652.9158221742324,
+    "practiceSpread": {
+      "practices": 19,
+      "min": 432.8338930508913,
+      "lowerQuartile": 574.7204493848119,
+      "median": 638.6410063434039,
+      "upperQuartile": 724.7018301194473,
+      "max": 1113.5098173292956
+    },
+    "practicesNotComparable": 0,
+    "coverage": {
+      "practicesExpected": 20,
+      "practicesIncluded": 19,
+      "practiceCoverage": 0.95,
+      "patientsExpected": 225987,
+      "patientsIncluded": 225974,
+      "patientCoverage": 0.9999424745671212
+    }
+  },
+  {
+    "appointments": 333022,
+    "intervals": {
+      "Same Day": 125473,
+      "1 Day": 31190,
+      "2 to 7 Days": 56998,
+      "8 to 14 Days": 37331,
+      "15 to 21 Days": 23758,
+      "22 to 28 Days": 17665,
+      "More than 28 Days": 40079,
+      "Unknown / Data Issue": 528
+    },
+    "modes": {
+      "Face-to-Face": 261579,
+      "Telephone": 47241,
+      "Video Conference/Online": 15069,
+      "Home Visit": 1041,
+      "Unknown": 8092
+    },
+    "statuses": {
+      "Attended": 301923,
+      "DNA": 12008,
+      "Unknown": 19091
+    },
+    "hcpTypes": {
+      "GP": 109878,
+      "Other Practice staff": 216268,
+      "Unknown": 6876
+    },
+    "slug": "kirklees",
+    "name": "Kirklees",
+    "description": "NHS West Yorkshire ICB, Kirklees Sub-ICB location (X2C4Y). Includes Huddersfield and Dewsbury.",
+    "subIcbCode": "X2C4Y",
+    "reportingPeriod": "2025-10",
+    "appointmentsIncluded": 333022,
+    "registeredPatientsIncluded": 462605,
+    "appointmentsPer1000": 719.8841344127279,
+    "practiceSpread": {
+      "practices": 63,
+      "min": 406.2705341218436,
+      "lowerQuartile": 623.119547767112,
+      "median": 757.9412947326095,
+      "upperQuartile": 852.06412369917,
+      "max": 1067.543998731568
+    },
+    "practicesNotComparable": 1,
+    "coverage": {
+      "practicesExpected": 65,
+      "practicesIncluded": 64,
+      "practiceCoverage": 0.9846153846153847,
+      "patientsExpected": 462633,
+      "patientsIncluded": 462605,
+      "patientCoverage": 0.9999394768639505
+    }
+  },
+  {
+    "appointments": 289190,
+    "intervals": {
+      "Same Day": 111351,
+      "1 Day": 21391,
+      "2 to 7 Days": 42359,
+      "8 to 14 Days": 36696,
+      "15 to 21 Days": 21886,
+      "22 to 28 Days": 19672,
+      "More than 28 Days": 35699,
+      "Unknown / Data Issue": 136
+    },
+    "modes": {
+      "Face-to-Face": 206431,
+      "Telephone": 51172,
+      "Video Conference/Online": 21814,
+      "Home Visit": 2518,
+      "Unknown": 7255
+    },
+    "statuses": {
+      "Attended": 261714,
+      "DNA": 11088,
+      "Unknown": 16388
+    },
+    "hcpTypes": {
+      "GP": 87138,
+      "Other Practice staff": 195583,
+      "Unknown": 6469
+    },
+    "slug": "wakefield",
+    "name": "Wakefield",
+    "description": "NHS West Yorkshire ICB, Wakefield Sub-ICB location (03R).",
+    "subIcbCode": "03R",
+    "reportingPeriod": "2025-10",
+    "appointmentsIncluded": 289190,
+    "registeredPatientsIncluded": 400736,
+    "appointmentsPer1000": 721.6471692086561,
+    "practiceSpread": {
+      "practices": 34,
+      "min": 349.4423791821562,
+      "lowerQuartile": 602.4441483832173,
+      "median": 720.5282402380393,
+      "upperQuartile": 793.658775951325,
+      "max": 1045.2485672397706
+    },
+    "practicesNotComparable": 0,
+    "coverage": {
+      "practicesExpected": 35,
+      "practicesIncluded": 34,
+      "practiceCoverage": 0.9714285714285714,
+      "patientsExpected": 400761,
+      "patientsIncluded": 400736,
+      "patientCoverage": 0.9999376186804604
+    }
   }
 ]

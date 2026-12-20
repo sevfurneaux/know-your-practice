@@ -118,7 +118,7 @@ export default function MethodologyPage() {
             registered after they leave. The list is kept by hand:{" "}
             {STUDENT_PRACTICES.map((p, i) => (
               <span key={p.odsCode}>
-                {i > 0 && " and "}
+                {i > 0 && (i === STUDENT_PRACTICES.length - 1 ? " and " : ", ")}
                 <Link href={`/practice/${p.odsCode}`}>{p.name}</Link> ({p.odsCode})
               </span>
             ))}
@@ -142,10 +142,12 @@ export default function MethodologyPage() {
         <p>
           The two sources are joined by each practice&apos;s ODS code, the NHS&apos;s identifier for
           organisations. Areas are NHS Sub-ICB locations, the official groupings NHS England uses in
-          both files: Leeds is 15F and Bradford District and Craven is 36J, which includes Craven in
-          North Yorkshire. If the two files put a practice in different areas, the build stops. The{" "}
-          <Link href="/sources#matching">matching report</Link> lists every practice that appears in
-          only one source.
+          both files. The site covers the five in NHS West Yorkshire: Leeds (15F), Bradford District
+          and Craven (36J, which includes Craven in North Yorkshire), Calderdale (02T), Kirklees
+          (X2C4Y) and Wakefield (03R). The files don&apos;t name them, so we confirmed each code
+          from its practices&apos; postcodes. If the two files put a practice in different areas,
+          the build stops. The <Link href="/sources#matching">matching report</Link> lists every
+          practice that appears in only one source.
         </p>
         <p>
           Coverage is the share of an area&apos;s registered patients at practices with both an

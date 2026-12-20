@@ -62,8 +62,8 @@ export default async function Page({ params }: PageProps<"/explore/[area]/[prefe
     <>
       <section className="stack">
         <p className="breadcrumb">
-          <Link href="/">Overview</Link> › <Link href={`/explore/${area.slug}`}>{area.name}</Link> ›{" "}
-          {pref.title}
+          <Link href="/">Overview</Link> › <Link href="/explore">Areas</Link> ›{" "}
+          <Link href={`/explore/${area.slug}`}>{area.name}</Link> ›{pref.title}
         </p>
         <h1>{pref.title}</h1>
         <p className="lede">

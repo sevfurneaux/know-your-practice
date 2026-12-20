@@ -135,3 +135,23 @@ export function practiceShareRange(practices: PracticeMetrics[], measure: ShareM
     max: values[values.length - 1],
   };
 }
+
+/**
+ * The comparison for two areas, in the order asked for. The pipeline stores
+ * each pair once, so a reversed pair is flipped to match.
+ */
+export function findComparison(
+  comparisons: AreaComparison[],
+  a: string,
+  b: string,
+): AreaComparison | undefined {
+  const same = comparisons.find((c) => c.areas[0] === a && c.areas[1] === b);
+  if (same) return same;
+  const other = comparisons.find((c) => c.areas[0] === b && c.areas[1] === a);
+  if (!other) return undefined;
+  return {
+    ...other,
+    areas: [a, b],
+    aboveOtherMedian: [other.aboveOtherMedian[1], other.aboveOtherMedian[0]],
+  };
+}

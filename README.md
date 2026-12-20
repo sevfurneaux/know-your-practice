@@ -1,6 +1,6 @@
 # Access Atlas
 
-An independent guide to NHS GP appointment activity, starting with Leeds and Bradford, built from published NHS England data.
+An independent guide to how GP practices across West Yorkshire book, staff and see patients, built from published NHS England data. It covers the five areas of NHS West Yorkshire: Leeds, Bradford District and Craven, Calderdale, Kirklees and Wakefield (257 practices).
 
 > **Not an NHS service.** Access Atlas is an independent project and is not affiliated with or endorsed by the NHS.
 
@@ -10,6 +10,7 @@ Work in progress. The site runs locally but isn't deployed yet.
 
 - **Done:** the data pipeline (Milestone 1). It loads NHS England's September 2026 files, validates every row, and matches NHS England's published national total exactly (34,134,084 appointments). See [docs/data-notes.md](docs/data-notes.md) for what the data looks like and the decisions it led to.
 - **Done:** the Leeds and Bradford pages (Milestone 2), with 13 months of data from October 2025 to October 2026. The Compare page counts how many months each pattern held, rather than relying on one month.
+- **Done:** extended from Leeds and Bradford to all of West Yorkshire, with an Areas page and a Compare page for any two areas.
 - **Done:** the overview, practice, sources and methodology pages. Every practice has a page with its 13-month history, shown within its area's range.
 - **Next:** deployment and the scheduled monthly data update.
 

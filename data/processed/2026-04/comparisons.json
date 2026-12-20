@@ -19,5 +19,194 @@
         "of": 56
       }
     ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "leeds",
+      "calderdale"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "leeds",
+        "practices": 43,
+        "of": 84
+      },
+      {
+        "area": "calderdale",
+        "practices": 9,
+        "of": 19
+      }
+    ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "leeds",
+      "kirklees"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "leeds",
+        "practices": 21,
+        "of": 84
+      },
+      {
+        "area": "kirklees",
+        "practices": 46,
+        "of": 63
+      }
+    ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "leeds",
+      "wakefield"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "leeds",
+        "practices": 22,
+        "of": 84
+      },
+      {
+        "area": "wakefield",
+        "practices": 26,
+        "of": 34
+      }
+    ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "bradford-district-and-craven",
+      "calderdale"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "bradford-district-and-craven",
+        "practices": 54,
+        "of": 56
+      },
+      {
+        "area": "calderdale",
+        "practices": 4,
+        "of": 19
+      }
+    ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "bradford-district-and-craven",
+      "kirklees"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "bradford-district-and-craven",
+        "practices": 34,
+        "of": 56
+      },
+      {
+        "area": "kirklees",
+        "practices": 30,
+        "of": 63
+      }
+    ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "bradford-district-and-craven",
+      "wakefield"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "bradford-district-and-craven",
+        "practices": 39,
+        "of": 56
+      },
+      {
+        "area": "wakefield",
+        "practices": 10,
+        "of": 34
+      }
+    ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "calderdale",
+      "kirklees"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "calderdale",
+        "practices": 5,
+        "of": 19
+      },
+      {
+        "area": "kirklees",
+        "practices": 48,
+        "of": 63
+      }
+    ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "calderdale",
+      "wakefield"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "calderdale",
+        "practices": 5,
+        "of": 19
+      },
+      {
+        "area": "wakefield",
+        "practices": 26,
+        "of": 34
+      }
+    ]
+  },
+  {
+    "reportingPeriod": "2026-04",
+    "areas": [
+      "kirklees",
+      "wakefield"
+    ],
+    "fullRangesOverlap": true,
+    "middleHalvesOverlap": true,
+    "aboveOtherMedian": [
+      {
+        "area": "kirklees",
+        "practices": 37,
+        "of": 63
+      },
+      {
+        "area": "wakefield",
+        "practices": 14,
+        "of": 34
+      }
+    ]
   }
 ]

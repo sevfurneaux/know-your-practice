@@ -184,3 +184,24 @@ The pipeline flags practices whose rate isn't comparable (`pipeline/comparabilit
 | Median                        |        530 |                          745 |
 | Highest                       |      1,001 |                        1,106 |
 | Above the other area's median |   12 of 83 |                     49 of 54 |
+
+## West Yorkshire (added December 2026)
+
+The site now covers all five Sub-ICB locations in NHS West Yorkshire ICB. The source files name them only as "NHS West Yorkshire ICB - <code>", so each code was confirmed from its practices' postcodes in the October 2026 mapping file:
+
+| Code  | Area                         | Practices | Postcode areas                |
+| ----- | ---------------------------- | --------- | ----------------------------- |
+| 15F   | Leeds                        | 84        | LS                            |
+| 36J   | Bradford District and Craven | 55        | BD (and Craven)               |
+| 02T   | Calderdale                   | 19        | HX 14, HD 4, OL 1 (Todmorden) |
+| X2C4Y | Kirklees                     | 65        | HD 37, WF 25 (Dewsbury), BD 3 |
+| 03R   | Wakefield                    | 34        | WF 33, LS 1                   |
+
+All 13 months from October 2025 build with every check passing. Kirklees shows 64 of 65 practices with appointment data each month.
+
+Decisions:
+
+- **University Health Centre (B85062)** in Kirklees was added to the student-practice list. The build's check caught its name. Its postcode, HD1 3AL, is on the University of Huddersfield campus. This needs a human check, as with the other two.
+- **Locala Kirklees SAS (Y00081)** is a Special Allocation Scheme service with 1 registered patient. It's already flagged as not comparable by the small-list rule.
+- **Search** treats LS, BD, HX, HD and WF as covered postcode areas. OL is left out because most of it is Greater Manchester; the one Todmorden practice is still found by name or district.
+- **Comparisons** are built for every pair of areas, so the Compare page can show any two.

@@ -4,6 +4,7 @@
  * one month's files, or a share of that month's own total.
  */
 import { formatPeriod, formatRate, listWords } from "@/lib/format";
+import { findComparison } from "./describe";
 import type { AppointmentBreakdown, AreaComparison, AreaMetrics, Spread } from "./schemas";
 
 export interface TimelinePoint {
@@ -118,7 +119,7 @@ export function describeMedianConsistency(a: Series, b: Series): string {
 /** How many months the middle halves of the two areas' practices overlapped. */
 export function describeOverlapMonths(months: MonthData[], areas: [string, string]): string | null {
   const rows = sortMonths(months).flatMap((m) => {
-    const c = m.comparisons.find((x) => x.areas[0] === areas[0] && x.areas[1] === areas[1]);
+    const c = findComparison(m.comparisons, areas[0], areas[1]);
     return c ? [{ period: m.period, overlap: c.middleHalvesOverlap }] : [];
   });
   if (rows.length === 0) return null;

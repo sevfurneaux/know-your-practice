@@ -106,7 +106,10 @@ export async function build({ period, refresh }: { period: string; refresh: bool
   const england = buildEngland(appts.practices, pats.practices, period);
   const areas = AREAS.map((area) => buildArea(area, appts.practices, pats.practices, period));
   const practices = buildPractices(appts.practices, pats.practices, AREAS);
-  const comparison = compareAreas(areas[0], areas[1], practices);
+  // Every pair of areas, in AREAS order, so the Compare page can show any two.
+  const comparisons = areas.flatMap((a, i) =>
+    areas.slice(i + 1).flatMap((b) => compareAreas(a, b, practices) ?? []),
+  );
   const studentReview = reviewStudentList(practices);
 
   const checks: Check[] = [
@@ -213,12 +216,7 @@ export async function build({ period, refresh }: { period: string; refresh: bool
     await writeJson(tempDir, "areas.json", z.array(AreaMetrics), areas),
     await writeJson(tempDir, "practices.json", z.array(PracticeMetrics), practices),
     await writeJson(tempDir, "matching-report.json", MatchingReport, matching),
-    await writeJson(
-      tempDir,
-      "comparisons.json",
-      z.array(AreaComparison),
-      comparison ? [comparison] : [],
-    ),
+    await writeJson(tempDir, "comparisons.json", z.array(AreaComparison), comparisons),
   ];
   const pipelineSeconds = Math.round((performance.now() - started) / 100) / 10;
   await writeJson(tempDir, "manifest.json", PeriodManifest, {
@@ -269,15 +267,8 @@ export async function build({ period, refresh }: { period: string; refresh: bool
       );
     }
   }
-  if (comparison) {
-    log(
-      `  Overlap: full ranges ${comparison.fullRangesOverlap ? "overlap" : "don't overlap"}, ` +
-        `middle halves ${comparison.middleHalvesOverlap ? "overlap" : "don't overlap"}; ` +
-        comparison.aboveOtherMedian
-          .map((x) => `${x.practices} of ${x.of} ${x.area} practices above the other's median`)
-          .join(", "),
-    );
-  }
+  const overlapping = comparisons.filter((c) => c.middleHalvesOverlap).length;
+  log(`  Pairs of areas whose middle halves overlap: ${overlapping} of ${comparisons.length}`);
   log(
     `  Matching: ${matching.matched} matched, ${matching.appointmentsOnly.length} appointments only, ` +
       `${matching.patientsOnly.length} patients only`,

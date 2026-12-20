@@ -8,6 +8,7 @@ import {
   describeNotComparable,
   describeOverlap,
   describeSpread,
+  findComparison,
   intervalShares,
   shares,
 } from "@/lib/data/describe";
@@ -99,5 +100,32 @@ describe("sentences from the data", () => {
       /^The middle halves .* overlap\./,
     );
     expect(describeOverlap(apart, leeds, bradford)).toMatch(/^The two areas' ranges don't overlap/);
+  });
+});
+
+describe("findComparison", () => {
+  const c = {
+    reportingPeriod: "2026-09",
+    areas: ["a", "b"] as [string, string],
+    fullRangesOverlap: true,
+    middleHalvesOverlap: true,
+    aboveOtherMedian: [
+      { area: "a", practices: 1, of: 10 },
+      { area: "b", practices: 7, of: 20 },
+    ] as AreaComparison["aboveOtherMedian"],
+  };
+
+  it("returns a stored pair as it is", () => {
+    expect(findComparison([c], "a", "b")).toBe(c);
+  });
+
+  it("flips a reversed pair to match the order asked for", () => {
+    const r = findComparison([c], "b", "a")!;
+    expect(r.areas).toEqual(["b", "a"]);
+    expect(r.aboveOtherMedian.map((x) => x.area)).toEqual(["b", "a"]);
+  });
+
+  it("returns nothing for an unknown pair", () => {
+    expect(findComparison([c], "a", "z")).toBeUndefined();
   });
 });

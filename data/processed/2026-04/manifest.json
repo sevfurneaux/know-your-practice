@@ -1,8 +1,8 @@
 {
   "reportingPeriod": "2026-04",
   "patientSnapshotDate": "2026-04-01",
-  "builtAt": "2026-12-20T09:51:02.225Z",
-  "pipelineSeconds": 7.6,
+  "builtAt": "2026-12-20T13:51:33.163Z",
+  "pipelineSeconds": 6.5,
   "sources": [
     {
       "id": "appointments",
@@ -112,6 +112,21 @@
       "name": "Bradford District and Craven (36J) is present in both sources",
       "passed": true,
       "detail": "57 of 58 practices included"
+    },
+    {
+      "name": "Calderdale (02T) is present in both sources",
+      "passed": true,
+      "detail": "19 of 20 practices included"
+    },
+    {
+      "name": "Kirklees (X2C4Y) is present in both sources",
+      "passed": true,
+      "detail": "64 of 65 practices included"
+    },
+    {
+      "name": "Wakefield (03R) is present in both sources",
+      "passed": true,
+      "detail": "34 of 34 practices included"
     },
     {
       "name": "No practice is in a different Sub-ICB in each source",

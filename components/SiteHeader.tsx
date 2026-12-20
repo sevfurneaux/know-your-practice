@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Logo } from "./Logo";
 import { NavLink } from "./NavLink";
 
-export function SiteHeader({ areas }: { areas: { slug: string; name: string }[] }) {
+export function SiteHeader() {
   return (
     <header className="site-header">
       <a href="#main" className="skip-link">
@@ -17,11 +17,9 @@ export function SiteHeader({ areas }: { areas: { slug: string; name: string }[] 
             <li>
               <NavLink href="/">Overview</NavLink>
             </li>
-            {areas.map((a) => (
-              <li key={a.slug}>
-                <NavLink href={`/explore/${a.slug}`}>{a.name}</NavLink>
-              </li>
-            ))}
+            <li>
+              <NavLink href="/explore">Areas</NavLink>
+            </li>
             <li>
               <NavLink href="/compare">Compare</NavLink>
             </li>

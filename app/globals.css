@@ -915,6 +915,8 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  /* About as wide as the search panel above, so the buttons sit in a block. */
+  max-width: 38rem;
   gap: 0.75rem;
   margin: 0;
   padding: 0;
@@ -1667,7 +1669,13 @@ a:hover {
 .area-switch:has(.area-switch__options span:nth-of-type(2) input:checked)
   .area-switch__panel:not(:nth-of-type(2)),
 .area-switch:has(.area-switch__options span:nth-of-type(3) input:checked)
-  .area-switch__panel:not(:nth-of-type(3)) {
+  .area-switch__panel:not(:nth-of-type(3)),
+.area-switch:has(.area-switch__options span:nth-of-type(4) input:checked)
+  .area-switch__panel:not(:nth-of-type(4)),
+.area-switch:has(.area-switch__options span:nth-of-type(5) input:checked)
+  .area-switch__panel:not(:nth-of-type(5)),
+.area-switch:has(.area-switch__options span:nth-of-type(6) input:checked)
+  .area-switch__panel:not(:nth-of-type(6)) {
   display: none;
 }
 
@@ -1824,4 +1832,125 @@ li:focus-within .share-tip__text {
   border-left: 2px dashed #18212f;
   border-right: 2px dashed #18212f;
   border-radius: 2px;
+}
+
+/* Phones: five areas in two columns, the last one full width. */
+@media (max-width: 40rem) {
+  .home__areas ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+
+  .home__areas li:last-child:nth-child(odd),
+  .area-switch__options span:last-child:nth-of-type(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .home__area {
+    height: 100%;
+    justify-content: center;
+    padding: 0.6rem 0.75rem;
+    line-height: 1.2;
+  }
+}
+
+/* Areas page */
+
+.area-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.area-card__name a {
+  text-decoration: none;
+}
+
+.area-card__name a:hover,
+.area-card__name a:focus-visible {
+  text-decoration: underline;
+}
+
+.area-card__lists {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0.85rem 0 0;
+  border-top: 1px solid var(--colour-border);
+  list-style: none;
+  font-weight: 600;
+}
+
+/* Compare: choose the two areas. */
+
+.compare-chooser {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.compare-chooser__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.compare-chooser__label {
+  min-width: 5rem;
+  font-weight: 600;
+  color: var(--colour-muted);
+}
+
+.compare-chooser ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.compare-chooser a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: #eef1f4;
+  color: var(--colour-primary-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.compare-chooser a:hover,
+.compare-chooser a:focus-visible {
+  background: #dfe6ec;
+}
+
+.compare-chooser a[aria-current="page"] {
+  background: var(--colour-primary);
+  color: #ffffff;
+}
+
+@media (forced-colors: active) {
+  .compare-chooser a[aria-current="page"] {
+    outline: 2px solid Highlight;
+  }
+}
+
+/* Same serif as "Find your GP practice". */
+.home__areas > p {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  color: var(--colour-text);
+}
+
+.home__areas {
+  margin-top: 0.75rem;
 }

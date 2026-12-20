@@ -42,7 +42,10 @@ describe("reviewStudentList", () => {
         { odsCode: "A00009", name: "FIXTURE UNIVERSITY HEALTH CENTRE" },
         { odsCode: "A00010", name: "FIXTURE STUDENTS UNION SURGERY" },
       ]),
-    ).toEqual({ missing: ["B83051"], unlisted: ["A00009 FIXTURE UNIVERSITY HEALTH CENTRE"] });
+    ).toEqual({
+      missing: ["B83051", "B85062"],
+      unlisted: ["A00009 FIXTURE UNIVERSITY HEALTH CENTRE"],
+    });
   });
 });
 

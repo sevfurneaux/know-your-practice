@@ -17,7 +17,7 @@ const sourceSerif = Source_Serif_4({
 export const metadata: Metadata = {
   title: { default: "Access Atlas", template: "%s · Access Atlas" },
   description:
-    "An independent guide to NHS GP practice appointment activity in Leeds and Bradford, built from published NHS England data. Not an NHS service.",
+    "An independent guide to how GP practices in West Yorkshire book, staff and see patients, built from published NHS England data. Not an NHS service.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

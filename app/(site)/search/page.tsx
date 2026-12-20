@@ -9,7 +9,7 @@ import { formatPercent, formatPeriod, shareLevel } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Search",
-  description: "Find a GP practice in Leeds or Bradford District and Craven.",
+  description: "Find a GP practice in West Yorkshire.",
   robots: { index: false },
 };
 

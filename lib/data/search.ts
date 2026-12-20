@@ -2,6 +2,7 @@
  * Practice search. Pure functions over a small index, so it runs in the
  * browser with no server and can be tested directly.
  */
+import { REGION } from "@/lib/site";
 
 export interface SearchEntry {
   odsCode: string;
@@ -21,8 +22,13 @@ const OUTWARD = /^[A-Z]{1,2}\d[A-Z\d]?$/;
 const FULL_OR_PARTIAL_POSTCODE = /^[A-Z]{1,2}\d[A-Z\d]?\d[A-Z]{0,2}$/;
 const ODS = /^[A-Z]\d{5}$/;
 
-/** Postcode areas the site covers: Leeds (LS) and Bradford District and Craven (BD). */
-export const COVERED_POSTCODE_AREAS = ["LS", "BD"];
+/**
+ * Postcode areas the site covers, for the "outside the area" message: LS,
+ * BD, HX (Halifax), HD (Huddersfield) and WF (Wakefield and Dewsbury). One
+ * Calderdale practice is in OL14 (Todmorden); a search for it still finds
+ * it, but OL as a whole is mostly Greater Manchester, so it isn't listed.
+ */
+export const COVERED_POSTCODE_AREAS = ["LS", "BD", "HX", "HD", "WF"];
 
 function compact(value: string): string {
   return value.replace(/\s+/g, "").toUpperCase();
@@ -75,9 +81,9 @@ export function noResultsMessage(query: string): string {
   if (looksLikePostcode(query)) {
     const area = compact(query).match(/^[A-Z]{1,2}/)?.[0] ?? "";
     if (!COVERED_POSTCODE_AREAS.includes(area)) {
-      return "Access Atlas only covers Leeds and Bradford District and Craven so far. Your postcode is outside those areas.";
+      return `Access Atlas only covers ${REGION} so far. Your postcode is outside it.`;
     }
-    return "No practice in Leeds or Bradford District and Craven has that postcode. Try your practice's name, or a postcode district such as LS6.";
+    return `No practice in ${REGION} has that postcode. Try your practice's name, or a postcode district such as LS6.`;
   }
   return "No practices match. Try part of the name, a postcode district such as LS6, or the practice's ODS code.";
 }

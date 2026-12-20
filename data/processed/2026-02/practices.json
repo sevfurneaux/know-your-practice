@@ -2339,6 +2339,3288 @@
     "notComparable": []
   },
   {
+    "appointments": 7632,
+    "intervals": {
+      "Same Day": 4910,
+      "1 Day": 355,
+      "2 to 7 Days": 809,
+      "8 to 14 Days": 706,
+      "15 to 21 Days": 340,
+      "22 to 28 Days": 266,
+      "More than 28 Days": 245,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 3172,
+      "Telephone": 1736,
+      "Video Conference/Online": 1884,
+      "Home Visit": 9,
+      "Unknown": 831
+    },
+    "statuses": {
+      "Attended": 7151,
+      "DNA": 245,
+      "Unknown": 236
+    },
+    "hcpTypes": {
+      "GP": 2593,
+      "Other Practice staff": 4217,
+      "Unknown": 822
+    },
+    "odsCode": "B84001",
+    "name": "STATION ROAD SURGERY",
+    "postcode": "HX6 3AB",
+    "pcnCode": "U53279",
+    "pcnName": "CALDER & RYBURN PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 10189,
+    "appointmentsPer1000": 749.043085680636,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2988,
+    "intervals": {
+      "Same Day": 1413,
+      "1 Day": 143,
+      "2 to 7 Days": 484,
+      "8 to 14 Days": 413,
+      "15 to 21 Days": 246,
+      "22 to 28 Days": 167,
+      "More than 28 Days": 122,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2176,
+      "Telephone": 574,
+      "Video Conference/Online": 210,
+      "Home Visit": 21,
+      "Unknown": 7
+    },
+    "statuses": {
+      "Attended": 2669,
+      "DNA": 62,
+      "Unknown": 257
+    },
+    "hcpTypes": {
+      "GP": 1085,
+      "Other Practice staff": 1903,
+      "Unknown": 0
+    },
+    "odsCode": "B84003",
+    "name": "RYDINGS HALL SURGERY",
+    "postcode": "HD6 1AT",
+    "pcnCode": "U50996",
+    "pcnName": "LOWER VALLEY PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 7727,
+    "appointmentsPer1000": 386.69600103533065,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 9930,
+    "intervals": {
+      "Same Day": 3379,
+      "1 Day": 393,
+      "2 to 7 Days": 1759,
+      "8 to 14 Days": 2215,
+      "15 to 21 Days": 961,
+      "22 to 28 Days": 636,
+      "More than 28 Days": 586,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 8205,
+      "Telephone": 844,
+      "Video Conference/Online": 509,
+      "Home Visit": 48,
+      "Unknown": 324
+    },
+    "statuses": {
+      "Attended": 9048,
+      "DNA": 419,
+      "Unknown": 463
+    },
+    "hcpTypes": {
+      "GP": 3969,
+      "Other Practice staff": 5637,
+      "Unknown": 324
+    },
+    "odsCode": "B84004",
+    "name": "HEBDEN BRIDGE GROUP PRACTICE",
+    "postcode": "HX7 7BZ",
+    "pcnCode": "U81415",
+    "pcnName": "UPPER CALDER VALLEY PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 18577,
+    "appointmentsPer1000": 534.5319481078753,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6090,
+    "intervals": {
+      "Same Day": 1011,
+      "1 Day": 462,
+      "2 to 7 Days": 1227,
+      "8 to 14 Days": 1431,
+      "15 to 21 Days": 950,
+      "22 to 28 Days": 567,
+      "More than 28 Days": 435,
+      "Unknown / Data Issue": 7
+    },
+    "modes": {
+      "Face-to-Face": 4866,
+      "Telephone": 997,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 227
+    },
+    "statuses": {
+      "Attended": 5226,
+      "DNA": 254,
+      "Unknown": 610
+    },
+    "hcpTypes": {
+      "GP": 2284,
+      "Other Practice staff": 3639,
+      "Unknown": 167
+    },
+    "odsCode": "B84006",
+    "name": "TODMORDEN GROUP PRACTICE",
+    "postcode": "OL14 5RN",
+    "pcnCode": "U81415",
+    "pcnName": "UPPER CALDER VALLEY PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 16041,
+    "appointmentsPer1000": 379.65214138769403,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 7599,
+    "intervals": {
+      "Same Day": 3860,
+      "1 Day": 296,
+      "2 to 7 Days": 1150,
+      "8 to 14 Days": 888,
+      "15 to 21 Days": 556,
+      "22 to 28 Days": 310,
+      "More than 28 Days": 537,
+      "Unknown / Data Issue": 2
+    },
+    "modes": {
+      "Face-to-Face": 3681,
+      "Telephone": 1053,
+      "Video Conference/Online": 2637,
+      "Home Visit": 9,
+      "Unknown": 219
+    },
+    "statuses": {
+      "Attended": 7037,
+      "DNA": 138,
+      "Unknown": 424
+    },
+    "hcpTypes": {
+      "GP": 4399,
+      "Other Practice staff": 2982,
+      "Unknown": 218
+    },
+    "odsCode": "B84007",
+    "name": "BRIG ROYD SURGERY",
+    "postcode": "HX6 4BN",
+    "pcnCode": "U53279",
+    "pcnName": "CALDER & RYBURN PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 10600,
+    "appointmentsPer1000": 716.8867924528302,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 9014,
+    "intervals": {
+      "Same Day": 4471,
+      "1 Day": 567,
+      "2 to 7 Days": 922,
+      "8 to 14 Days": 1104,
+      "15 to 21 Days": 1418,
+      "22 to 28 Days": 343,
+      "More than 28 Days": 189,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3876,
+      "Telephone": 3028,
+      "Video Conference/Online": 1890,
+      "Home Visit": 111,
+      "Unknown": 109
+    },
+    "statuses": {
+      "Attended": 8527,
+      "DNA": 177,
+      "Unknown": 310
+    },
+    "hcpTypes": {
+      "GP": 2654,
+      "Other Practice staff": 6316,
+      "Unknown": 44
+    },
+    "odsCode": "B84008",
+    "name": "THE NORTHOLME PRACTICE",
+    "postcode": "HX3 8AF",
+    "pcnCode": "U50996",
+    "pcnName": "LOWER VALLEY PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 16442,
+    "appointmentsPer1000": 548.2301423184527,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5761,
+    "intervals": {
+      "Same Day": 2085,
+      "1 Day": 634,
+      "2 to 7 Days": 1020,
+      "8 to 14 Days": 653,
+      "15 to 21 Days": 527,
+      "22 to 28 Days": 631,
+      "More than 28 Days": 209,
+      "Unknown / Data Issue": 2
+    },
+    "modes": {
+      "Face-to-Face": 3379,
+      "Telephone": 1922,
+      "Video Conference/Online": 205,
+      "Home Visit": 19,
+      "Unknown": 236
+    },
+    "statuses": {
+      "Attended": 5485,
+      "DNA": 111,
+      "Unknown": 165
+    },
+    "hcpTypes": {
+      "GP": 2261,
+      "Other Practice staff": 3292,
+      "Unknown": 208
+    },
+    "odsCode": "B84009",
+    "name": "STAINLAND ROAD MEDICAL CENTRE",
+    "postcode": "HX4 8BD",
+    "pcnCode": "U53279",
+    "pcnName": "CALDER & RYBURN PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 11540,
+    "appointmentsPer1000": 499.2201039861352,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5777,
+    "intervals": {
+      "Same Day": 3713,
+      "1 Day": 501,
+      "2 to 7 Days": 711,
+      "8 to 14 Days": 284,
+      "15 to 21 Days": 316,
+      "22 to 28 Days": 186,
+      "More than 28 Days": 66,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4509,
+      "Telephone": 951,
+      "Video Conference/Online": 246,
+      "Home Visit": 0,
+      "Unknown": 71
+    },
+    "statuses": {
+      "Attended": 5548,
+      "DNA": 139,
+      "Unknown": 90
+    },
+    "hcpTypes": {
+      "GP": 944,
+      "Other Practice staff": 4787,
+      "Unknown": 46
+    },
+    "odsCode": "B84010",
+    "name": "KEIGHLEY ROAD SURGERY",
+    "postcode": "HX2 9LL",
+    "pcnCode": "U84379",
+    "pcnName": "NORTH HALIFAX PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 10093,
+    "appointmentsPer1000": 572.3768948776379,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5009,
+    "intervals": {
+      "Same Day": 1772,
+      "1 Day": 212,
+      "2 to 7 Days": 748,
+      "8 to 14 Days": 743,
+      "15 to 21 Days": 566,
+      "22 to 28 Days": 426,
+      "More than 28 Days": 542,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2911,
+      "Telephone": 2079,
+      "Video Conference/Online": 0,
+      "Home Visit": 19,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 4705,
+      "DNA": 166,
+      "Unknown": 138
+    },
+    "hcpTypes": {
+      "GP": 2447,
+      "Other Practice staff": 2557,
+      "Unknown": 5
+    },
+    "odsCode": "B84011",
+    "name": "CHURCH LANE SURGERY",
+    "postcode": "HD6 1AT",
+    "pcnCode": "U50996",
+    "pcnName": "LOWER VALLEY PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 10984,
+    "appointmentsPer1000": 456.0269482884195,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 11370,
+    "intervals": {
+      "Same Day": 5596,
+      "1 Day": 850,
+      "2 to 7 Days": 1799,
+      "8 to 14 Days": 1448,
+      "15 to 21 Days": 876,
+      "22 to 28 Days": 446,
+      "More than 28 Days": 353,
+      "Unknown / Data Issue": 2
+    },
+    "modes": {
+      "Face-to-Face": 8635,
+      "Telephone": 1741,
+      "Video Conference/Online": 369,
+      "Home Visit": 213,
+      "Unknown": 412
+    },
+    "statuses": {
+      "Attended": 10157,
+      "DNA": 653,
+      "Unknown": 560
+    },
+    "hcpTypes": {
+      "GP": 5670,
+      "Other Practice staff": 5336,
+      "Unknown": 364
+    },
+    "odsCode": "B84012",
+    "name": "SPRING HALL GROUP PRACTICE",
+    "postcode": "HX1 4JG",
+    "pcnCode": "U34742",
+    "pcnName": "CENTRAL HALIFAX PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 28556,
+    "appointmentsPer1000": 398.16500910491663,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4251,
+    "intervals": {
+      "Same Day": 2266,
+      "1 Day": 402,
+      "2 to 7 Days": 626,
+      "8 to 14 Days": 594,
+      "15 to 21 Days": 216,
+      "22 to 28 Days": 100,
+      "More than 28 Days": 47,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2966,
+      "Telephone": 1214,
+      "Video Conference/Online": 0,
+      "Home Visit": 71,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 4057,
+      "DNA": 125,
+      "Unknown": 69
+    },
+    "hcpTypes": {
+      "GP": 1566,
+      "Other Practice staff": 2685,
+      "Unknown": 0
+    },
+    "odsCode": "B84013",
+    "name": "PLANE TREES GROUP PRACTICE",
+    "postcode": "HX2 0QL",
+    "pcnCode": "U84379",
+    "pcnName": "NORTH HALIFAX PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 9326,
+    "appointmentsPer1000": 455.82243191078703,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1932,
+    "intervals": {
+      "Same Day": 691,
+      "1 Day": 114,
+      "2 to 7 Days": 328,
+      "8 to 14 Days": 268,
+      "15 to 21 Days": 282,
+      "22 to 28 Days": 145,
+      "More than 28 Days": 104,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1581,
+      "Telephone": 223,
+      "Video Conference/Online": 0,
+      "Home Visit": 3,
+      "Unknown": 125
+    },
+    "statuses": {
+      "Attended": 1802,
+      "DNA": 72,
+      "Unknown": 58
+    },
+    "hcpTypes": {
+      "GP": 885,
+      "Other Practice staff": 924,
+      "Unknown": 123
+    },
+    "odsCode": "B84014",
+    "name": "RASTRICK HEALTH CENTRE",
+    "postcode": "HD6 3NA",
+    "pcnCode": "U50996",
+    "pcnName": "LOWER VALLEY PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 5563,
+    "appointmentsPer1000": 347.29462520222904,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6451,
+    "intervals": {
+      "Same Day": 2327,
+      "1 Day": 359,
+      "2 to 7 Days": 759,
+      "8 to 14 Days": 777,
+      "15 to 21 Days": 502,
+      "22 to 28 Days": 545,
+      "More than 28 Days": 1179,
+      "Unknown / Data Issue": 3
+    },
+    "modes": {
+      "Face-to-Face": 3617,
+      "Telephone": 1127,
+      "Video Conference/Online": 1270,
+      "Home Visit": 0,
+      "Unknown": 437
+    },
+    "statuses": {
+      "Attended": 5487,
+      "DNA": 167,
+      "Unknown": 797
+    },
+    "hcpTypes": {
+      "GP": 2614,
+      "Other Practice staff": 3566,
+      "Unknown": 271
+    },
+    "odsCode": "B84016",
+    "name": "BANKFIELD SURGERY",
+    "postcode": "HX5 9BA",
+    "pcnCode": "U53279",
+    "pcnName": "CALDER & RYBURN PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 11356,
+    "appointmentsPer1000": 568.0697428672067,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 7658,
+    "intervals": {
+      "Same Day": 3324,
+      "1 Day": 259,
+      "2 to 7 Days": 1074,
+      "8 to 14 Days": 1038,
+      "15 to 21 Days": 453,
+      "22 to 28 Days": 731,
+      "More than 28 Days": 779,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4863,
+      "Telephone": 2589,
+      "Video Conference/Online": 0,
+      "Home Visit": 42,
+      "Unknown": 164
+    },
+    "statuses": {
+      "Attended": 6725,
+      "DNA": 398,
+      "Unknown": 535
+    },
+    "hcpTypes": {
+      "GP": 2202,
+      "Other Practice staff": 5409,
+      "Unknown": 47
+    },
+    "odsCode": "B84019",
+    "name": "THE BOULEVARD MEDICAL PRACTICE",
+    "postcode": "HX1 2ES",
+    "pcnCode": "U34742",
+    "pcnName": "CENTRAL HALIFAX PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 17110,
+    "appointmentsPer1000": 447.57451782583286,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3649,
+    "intervals": {
+      "Same Day": 1647,
+      "1 Day": 236,
+      "2 to 7 Days": 423,
+      "8 to 14 Days": 383,
+      "15 to 21 Days": 364,
+      "22 to 28 Days": 389,
+      "More than 28 Days": 207,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2648,
+      "Telephone": 269,
+      "Video Conference/Online": 620,
+      "Home Visit": 52,
+      "Unknown": 60
+    },
+    "statuses": {
+      "Attended": 3383,
+      "DNA": 122,
+      "Unknown": 144
+    },
+    "hcpTypes": {
+      "GP": 2211,
+      "Other Practice staff": 1386,
+      "Unknown": 52
+    },
+    "odsCode": "B84021",
+    "name": "KING CROSS PRACTICE",
+    "postcode": "HX1 3LW",
+    "pcnCode": "U34742",
+    "pcnName": "CENTRAL HALIFAX PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 8671,
+    "appointmentsPer1000": 420.8280475147042,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4408,
+    "intervals": {
+      "Same Day": 2773,
+      "1 Day": 226,
+      "2 to 7 Days": 666,
+      "8 to 14 Days": 510,
+      "15 to 21 Days": 174,
+      "22 to 28 Days": 40,
+      "More than 28 Days": 16,
+      "Unknown / Data Issue": 3
+    },
+    "modes": {
+      "Face-to-Face": 2611,
+      "Telephone": 1568,
+      "Video Conference/Online": 37,
+      "Home Visit": 105,
+      "Unknown": 87
+    },
+    "statuses": {
+      "Attended": 4046,
+      "DNA": 209,
+      "Unknown": 153
+    },
+    "hcpTypes": {
+      "GP": 2318,
+      "Other Practice staff": 2077,
+      "Unknown": 13
+    },
+    "odsCode": "B84612",
+    "name": "LISTER LANE SURGERY",
+    "postcode": "HX1 5AX",
+    "pcnCode": "U",
+    "pcnName": "Unallocated",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 9046,
+    "appointmentsPer1000": 487.2871987618837,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4033,
+    "intervals": {
+      "Same Day": 1747,
+      "1 Day": 232,
+      "2 to 7 Days": 185,
+      "8 to 14 Days": 540,
+      "15 to 21 Days": 212,
+      "22 to 28 Days": 746,
+      "More than 28 Days": 371,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3032,
+      "Telephone": 865,
+      "Video Conference/Online": 1,
+      "Home Visit": 0,
+      "Unknown": 135
+    },
+    "statuses": {
+      "Attended": 3564,
+      "DNA": 149,
+      "Unknown": 320
+    },
+    "hcpTypes": {
+      "GP": 1770,
+      "Other Practice staff": 2245,
+      "Unknown": 18
+    },
+    "odsCode": "B84613",
+    "name": "BEECHWOOD MEDICAL CENTRE",
+    "postcode": "HX2 8AL",
+    "pcnCode": "U84379",
+    "pcnName": "NORTH HALIFAX PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 10724,
+    "appointmentsPer1000": 376.0723610593063,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4862,
+    "intervals": {
+      "Same Day": 2344,
+      "1 Day": 731,
+      "2 to 7 Days": 1028,
+      "8 to 14 Days": 295,
+      "15 to 21 Days": 206,
+      "22 to 28 Days": 149,
+      "More than 28 Days": 109,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2304,
+      "Telephone": 2484,
+      "Video Conference/Online": 5,
+      "Home Visit": 0,
+      "Unknown": 69
+    },
+    "statuses": {
+      "Attended": 4535,
+      "DNA": 183,
+      "Unknown": 144
+    },
+    "hcpTypes": {
+      "GP": 818,
+      "Other Practice staff": 3989,
+      "Unknown": 55
+    },
+    "odsCode": "B84618",
+    "name": "CARITAS GROUP PRACTICE",
+    "postcode": "HX3 6EL",
+    "pcnCode": "U84379",
+    "pcnName": "NORTH HALIFAX PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 7953,
+    "appointmentsPer1000": 611.3416320885201,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2911,
+    "intervals": {
+      "Same Day": 1359,
+      "1 Day": 178,
+      "2 to 7 Days": 446,
+      "8 to 14 Days": 325,
+      "15 to 21 Days": 216,
+      "22 to 28 Days": 140,
+      "More than 28 Days": 181,
+      "Unknown / Data Issue": 66
+    },
+    "modes": {
+      "Face-to-Face": 1907,
+      "Telephone": 787,
+      "Video Conference/Online": 212,
+      "Home Visit": 0,
+      "Unknown": 5
+    },
+    "statuses": {
+      "Attended": 2779,
+      "DNA": 81,
+      "Unknown": 51
+    },
+    "hcpTypes": {
+      "GP": 1140,
+      "Other Practice staff": 1768,
+      "Unknown": 3
+    },
+    "odsCode": "B84623",
+    "name": "LONGROYDE SURGERY",
+    "postcode": "HD6 3HT",
+    "pcnCode": "U50996",
+    "pcnName": "LOWER VALLEY PCN",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 5126,
+    "appointmentsPer1000": 567.8891923527116,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3279,
+    "intervals": {
+      "Same Day": 1485,
+      "1 Day": 163,
+      "2 to 7 Days": 435,
+      "8 to 14 Days": 667,
+      "15 to 21 Days": 350,
+      "22 to 28 Days": 108,
+      "More than 28 Days": 71,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2283,
+      "Telephone": 774,
+      "Video Conference/Online": 146,
+      "Home Visit": 13,
+      "Unknown": 63
+    },
+    "statuses": {
+      "Attended": 3021,
+      "DNA": 96,
+      "Unknown": 162
+    },
+    "hcpTypes": {
+      "GP": 801,
+      "Other Practice staff": 2416,
+      "Unknown": 62
+    },
+    "odsCode": "B85001",
+    "name": "PARKVIEW SURGERY",
+    "postcode": "BD19 5AP",
+    "pcnCode": "U54372",
+    "pcnName": "SPEN HEALTH & WELLBEING PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6728,
+    "appointmentsPer1000": 487.3662306777646,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1915,
+    "intervals": {
+      "Same Day": 441,
+      "1 Day": 117,
+      "2 to 7 Days": 357,
+      "8 to 14 Days": 442,
+      "15 to 21 Days": 215,
+      "22 to 28 Days": 135,
+      "More than 28 Days": 208,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1548,
+      "Telephone": 251,
+      "Video Conference/Online": 86,
+      "Home Visit": 27,
+      "Unknown": 3
+    },
+    "statuses": {
+      "Attended": 1735,
+      "DNA": 81,
+      "Unknown": 99
+    },
+    "hcpTypes": {
+      "GP": 840,
+      "Other Practice staff": 1073,
+      "Unknown": 2
+    },
+    "odsCode": "B85002",
+    "name": "DEARNE VALLEY HEALTH CENTRE",
+    "postcode": "HD8 9JL",
+    "pcnCode": "U79310",
+    "pcnName": "THE MAST PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 4611,
+    "appointmentsPer1000": 415.3112123183691,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4812,
+    "intervals": {
+      "Same Day": 1699,
+      "1 Day": 710,
+      "2 to 7 Days": 789,
+      "8 to 14 Days": 618,
+      "15 to 21 Days": 304,
+      "22 to 28 Days": 190,
+      "More than 28 Days": 502,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4658,
+      "Telephone": 49,
+      "Video Conference/Online": 27,
+      "Home Visit": 9,
+      "Unknown": 69
+    },
+    "statuses": {
+      "Attended": 4294,
+      "DNA": 226,
+      "Unknown": 292
+    },
+    "hcpTypes": {
+      "GP": 876,
+      "Other Practice staff": 3867,
+      "Unknown": 69
+    },
+    "odsCode": "B85004",
+    "name": "CALDER VIEW SURGERY",
+    "postcode": "WF13 1HN",
+    "pcnCode": "U60176",
+    "pcnName": "3 CENTRES PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6113,
+    "appointmentsPer1000": 787.1748732210044,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2794,
+    "intervals": {
+      "Same Day": 1399,
+      "1 Day": 65,
+      "2 to 7 Days": 240,
+      "8 to 14 Days": 427,
+      "15 to 21 Days": 302,
+      "22 to 28 Days": 242,
+      "More than 28 Days": 119,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2391,
+      "Telephone": 403,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 2661,
+      "DNA": 50,
+      "Unknown": 83
+    },
+    "hcpTypes": {
+      "GP": 1273,
+      "Other Practice staff": 1521,
+      "Unknown": 0
+    },
+    "odsCode": "B85005",
+    "name": "SHEPLEY PRIMARY CARE LIMITED",
+    "postcode": "HD8 8DJ",
+    "pcnCode": "U79310",
+    "pcnName": "THE MAST PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6705,
+    "appointmentsPer1000": 416.7039522744221,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 7391,
+    "intervals": {
+      "Same Day": 2099,
+      "1 Day": 1087,
+      "2 to 7 Days": 1347,
+      "8 to 14 Days": 910,
+      "15 to 21 Days": 552,
+      "22 to 28 Days": 563,
+      "More than 28 Days": 833,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 5785,
+      "Telephone": 1501,
+      "Video Conference/Online": 15,
+      "Home Visit": 0,
+      "Unknown": 90
+    },
+    "statuses": {
+      "Attended": 6848,
+      "DNA": 266,
+      "Unknown": 277
+    },
+    "hcpTypes": {
+      "GP": 3006,
+      "Other Practice staff": 4320,
+      "Unknown": 65
+    },
+    "odsCode": "B85006",
+    "name": "ELMWOOD FAMILY DOCTORS",
+    "postcode": "HD9 3TR",
+    "pcnCode": "U69551",
+    "pcnName": "THE VALLEYS HEALTH & SOCIAL CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 15354,
+    "appointmentsPer1000": 481.37293213494854,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2645,
+    "intervals": {
+      "Same Day": 974,
+      "1 Day": 205,
+      "2 to 7 Days": 763,
+      "8 to 14 Days": 312,
+      "15 to 21 Days": 130,
+      "22 to 28 Days": 155,
+      "More than 28 Days": 106,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1847,
+      "Telephone": 643,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 155
+    },
+    "statuses": {
+      "Attended": 2314,
+      "DNA": 122,
+      "Unknown": 209
+    },
+    "hcpTypes": {
+      "GP": 509,
+      "Other Practice staff": 1981,
+      "Unknown": 155
+    },
+    "odsCode": "B85008",
+    "name": "BATLEY HEALTH CENTRE SURGERY",
+    "postcode": "WF17 5ED",
+    "pcnCode": "U63540",
+    "pcnName": "BATLEY BIRSTALL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6221,
+    "appointmentsPer1000": 425.1728018003537,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4735,
+    "intervals": {
+      "Same Day": 2196,
+      "1 Day": 148,
+      "2 to 7 Days": 928,
+      "8 to 14 Days": 883,
+      "15 to 21 Days": 316,
+      "22 to 28 Days": 146,
+      "More than 28 Days": 118,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3123,
+      "Telephone": 1573,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 39
+    },
+    "statuses": {
+      "Attended": 4441,
+      "DNA": 145,
+      "Unknown": 149
+    },
+    "hcpTypes": {
+      "GP": 2392,
+      "Other Practice staff": 2304,
+      "Unknown": 39
+    },
+    "odsCode": "B85009",
+    "name": "NORTH ROAD SUITE,RAVENSTHORPE HEALTH CTR",
+    "postcode": "WF13 3JY",
+    "pcnCode": "U60176",
+    "pcnName": "3 CENTRES PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 8648,
+    "appointmentsPer1000": 547.5254394079557,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3502,
+    "intervals": {
+      "Same Day": 685,
+      "1 Day": 341,
+      "2 to 7 Days": 942,
+      "8 to 14 Days": 629,
+      "15 to 21 Days": 317,
+      "22 to 28 Days": 435,
+      "More than 28 Days": 147,
+      "Unknown / Data Issue": 6
+    },
+    "modes": {
+      "Face-to-Face": 1903,
+      "Telephone": 558,
+      "Video Conference/Online": 918,
+      "Home Visit": 0,
+      "Unknown": 123
+    },
+    "statuses": {
+      "Attended": 3297,
+      "DNA": 163,
+      "Unknown": 42
+    },
+    "hcpTypes": {
+      "GP": 1200,
+      "Other Practice staff": 2189,
+      "Unknown": 113
+    },
+    "odsCode": "B85010",
+    "name": "DALTON SURGERY",
+    "postcode": "HD5 8DY",
+    "pcnCode": "U38221",
+    "pcnName": "TOLSON CARE PARTNERSHIP PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 7156,
+    "appointmentsPer1000": 489.3795416433762,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6624,
+    "intervals": {
+      "Same Day": 3582,
+      "1 Day": 182,
+      "2 to 7 Days": 720,
+      "8 to 14 Days": 1002,
+      "15 to 21 Days": 679,
+      "22 to 28 Days": 335,
+      "More than 28 Days": 121,
+      "Unknown / Data Issue": 3
+    },
+    "modes": {
+      "Face-to-Face": 4742,
+      "Telephone": 1733,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 149
+    },
+    "statuses": {
+      "Attended": 6123,
+      "DNA": 180,
+      "Unknown": 321
+    },
+    "hcpTypes": {
+      "GP": 4552,
+      "Other Practice staff": 1947,
+      "Unknown": 125
+    },
+    "odsCode": "B85012",
+    "name": "UNDERCLIFFE SURGERY",
+    "postcode": "WF16 0HH",
+    "pcnCode": "U54372",
+    "pcnName": "SPEN HEALTH & WELLBEING PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 10758,
+    "appointmentsPer1000": 615.7278304517569,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5889,
+    "intervals": {
+      "Same Day": 2085,
+      "1 Day": 1355,
+      "2 to 7 Days": 1035,
+      "8 to 14 Days": 687,
+      "15 to 21 Days": 227,
+      "22 to 28 Days": 134,
+      "More than 28 Days": 364,
+      "Unknown / Data Issue": 2
+    },
+    "modes": {
+      "Face-to-Face": 3505,
+      "Telephone": 2239,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 145
+    },
+    "statuses": {
+      "Attended": 5581,
+      "DNA": 108,
+      "Unknown": 200
+    },
+    "hcpTypes": {
+      "GP": 1575,
+      "Other Practice staff": 4197,
+      "Unknown": 117
+    },
+    "odsCode": "B85014",
+    "name": "BROOKROYD HOUSE",
+    "postcode": "WF16 0HH",
+    "pcnCode": "U54372",
+    "pcnName": "SPEN HEALTH & WELLBEING PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 9324,
+    "appointmentsPer1000": 631.5958815958817,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5981,
+    "intervals": {
+      "Same Day": 3316,
+      "1 Day": 421,
+      "2 to 7 Days": 1315,
+      "8 to 14 Days": 424,
+      "15 to 21 Days": 159,
+      "22 to 28 Days": 124,
+      "More than 28 Days": 148,
+      "Unknown / Data Issue": 74
+    },
+    "modes": {
+      "Face-to-Face": 3463,
+      "Telephone": 318,
+      "Video Conference/Online": 2129,
+      "Home Visit": 0,
+      "Unknown": 71
+    },
+    "statuses": {
+      "Attended": 5428,
+      "DNA": 114,
+      "Unknown": 439
+    },
+    "hcpTypes": {
+      "GP": 1843,
+      "Other Practice staff": 4067,
+      "Unknown": 71
+    },
+    "odsCode": "B85015",
+    "name": "WELLINGTON HOUSE",
+    "postcode": "WF17 5DN",
+    "pcnCode": "U63540",
+    "pcnName": "BATLEY BIRSTALL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 8404,
+    "appointmentsPer1000": 711.6849119466921,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3396,
+    "intervals": {
+      "Same Day": 1417,
+      "1 Day": 300,
+      "2 to 7 Days": 344,
+      "8 to 14 Days": 687,
+      "15 to 21 Days": 251,
+      "22 to 28 Days": 203,
+      "More than 28 Days": 194,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3070,
+      "Telephone": 268,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 58
+    },
+    "statuses": {
+      "Attended": 3141,
+      "DNA": 146,
+      "Unknown": 109
+    },
+    "hcpTypes": {
+      "GP": 2167,
+      "Other Practice staff": 1178,
+      "Unknown": 51
+    },
+    "odsCode": "B85016",
+    "name": "MELTHAM ROAD SURGERY",
+    "postcode": "HD1 3UP",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 10696,
+    "appointmentsPer1000": 317.5018698578908,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6100,
+    "intervals": {
+      "Same Day": 2686,
+      "1 Day": 485,
+      "2 to 7 Days": 1459,
+      "8 to 14 Days": 801,
+      "15 to 21 Days": 185,
+      "22 to 28 Days": 153,
+      "More than 28 Days": 331,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 5334,
+      "Telephone": 647,
+      "Video Conference/Online": 20,
+      "Home Visit": 28,
+      "Unknown": 71
+    },
+    "statuses": {
+      "Attended": 5539,
+      "DNA": 194,
+      "Unknown": 367
+    },
+    "hcpTypes": {
+      "GP": 2077,
+      "Other Practice staff": 4009,
+      "Unknown": 14
+    },
+    "odsCode": "B85018",
+    "name": "GROVE HOUSE SURGERY",
+    "postcode": "WF17 5SS",
+    "pcnCode": "U63540",
+    "pcnName": "BATLEY BIRSTALL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 9425,
+    "appointmentsPer1000": 647.2148541114059,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6135,
+    "intervals": {
+      "Same Day": 3456,
+      "1 Day": 527,
+      "2 to 7 Days": 1124,
+      "8 to 14 Days": 385,
+      "15 to 21 Days": 258,
+      "22 to 28 Days": 173,
+      "More than 28 Days": 212,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 5704,
+      "Telephone": 320,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 111
+    },
+    "statuses": {
+      "Attended": 5818,
+      "DNA": 132,
+      "Unknown": 185
+    },
+    "hcpTypes": {
+      "GP": 2761,
+      "Other Practice staff": 3305,
+      "Unknown": 69
+    },
+    "odsCode": "B85019",
+    "name": "MIRFIELD HEALTH CENTRE",
+    "postcode": "WF14 8DU",
+    "pcnCode": "U60176",
+    "pcnName": "3 CENTRES PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 17277,
+    "appointmentsPer1000": 355.09637089772525,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2412,
+    "intervals": {
+      "Same Day": 1423,
+      "1 Day": 243,
+      "2 to 7 Days": 463,
+      "8 to 14 Days": 136,
+      "15 to 21 Days": 77,
+      "22 to 28 Days": 40,
+      "More than 28 Days": 30,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2352,
+      "Telephone": 31,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 29
+    },
+    "statuses": {
+      "Attended": 2221,
+      "DNA": 98,
+      "Unknown": 93
+    },
+    "hcpTypes": {
+      "GP": 414,
+      "Other Practice staff": 1973,
+      "Unknown": 25
+    },
+    "odsCode": "B85020",
+    "name": "EIGHTLANDS SURGERY",
+    "postcode": "WF13 1HN",
+    "pcnCode": "U60176",
+    "pcnName": "3 CENTRES PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6634,
+    "appointmentsPer1000": 363.5815495930057,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5673,
+    "intervals": {
+      "Same Day": 1310,
+      "1 Day": 280,
+      "2 to 7 Days": 1036,
+      "8 to 14 Days": 1075,
+      "15 to 21 Days": 871,
+      "22 to 28 Days": 648,
+      "More than 28 Days": 453,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4591,
+      "Telephone": 969,
+      "Video Conference/Online": 1,
+      "Home Visit": 0,
+      "Unknown": 112
+    },
+    "statuses": {
+      "Attended": 4875,
+      "DNA": 218,
+      "Unknown": 580
+    },
+    "hcpTypes": {
+      "GP": 1598,
+      "Other Practice staff": 4030,
+      "Unknown": 45
+    },
+    "odsCode": "B85021",
+    "name": "CLECKHEATON GROUP PRACTICE",
+    "postcode": "BD19 3RQ",
+    "pcnCode": "U54372",
+    "pcnName": "SPEN HEALTH & WELLBEING PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 9036,
+    "appointmentsPer1000": 627.8220451527225,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4035,
+    "intervals": {
+      "Same Day": 1779,
+      "1 Day": 205,
+      "2 to 7 Days": 833,
+      "8 to 14 Days": 600,
+      "15 to 21 Days": 260,
+      "22 to 28 Days": 169,
+      "More than 28 Days": 189,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3583,
+      "Telephone": 232,
+      "Video Conference/Online": 52,
+      "Home Visit": 0,
+      "Unknown": 168
+    },
+    "statuses": {
+      "Attended": 3594,
+      "DNA": 90,
+      "Unknown": 351
+    },
+    "hcpTypes": {
+      "GP": 1219,
+      "Other Practice staff": 2816,
+      "Unknown": 0
+    },
+    "odsCode": "B85022",
+    "name": "HONLEY SURGERY",
+    "postcode": "HD9 6AG",
+    "pcnCode": "U69551",
+    "pcnName": "THE VALLEYS HEALTH & SOCIAL CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 7966,
+    "appointmentsPer1000": 506.52774290735624,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3176,
+    "intervals": {
+      "Same Day": 1547,
+      "1 Day": 380,
+      "2 to 7 Days": 406,
+      "8 to 14 Days": 259,
+      "15 to 21 Days": 162,
+      "22 to 28 Days": 171,
+      "More than 28 Days": 251,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1545,
+      "Telephone": 871,
+      "Video Conference/Online": 677,
+      "Home Visit": 18,
+      "Unknown": 65
+    },
+    "statuses": {
+      "Attended": 3008,
+      "DNA": 81,
+      "Unknown": 87
+    },
+    "hcpTypes": {
+      "GP": 1517,
+      "Other Practice staff": 1602,
+      "Unknown": 57
+    },
+    "odsCode": "B85023",
+    "name": "THE ALMONDBURY SURGERY",
+    "postcode": "HD5 8XW",
+    "pcnCode": "U38221",
+    "pcnName": "TOLSON CARE PARTNERSHIP PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6261,
+    "appointmentsPer1000": 507.2672097109088,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4774,
+    "intervals": {
+      "Same Day": 2208,
+      "1 Day": 341,
+      "2 to 7 Days": 511,
+      "8 to 14 Days": 471,
+      "15 to 21 Days": 544,
+      "22 to 28 Days": 391,
+      "More than 28 Days": 303,
+      "Unknown / Data Issue": 5
+    },
+    "modes": {
+      "Face-to-Face": 3364,
+      "Telephone": 1206,
+      "Video Conference/Online": 185,
+      "Home Visit": 0,
+      "Unknown": 19
+    },
+    "statuses": {
+      "Attended": 4497,
+      "DNA": 72,
+      "Unknown": 205
+    },
+    "hcpTypes": {
+      "GP": 1405,
+      "Other Practice staff": 3354,
+      "Unknown": 15
+    },
+    "odsCode": "B85024",
+    "name": "THE WATERLOO PRACTICE",
+    "postcode": "HD5 9XP",
+    "pcnCode": "U38221",
+    "pcnName": "TOLSON CARE PARTNERSHIP PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 9307,
+    "appointmentsPer1000": 512.947244009885,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5901,
+    "intervals": {
+      "Same Day": 1685,
+      "1 Day": 494,
+      "2 to 7 Days": 779,
+      "8 to 14 Days": 838,
+      "15 to 21 Days": 760,
+      "22 to 28 Days": 460,
+      "More than 28 Days": 885,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 5401,
+      "Telephone": 232,
+      "Video Conference/Online": 0,
+      "Home Visit": 54,
+      "Unknown": 214
+    },
+    "statuses": {
+      "Attended": 4628,
+      "DNA": 217,
+      "Unknown": 1056
+    },
+    "hcpTypes": {
+      "GP": 3021,
+      "Other Practice staff": 2738,
+      "Unknown": 142
+    },
+    "odsCode": "B85025",
+    "name": "BLACKBURN RD.MEDICAL CTR.",
+    "postcode": "WF17 9PL",
+    "pcnCode": "U63540",
+    "pcnName": "BATLEY BIRSTALL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 12302,
+    "appointmentsPer1000": 479.67810112176886,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3967,
+    "intervals": {
+      "Same Day": 2510,
+      "1 Day": 79,
+      "2 to 7 Days": 306,
+      "8 to 14 Days": 476,
+      "15 to 21 Days": 150,
+      "22 to 28 Days": 159,
+      "More than 28 Days": 287,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3835,
+      "Telephone": 95,
+      "Video Conference/Online": 1,
+      "Home Visit": 0,
+      "Unknown": 36
+    },
+    "statuses": {
+      "Attended": 3804,
+      "DNA": 88,
+      "Unknown": 75
+    },
+    "hcpTypes": {
+      "GP": 937,
+      "Other Practice staff": 3004,
+      "Unknown": 26
+    },
+    "odsCode": "B85026",
+    "name": "KIRKBURTON HEALTH CENTRE",
+    "postcode": "HD8 0SJ",
+    "pcnCode": "U79310",
+    "pcnName": "THE MAST PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 8024,
+    "appointmentsPer1000": 494.3918245264207,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 7679,
+    "intervals": {
+      "Same Day": 5706,
+      "1 Day": 189,
+      "2 to 7 Days": 418,
+      "8 to 14 Days": 455,
+      "15 to 21 Days": 300,
+      "22 to 28 Days": 375,
+      "More than 28 Days": 236,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3025,
+      "Telephone": 4313,
+      "Video Conference/Online": 294,
+      "Home Visit": 45,
+      "Unknown": 2
+    },
+    "statuses": {
+      "Attended": 7519,
+      "DNA": 112,
+      "Unknown": 48
+    },
+    "hcpTypes": {
+      "GP": 3330,
+      "Other Practice staff": 4349,
+      "Unknown": 0
+    },
+    "odsCode": "B85027",
+    "name": "LINDLEY GROUP PRACTICE LTD",
+    "postcode": "HD3 3DY",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 10282,
+    "appointmentsPer1000": 746.8391363547948,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 12442,
+    "intervals": {
+      "Same Day": 2765,
+      "1 Day": 1690,
+      "2 to 7 Days": 3856,
+      "8 to 14 Days": 2562,
+      "15 to 21 Days": 636,
+      "22 to 28 Days": 426,
+      "More than 28 Days": 505,
+      "Unknown / Data Issue": 2
+    },
+    "modes": {
+      "Face-to-Face": 7527,
+      "Telephone": 1940,
+      "Video Conference/Online": 2621,
+      "Home Visit": 185,
+      "Unknown": 169
+    },
+    "statuses": {
+      "Attended": 11065,
+      "DNA": 498,
+      "Unknown": 879
+    },
+    "hcpTypes": {
+      "GP": 4821,
+      "Other Practice staff": 7465,
+      "Unknown": 156
+    },
+    "odsCode": "B85028",
+    "name": "THE GRANGE MEDICAL PRACTICE",
+    "postcode": "HD2 2QA",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 17454,
+    "appointmentsPer1000": 712.8451930789504,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6268,
+    "intervals": {
+      "Same Day": 2829,
+      "1 Day": 699,
+      "2 to 7 Days": 1018,
+      "8 to 14 Days": 917,
+      "15 to 21 Days": 259,
+      "22 to 28 Days": 110,
+      "More than 28 Days": 436,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2340,
+      "Telephone": 2684,
+      "Video Conference/Online": 1214,
+      "Home Visit": 0,
+      "Unknown": 30
+    },
+    "statuses": {
+      "Attended": 5991,
+      "DNA": 97,
+      "Unknown": 180
+    },
+    "hcpTypes": {
+      "GP": 2196,
+      "Other Practice staff": 4042,
+      "Unknown": 30
+    },
+    "odsCode": "B85030",
+    "name": "THE GREENWAY MEDICAL PRACTICE",
+    "postcode": "BD19 5AP",
+    "pcnCode": "U54372",
+    "pcnName": "SPEN HEALTH & WELLBEING PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 9454,
+    "appointmentsPer1000": 662.9997884493336,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2685,
+    "intervals": {
+      "Same Day": 764,
+      "1 Day": 108,
+      "2 to 7 Days": 359,
+      "8 to 14 Days": 535,
+      "15 to 21 Days": 469,
+      "22 to 28 Days": 201,
+      "More than 28 Days": 249,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2091,
+      "Telephone": 493,
+      "Video Conference/Online": 0,
+      "Home Visit": 16,
+      "Unknown": 85
+    },
+    "statuses": {
+      "Attended": 2440,
+      "DNA": 86,
+      "Unknown": 159
+    },
+    "hcpTypes": {
+      "GP": 1177,
+      "Other Practice staff": 1503,
+      "Unknown": 5
+    },
+    "odsCode": "B85031",
+    "name": "LEPTON AND KIRKHEATON SURGERIES",
+    "postcode": "HD8 0HH",
+    "pcnCode": "U79310",
+    "pcnName": "THE MAST PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6948,
+    "appointmentsPer1000": 386.4421416234888,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3567,
+    "intervals": {
+      "Same Day": 900,
+      "1 Day": 343,
+      "2 to 7 Days": 496,
+      "8 to 14 Days": 572,
+      "15 to 21 Days": 800,
+      "22 to 28 Days": 363,
+      "More than 28 Days": 93,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3337,
+      "Telephone": 172,
+      "Video Conference/Online": 29,
+      "Home Visit": 0,
+      "Unknown": 29
+    },
+    "statuses": {
+      "Attended": 3169,
+      "DNA": 165,
+      "Unknown": 233
+    },
+    "hcpTypes": {
+      "GP": 1188,
+      "Other Practice staff": 2370,
+      "Unknown": 9
+    },
+    "odsCode": "B85032",
+    "name": "MELTHAM GROUP PRACTICE",
+    "postcode": "HD9 5QQ",
+    "pcnCode": "U69551",
+    "pcnName": "THE VALLEYS HEALTH & SOCIAL CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 5936,
+    "appointmentsPer1000": 600.9097035040431,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4482,
+    "intervals": {
+      "Same Day": 2145,
+      "1 Day": 296,
+      "2 to 7 Days": 680,
+      "8 to 14 Days": 483,
+      "15 to 21 Days": 416,
+      "22 to 28 Days": 327,
+      "More than 28 Days": 132,
+      "Unknown / Data Issue": 3
+    },
+    "modes": {
+      "Face-to-Face": 3550,
+      "Telephone": 793,
+      "Video Conference/Online": 55,
+      "Home Visit": 0,
+      "Unknown": 84
+    },
+    "statuses": {
+      "Attended": 4096,
+      "DNA": 144,
+      "Unknown": 242
+    },
+    "hcpTypes": {
+      "GP": 1124,
+      "Other Practice staff": 3274,
+      "Unknown": 84
+    },
+    "odsCode": "B85033",
+    "name": "THE LINDLEY VILLAGE SURG.",
+    "postcode": "HD3 3JD",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 5773,
+    "appointmentsPer1000": 776.3727697904036,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5842,
+    "intervals": {
+      "Same Day": 2271,
+      "1 Day": 1270,
+      "2 to 7 Days": 778,
+      "8 to 14 Days": 549,
+      "15 to 21 Days": 436,
+      "22 to 28 Days": 304,
+      "More than 28 Days": 234,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2953,
+      "Telephone": 2434,
+      "Video Conference/Online": 319,
+      "Home Visit": 0,
+      "Unknown": 136
+    },
+    "statuses": {
+      "Attended": 5575,
+      "DNA": 107,
+      "Unknown": 160
+    },
+    "hcpTypes": {
+      "GP": 1543,
+      "Other Practice staff": 4187,
+      "Unknown": 112
+    },
+    "odsCode": "B85036",
+    "name": "NEW STREET & NETHERTON GROUP PRACTICE",
+    "postcode": "HD3 4LB",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 8592,
+    "appointmentsPer1000": 679.9348230912476,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2380,
+    "intervals": {
+      "Same Day": 702,
+      "1 Day": 75,
+      "2 to 7 Days": 212,
+      "8 to 14 Days": 240,
+      "15 to 21 Days": 343,
+      "22 to 28 Days": 250,
+      "More than 28 Days": 558,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1659,
+      "Telephone": 400,
+      "Video Conference/Online": 232,
+      "Home Visit": 0,
+      "Unknown": 89
+    },
+    "statuses": {
+      "Attended": 2030,
+      "DNA": 161,
+      "Unknown": 189
+    },
+    "hcpTypes": {
+      "GP": 1227,
+      "Other Practice staff": 1148,
+      "Unknown": 5
+    },
+    "odsCode": "B85037",
+    "name": "NEWSOME SURGERY LIMITED",
+    "postcode": "HD4 6JE",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 5716,
+    "appointmentsPer1000": 416.3750874737579,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4190,
+    "intervals": {
+      "Same Day": 1395,
+      "1 Day": 718,
+      "2 to 7 Days": 858,
+      "8 to 14 Days": 242,
+      "15 to 21 Days": 429,
+      "22 to 28 Days": 190,
+      "More than 28 Days": 358,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3750,
+      "Telephone": 325,
+      "Video Conference/Online": 3,
+      "Home Visit": 0,
+      "Unknown": 112
+    },
+    "statuses": {
+      "Attended": 3801,
+      "DNA": 139,
+      "Unknown": 250
+    },
+    "hcpTypes": {
+      "GP": 988,
+      "Other Practice staff": 3167,
+      "Unknown": 35
+    },
+    "odsCode": "B85038",
+    "name": "THE PADDOCK SURGERY",
+    "postcode": "WF12 0DH",
+    "pcnCode": "U66858",
+    "pcnName": "DEWSBURY & THORNHILL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 5859,
+    "appointmentsPer1000": 715.1391022358764,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 7418,
+    "intervals": {
+      "Same Day": 2321,
+      "1 Day": 1017,
+      "2 to 7 Days": 2681,
+      "8 to 14 Days": 1030,
+      "15 to 21 Days": 177,
+      "22 to 28 Days": 87,
+      "More than 28 Days": 103,
+      "Unknown / Data Issue": 2
+    },
+    "modes": {
+      "Face-to-Face": 6017,
+      "Telephone": 969,
+      "Video Conference/Online": 34,
+      "Home Visit": 0,
+      "Unknown": 398
+    },
+    "statuses": {
+      "Attended": 6754,
+      "DNA": 311,
+      "Unknown": 353
+    },
+    "hcpTypes": {
+      "GP": 2445,
+      "Other Practice staff": 4575,
+      "Unknown": 398
+    },
+    "odsCode": "B85041",
+    "name": "MOUNT PLEASANT MED CENTRE",
+    "postcode": "WF17 7PF",
+    "pcnCode": "U63540",
+    "pcnName": "BATLEY BIRSTALL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 15801,
+    "appointmentsPer1000": 469.46395797734317,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4202,
+    "intervals": {
+      "Same Day": 2175,
+      "1 Day": 138,
+      "2 to 7 Days": 323,
+      "8 to 14 Days": 445,
+      "15 to 21 Days": 532,
+      "22 to 28 Days": 315,
+      "More than 28 Days": 253,
+      "Unknown / Data Issue": 21
+    },
+    "modes": {
+      "Face-to-Face": 3434,
+      "Telephone": 737,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 31
+    },
+    "statuses": {
+      "Attended": 3867,
+      "DNA": 155,
+      "Unknown": 180
+    },
+    "hcpTypes": {
+      "GP": 2019,
+      "Other Practice staff": 2166,
+      "Unknown": 17
+    },
+    "odsCode": "B85042",
+    "name": "PADDOCK AND LONGWOOD FAMILY PRACTICE",
+    "postcode": "HD1 4TS",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 8998,
+    "appointmentsPer1000": 466.9926650366748,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2146,
+    "intervals": {
+      "Same Day": 645,
+      "1 Day": 264,
+      "2 to 7 Days": 667,
+      "8 to 14 Days": 367,
+      "15 to 21 Days": 136,
+      "22 to 28 Days": 38,
+      "More than 28 Days": 29,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1663,
+      "Telephone": 77,
+      "Video Conference/Online": 383,
+      "Home Visit": 0,
+      "Unknown": 23
+    },
+    "statuses": {
+      "Attended": 1972,
+      "DNA": 103,
+      "Unknown": 71
+    },
+    "hcpTypes": {
+      "GP": 815,
+      "Other Practice staff": 1317,
+      "Unknown": 14
+    },
+    "odsCode": "B85044",
+    "name": "THORNTON LODGE SURGERY",
+    "postcode": "HD1 3SB",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 2919,
+    "appointmentsPer1000": 735.183281945872,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2736,
+    "intervals": {
+      "Same Day": 926,
+      "1 Day": 549,
+      "2 to 7 Days": 730,
+      "8 to 14 Days": 308,
+      "15 to 21 Days": 110,
+      "22 to 28 Days": 45,
+      "More than 28 Days": 68,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1515,
+      "Telephone": 1122,
+      "Video Conference/Online": 2,
+      "Home Visit": 44,
+      "Unknown": 53
+    },
+    "statuses": {
+      "Attended": 2558,
+      "DNA": 74,
+      "Unknown": 104
+    },
+    "hcpTypes": {
+      "GP": 639,
+      "Other Practice staff": 2056,
+      "Unknown": 41
+    },
+    "odsCode": "B85048",
+    "name": "WOODHOUSE HILL SURGERY",
+    "postcode": "HD2 1DH",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 4467,
+    "appointmentsPer1000": 612.4916051040967,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5232,
+    "intervals": {
+      "Same Day": 2090,
+      "1 Day": 799,
+      "2 to 7 Days": 584,
+      "8 to 14 Days": 928,
+      "15 to 21 Days": 448,
+      "22 to 28 Days": 228,
+      "More than 28 Days": 155,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3958,
+      "Telephone": 113,
+      "Video Conference/Online": 1083,
+      "Home Visit": 0,
+      "Unknown": 78
+    },
+    "statuses": {
+      "Attended": 4755,
+      "DNA": 241,
+      "Unknown": 236
+    },
+    "hcpTypes": {
+      "GP": 1345,
+      "Other Practice staff": 3848,
+      "Unknown": 39
+    },
+    "odsCode": "B85051",
+    "name": "FIELDHEAD SURGERY",
+    "postcode": "HD7 4QQ",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6992,
+    "appointmentsPer1000": 748.2837528604119,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5736,
+    "intervals": {
+      "Same Day": 2819,
+      "1 Day": 253,
+      "2 to 7 Days": 587,
+      "8 to 14 Days": 679,
+      "15 to 21 Days": 548,
+      "22 to 28 Days": 317,
+      "More than 28 Days": 532,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 3615,
+      "Telephone": 1894,
+      "Video Conference/Online": 153,
+      "Home Visit": 0,
+      "Unknown": 74
+    },
+    "statuses": {
+      "Attended": 5219,
+      "DNA": 155,
+      "Unknown": 362
+    },
+    "hcpTypes": {
+      "GP": 1772,
+      "Other Practice staff": 3911,
+      "Unknown": 53
+    },
+    "odsCode": "B85054",
+    "name": "COLNE VALLEY GROUP PRACTICE",
+    "postcode": "HD7 5JN",
+    "pcnCode": "U69551",
+    "pcnName": "THE VALLEYS HEALTH & SOCIAL CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 10328,
+    "appointmentsPer1000": 555.3834237025561,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 10578,
+    "intervals": {
+      "Same Day": 6407,
+      "1 Day": 913,
+      "2 to 7 Days": 1220,
+      "8 to 14 Days": 1521,
+      "15 to 21 Days": 313,
+      "22 to 28 Days": 86,
+      "More than 28 Days": 117,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 9139,
+      "Telephone": 628,
+      "Video Conference/Online": 161,
+      "Home Visit": 0,
+      "Unknown": 650
+    },
+    "statuses": {
+      "Attended": 9569,
+      "DNA": 364,
+      "Unknown": 645
+    },
+    "hcpTypes": {
+      "GP": 1798,
+      "Other Practice staff": 8140,
+      "Unknown": 640
+    },
+    "odsCode": "B85055",
+    "name": "HEALDS ROAD SURGERY",
+    "postcode": "WF13 4HT",
+    "pcnCode": "U66858",
+    "pcnName": "DEWSBURY & THORNHILL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 12965,
+    "appointmentsPer1000": 815.8889317392981,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1693,
+    "intervals": {
+      "Same Day": 490,
+      "1 Day": 233,
+      "2 to 7 Days": 333,
+      "8 to 14 Days": 278,
+      "15 to 21 Days": 123,
+      "22 to 28 Days": 85,
+      "More than 28 Days": 151,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1155,
+      "Telephone": 504,
+      "Video Conference/Online": 0,
+      "Home Visit": 12,
+      "Unknown": 22
+    },
+    "statuses": {
+      "Attended": 1576,
+      "DNA": 68,
+      "Unknown": 49
+    },
+    "hcpTypes": {
+      "GP": 526,
+      "Other Practice staff": 1145,
+      "Unknown": 22
+    },
+    "odsCode": "B85058",
+    "name": "ROSE MEDICAL PRACTICE",
+    "postcode": "HD1 5PU",
+    "pcnCode": "U38221",
+    "pcnName": "TOLSON CARE PARTNERSHIP PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 3047,
+    "appointmentsPer1000": 555.6284870364293,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6888,
+    "intervals": {
+      "Same Day": 3763,
+      "1 Day": 600,
+      "2 to 7 Days": 852,
+      "8 to 14 Days": 627,
+      "15 to 21 Days": 468,
+      "22 to 28 Days": 348,
+      "More than 28 Days": 219,
+      "Unknown / Data Issue": 11
+    },
+    "modes": {
+      "Face-to-Face": 5662,
+      "Telephone": 510,
+      "Video Conference/Online": 495,
+      "Home Visit": 21,
+      "Unknown": 200
+    },
+    "statuses": {
+      "Attended": 6412,
+      "DNA": 92,
+      "Unknown": 384
+    },
+    "hcpTypes": {
+      "GP": 1757,
+      "Other Practice staff": 4981,
+      "Unknown": 150
+    },
+    "odsCode": "B85059",
+    "name": "SLAITHWAITE HEALTH CENTRE",
+    "postcode": "HD7 5AB",
+    "pcnCode": "U69551",
+    "pcnName": "THE VALLEYS HEALTH & SOCIAL CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 8553,
+    "appointmentsPer1000": 805.331462644686,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1487,
+    "intervals": {
+      "Same Day": 877,
+      "1 Day": 103,
+      "2 to 7 Days": 171,
+      "8 to 14 Days": 108,
+      "15 to 21 Days": 57,
+      "22 to 28 Days": 119,
+      "More than 28 Days": 52,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 718,
+      "Telephone": 125,
+      "Video Conference/Online": 634,
+      "Home Visit": 0,
+      "Unknown": 10
+    },
+    "statuses": {
+      "Attended": 1356,
+      "DNA": 59,
+      "Unknown": 72
+    },
+    "hcpTypes": {
+      "GP": 338,
+      "Other Practice staff": 1141,
+      "Unknown": 8
+    },
+    "odsCode": "B85060",
+    "name": "GREENHEAD FAMILY DOCTORS",
+    "postcode": "HD1 5PX",
+    "pcnCode": "U38221",
+    "pcnName": "TOLSON CARE PARTNERSHIP PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 2361,
+    "appointmentsPer1000": 629.8178737822956,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4268,
+    "intervals": {
+      "Same Day": 1418,
+      "1 Day": 170,
+      "2 to 7 Days": 542,
+      "8 to 14 Days": 756,
+      "15 to 21 Days": 604,
+      "22 to 28 Days": 435,
+      "More than 28 Days": 343,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3237,
+      "Telephone": 370,
+      "Video Conference/Online": 606,
+      "Home Visit": 36,
+      "Unknown": 19
+    },
+    "statuses": {
+      "Attended": 4006,
+      "DNA": 108,
+      "Unknown": 154
+    },
+    "hcpTypes": {
+      "GP": 1677,
+      "Other Practice staff": 2575,
+      "Unknown": 16
+    },
+    "odsCode": "B85061",
+    "name": "SKELMANTHORPE FAMILY DOCTORS",
+    "postcode": "HD8 9DA",
+    "pcnCode": "U79310",
+    "pcnName": "THE MAST PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 9646,
+    "appointmentsPer1000": 442.46319718017827,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3456,
+    "intervals": {
+      "Same Day": 1773,
+      "1 Day": 180,
+      "2 to 7 Days": 723,
+      "8 to 14 Days": 482,
+      "15 to 21 Days": 113,
+      "22 to 28 Days": 113,
+      "More than 28 Days": 72,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3090,
+      "Telephone": 363,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 3
+    },
+    "statuses": {
+      "Attended": 3187,
+      "DNA": 238,
+      "Unknown": 31
+    },
+    "hcpTypes": {
+      "GP": 906,
+      "Other Practice staff": 2550,
+      "Unknown": 0
+    },
+    "odsCode": "B85062",
+    "name": "UNIVERSITY HEALTH CENTRE",
+    "postcode": "HD1 3AL",
+    "pcnCode": "U38221",
+    "pcnName": "TOLSON CARE PARTNERSHIP PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 14135,
+    "appointmentsPer1000": 244.49946940219314,
+    "dataStatus": "complete",
+    "notComparable": [
+      "student-list"
+    ]
+  },
+  {
+    "appointments": 2398,
+    "intervals": {
+      "Same Day": 1543,
+      "1 Day": 294,
+      "2 to 7 Days": 454,
+      "8 to 14 Days": 60,
+      "15 to 21 Days": 15,
+      "22 to 28 Days": 13,
+      "More than 28 Days": 14,
+      "Unknown / Data Issue": 5
+    },
+    "modes": {
+      "Face-to-Face": 2276,
+      "Telephone": 83,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 39
+    },
+    "statuses": {
+      "Attended": 2144,
+      "DNA": 41,
+      "Unknown": 213
+    },
+    "hcpTypes": {
+      "GP": 1655,
+      "Other Practice staff": 706,
+      "Unknown": 37
+    },
+    "odsCode": "B85606",
+    "name": "THORNHILL LEES MEDICAL CENTRE",
+    "postcode": "WF12 9DW",
+    "pcnCode": "U66858",
+    "pcnName": "DEWSBURY & THORNHILL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 4562,
+    "appointmentsPer1000": 525.6466462078035,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6062,
+    "intervals": {
+      "Same Day": 2704,
+      "1 Day": 631,
+      "2 to 7 Days": 1164,
+      "8 to 14 Days": 589,
+      "15 to 21 Days": 397,
+      "22 to 28 Days": 268,
+      "More than 28 Days": 309,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 5105,
+      "Telephone": 837,
+      "Video Conference/Online": 50,
+      "Home Visit": 70,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 5713,
+      "DNA": 168,
+      "Unknown": 181
+    },
+    "hcpTypes": {
+      "GP": 2999,
+      "Other Practice staff": 3063,
+      "Unknown": 0
+    },
+    "odsCode": "B85610",
+    "name": "OAKLANDS HEALTH CENTRE",
+    "postcode": "HD9 3TQ",
+    "pcnCode": "U69551",
+    "pcnName": "THE VALLEYS HEALTH & SOCIAL CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 10909,
+    "appointmentsPer1000": 555.6879640663673,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1442,
+    "intervals": {
+      "Same Day": 543,
+      "1 Day": 270,
+      "2 to 7 Days": 442,
+      "8 to 14 Days": 100,
+      "15 to 21 Days": 28,
+      "22 to 28 Days": 38,
+      "More than 28 Days": 21,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 941,
+      "Telephone": 501,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 1325,
+      "DNA": 91,
+      "Unknown": 26
+    },
+    "hcpTypes": {
+      "GP": 649,
+      "Other Practice staff": 793,
+      "Unknown": 0
+    },
+    "odsCode": "B85611",
+    "name": "DR HANDA & PARTNER",
+    "postcode": "HD2 1AE",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 3688,
+    "appointmentsPer1000": 390.997830802603,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3517,
+    "intervals": {
+      "Same Day": 1225,
+      "1 Day": 382,
+      "2 to 7 Days": 1112,
+      "8 to 14 Days": 498,
+      "15 to 21 Days": 188,
+      "22 to 28 Days": 71,
+      "More than 28 Days": 41,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3431,
+      "Telephone": 37,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 49
+    },
+    "statuses": {
+      "Attended": 3282,
+      "DNA": 56,
+      "Unknown": 179
+    },
+    "hcpTypes": {
+      "GP": 934,
+      "Other Practice staff": 2534,
+      "Unknown": 49
+    },
+    "odsCode": "B85612",
+    "name": "LIVERSEDGE MEDICAL CENTRE",
+    "postcode": "WF15 6DF",
+    "pcnCode": "U54372",
+    "pcnName": "SPEN HEALTH & WELLBEING PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 4806,
+    "appointmentsPer1000": 731.7935913441531,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4845,
+    "intervals": {
+      "Same Day": 1547,
+      "1 Day": 961,
+      "2 to 7 Days": 1502,
+      "8 to 14 Days": 483,
+      "15 to 21 Days": 185,
+      "22 to 28 Days": 102,
+      "More than 28 Days": 65,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3793,
+      "Telephone": 19,
+      "Video Conference/Online": 972,
+      "Home Visit": 0,
+      "Unknown": 61
+    },
+    "statuses": {
+      "Attended": 4472,
+      "DNA": 201,
+      "Unknown": 172
+    },
+    "hcpTypes": {
+      "GP": 958,
+      "Other Practice staff": 3832,
+      "Unknown": 55
+    },
+    "odsCode": "B85614",
+    "name": "CROFT MEDICAL CENTRE",
+    "postcode": "HD2 2RU",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6907,
+    "appointmentsPer1000": 701.4622846387723,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2278,
+    "intervals": {
+      "Same Day": 771,
+      "1 Day": 368,
+      "2 to 7 Days": 572,
+      "8 to 14 Days": 100,
+      "15 to 21 Days": 224,
+      "22 to 28 Days": 154,
+      "More than 28 Days": 88,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 1144,
+      "Telephone": 223,
+      "Video Conference/Online": 868,
+      "Home Visit": 22,
+      "Unknown": 21
+    },
+    "statuses": {
+      "Attended": 2095,
+      "DNA": 53,
+      "Unknown": 130
+    },
+    "hcpTypes": {
+      "GP": 612,
+      "Other Practice staff": 1664,
+      "Unknown": 2
+    },
+    "odsCode": "B85619",
+    "name": "COOK LANE SURGERY",
+    "postcode": "WF16 9JG",
+    "pcnCode": "U54372",
+    "pcnName": "SPEN HEALTH & WELLBEING PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 3178,
+    "appointmentsPer1000": 716.8030207677784,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1804,
+    "intervals": {
+      "Same Day": 567,
+      "1 Day": 244,
+      "2 to 7 Days": 503,
+      "8 to 14 Days": 279,
+      "15 to 21 Days": 111,
+      "22 to 28 Days": 33,
+      "More than 28 Days": 67,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1525,
+      "Telephone": 139,
+      "Video Conference/Online": 0,
+      "Home Visit": 127,
+      "Unknown": 13
+    },
+    "statuses": {
+      "Attended": 1641,
+      "DNA": 78,
+      "Unknown": 85
+    },
+    "hcpTypes": {
+      "GP": 808,
+      "Other Practice staff": 983,
+      "Unknown": 13
+    },
+    "odsCode": "B85620",
+    "name": "WINDSOR MEDICAL CENTRE",
+    "postcode": "WF12 7BD",
+    "pcnCode": "U66858",
+    "pcnName": "DEWSBURY & THORNHILL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 2974,
+    "appointmentsPer1000": 606.5904505716207,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2077,
+    "intervals": {
+      "Same Day": 913,
+      "1 Day": 230,
+      "2 to 7 Days": 515,
+      "8 to 14 Days": 258,
+      "15 to 21 Days": 83,
+      "22 to 28 Days": 38,
+      "More than 28 Days": 40,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1007,
+      "Telephone": 1008,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 62
+    },
+    "statuses": {
+      "Attended": 1890,
+      "DNA": 70,
+      "Unknown": 117
+    },
+    "hcpTypes": {
+      "GP": 795,
+      "Other Practice staff": 1225,
+      "Unknown": 57
+    },
+    "odsCode": "B85623",
+    "name": "MARSH SURGERY",
+    "postcode": "HD1 4LE",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 3425,
+    "appointmentsPer1000": 606.4233576642337,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2627,
+    "intervals": {
+      "Same Day": 1238,
+      "1 Day": 278,
+      "2 to 7 Days": 471,
+      "8 to 14 Days": 322,
+      "15 to 21 Days": 252,
+      "22 to 28 Days": 48,
+      "More than 28 Days": 18,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2559,
+      "Telephone": 3,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 65
+    },
+    "statuses": {
+      "Attended": 2351,
+      "DNA": 96,
+      "Unknown": 180
+    },
+    "hcpTypes": {
+      "GP": 805,
+      "Other Practice staff": 1757,
+      "Unknown": 65
+    },
+    "odsCode": "B85634",
+    "name": "BIRKBY HEALTH CENTRE",
+    "postcode": "HD2 2YD",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 3609,
+    "appointmentsPer1000": 727.9024660570796,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2261,
+    "intervals": {
+      "Same Day": 910,
+      "1 Day": 209,
+      "2 to 7 Days": 464,
+      "8 to 14 Days": 314,
+      "15 to 21 Days": 116,
+      "22 to 28 Days": 112,
+      "More than 28 Days": 135,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 1809,
+      "Telephone": 433,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 19
+    },
+    "statuses": {
+      "Attended": 2124,
+      "DNA": 29,
+      "Unknown": 108
+    },
+    "hcpTypes": {
+      "GP": 871,
+      "Other Practice staff": 1383,
+      "Unknown": 7
+    },
+    "odsCode": "B85636",
+    "name": "WESTBOURNE SURGERY",
+    "postcode": "HD1 4QR",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 4391,
+    "appointmentsPer1000": 514.9168754270098,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2561,
+    "intervals": {
+      "Same Day": 599,
+      "1 Day": 278,
+      "2 to 7 Days": 827,
+      "8 to 14 Days": 213,
+      "15 to 21 Days": 141,
+      "22 to 28 Days": 319,
+      "More than 28 Days": 184,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2158,
+      "Telephone": 246,
+      "Video Conference/Online": 0,
+      "Home Visit": 10,
+      "Unknown": 147
+    },
+    "statuses": {
+      "Attended": 2302,
+      "DNA": 117,
+      "Unknown": 142
+    },
+    "hcpTypes": {
+      "GP": 1089,
+      "Other Practice staff": 1325,
+      "Unknown": 147
+    },
+    "odsCode": "B85640",
+    "name": "KIRKGATE SURGERY",
+    "postcode": "WF17 9HE",
+    "pcnCode": "U63540",
+    "pcnName": "BATLEY BIRSTALL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 3619,
+    "appointmentsPer1000": 707.65404807958,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3591,
+    "intervals": {
+      "Same Day": 1043,
+      "1 Day": 508,
+      "2 to 7 Days": 695,
+      "8 to 14 Days": 583,
+      "15 to 21 Days": 398,
+      "22 to 28 Days": 216,
+      "More than 28 Days": 145,
+      "Unknown / Data Issue": 3
+    },
+    "modes": {
+      "Face-to-Face": 2597,
+      "Telephone": 223,
+      "Video Conference/Online": 709,
+      "Home Visit": 0,
+      "Unknown": 62
+    },
+    "statuses": {
+      "Attended": 3191,
+      "DNA": 177,
+      "Unknown": 223
+    },
+    "hcpTypes": {
+      "GP": 1389,
+      "Other Practice staff": 2140,
+      "Unknown": 62
+    },
+    "odsCode": "B85641",
+    "name": "LOCKWOOD SURGERY",
+    "postcode": "HD1 3XH",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 4196,
+    "appointmentsPer1000": 855.815061963775,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1628,
+    "intervals": {
+      "Same Day": 590,
+      "1 Day": 264,
+      "2 to 7 Days": 437,
+      "8 to 14 Days": 295,
+      "15 to 21 Days": 24,
+      "22 to 28 Days": 7,
+      "More than 28 Days": 11,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1283,
+      "Telephone": 113,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 232
+    },
+    "statuses": {
+      "Attended": 1433,
+      "DNA": 127,
+      "Unknown": 68
+    },
+    "hcpTypes": {
+      "GP": 449,
+      "Other Practice staff": 947,
+      "Unknown": 232
+    },
+    "odsCode": "B85645",
+    "name": "SAVILE TOWN MEDICAL CTR.",
+    "postcode": "WF12 9AY",
+    "pcnCode": "U66858",
+    "pcnName": "DEWSBURY & THORNHILL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 2465,
+    "appointmentsPer1000": 660.4462474645031,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5034,
+    "intervals": {
+      "Same Day": 1762,
+      "1 Day": 662,
+      "2 to 7 Days": 1366,
+      "8 to 14 Days": 287,
+      "15 to 21 Days": 244,
+      "22 to 28 Days": 246,
+      "More than 28 Days": 467,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4826,
+      "Telephone": 154,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 54
+    },
+    "statuses": {
+      "Attended": 4644,
+      "DNA": 158,
+      "Unknown": 232
+    },
+    "hcpTypes": {
+      "GP": 2378,
+      "Other Practice staff": 2604,
+      "Unknown": 52
+    },
+    "odsCode": "B85646",
+    "name": "THE ALBION MOUNT MEDICAL PRACTICE",
+    "postcode": "WF13 2AJ",
+    "pcnCode": "U66858",
+    "pcnName": "DEWSBURY & THORNHILL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6270,
+    "appointmentsPer1000": 802.8708133971292,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1818,
+    "intervals": {
+      "Same Day": 795,
+      "1 Day": 83,
+      "2 to 7 Days": 219,
+      "8 to 14 Days": 272,
+      "15 to 21 Days": 298,
+      "22 to 28 Days": 106,
+      "More than 28 Days": 45,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1320,
+      "Telephone": 325,
+      "Video Conference/Online": 0,
+      "Home Visit": 6,
+      "Unknown": 167
+    },
+    "statuses": {
+      "Attended": 1599,
+      "DNA": 95,
+      "Unknown": 124
+    },
+    "hcpTypes": {
+      "GP": 464,
+      "Other Practice staff": 1203,
+      "Unknown": 151
+    },
+    "odsCode": "B85650",
+    "name": "DR MAHMOOD & PARTNERS",
+    "postcode": "WF13 3JY",
+    "pcnCode": "U60176",
+    "pcnName": "3 CENTRES PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 4912,
+    "appointmentsPer1000": 370.114006514658,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3463,
+    "intervals": {
+      "Same Day": 1378,
+      "1 Day": 420,
+      "2 to 7 Days": 456,
+      "8 to 14 Days": 559,
+      "15 to 21 Days": 262,
+      "22 to 28 Days": 184,
+      "More than 28 Days": 202,
+      "Unknown / Data Issue": 2
+    },
+    "modes": {
+      "Face-to-Face": 2628,
+      "Telephone": 773,
+      "Video Conference/Online": 6,
+      "Home Visit": 0,
+      "Unknown": 56
+    },
+    "statuses": {
+      "Attended": 2826,
+      "DNA": 177,
+      "Unknown": 460
+    },
+    "hcpTypes": {
+      "GP": 1202,
+      "Other Practice staff": 2241,
+      "Unknown": 20
+    },
+    "odsCode": "B85652",
+    "name": "SIDINGS HEALTHCARE CENTRE",
+    "postcode": "WF12 9QU",
+    "pcnCode": "U66858",
+    "pcnName": "DEWSBURY & THORNHILL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 7676,
+    "appointmentsPer1000": 451.146430432517,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2199,
+    "intervals": {
+      "Same Day": 814,
+      "1 Day": 225,
+      "2 to 7 Days": 766,
+      "8 to 14 Days": 165,
+      "15 to 21 Days": 66,
+      "22 to 28 Days": 73,
+      "More than 28 Days": 80,
+      "Unknown / Data Issue": 10
+    },
+    "modes": {
+      "Face-to-Face": 2073,
+      "Telephone": 44,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 82
+    },
+    "statuses": {
+      "Attended": 1963,
+      "DNA": 39,
+      "Unknown": 197
+    },
+    "hcpTypes": {
+      "GP": 768,
+      "Other Practice staff": 1349,
+      "Unknown": 82
+    },
+    "odsCode": "B85655",
+    "name": "CHERRY TREE SURGERY",
+    "postcode": "WF17 5DH",
+    "pcnCode": "U63540",
+    "pcnName": "BATLEY BIRSTALL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 2776,
+    "appointmentsPer1000": 792.1469740634006,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1369,
+    "intervals": {
+      "Same Day": 373,
+      "1 Day": 154,
+      "2 to 7 Days": 487,
+      "8 to 14 Days": 204,
+      "15 to 21 Days": 57,
+      "22 to 28 Days": 43,
+      "More than 28 Days": 51,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 853,
+      "Telephone": 498,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 18
+    },
+    "statuses": {
+      "Attended": 1055,
+      "DNA": 137,
+      "Unknown": 177
+    },
+    "hcpTypes": {
+      "GP": 557,
+      "Other Practice staff": 801,
+      "Unknown": 11
+    },
+    "odsCode": "B85659",
+    "name": "THE WHITEHOUSE CENTRE",
+    "postcode": "HD1 4EW",
+    "pcnCode": "U38221",
+    "pcnName": "TOLSON CARE PARTNERSHIP PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 1727,
+    "appointmentsPer1000": 792.7041111754487,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3006,
+    "intervals": {
+      "Same Day": 1122,
+      "1 Day": 476,
+      "2 to 7 Days": 998,
+      "8 to 14 Days": 230,
+      "15 to 21 Days": 79,
+      "22 to 28 Days": 52,
+      "More than 28 Days": 39,
+      "Unknown / Data Issue": 10
+    },
+    "modes": {
+      "Face-to-Face": 2014,
+      "Telephone": 992,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 2850,
+      "DNA": 110,
+      "Unknown": 46
+    },
+    "hcpTypes": {
+      "GP": 1429,
+      "Other Practice staff": 1577,
+      "Unknown": 0
+    },
+    "odsCode": "B85660",
+    "name": "THE JUNCTION SURGERY",
+    "postcode": "HD5 8BE",
+    "pcnCode": "U38221",
+    "pcnName": "TOLSON CARE PARTNERSHIP PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 6692,
+    "appointmentsPer1000": 449.1930663478781,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
     "appointments": 7878,
     "intervals": {
       "Same Day": 3582,
@@ -5785,6 +9067,1443 @@
     "notComparable": []
   },
   {
+    "appointments": 6012,
+    "intervals": {
+      "Same Day": 2659,
+      "1 Day": 169,
+      "2 to 7 Days": 489,
+      "8 to 14 Days": 966,
+      "15 to 21 Days": 982,
+      "22 to 28 Days": 325,
+      "More than 28 Days": 422,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2857,
+      "Telephone": 2715,
+      "Video Conference/Online": 240,
+      "Home Visit": 0,
+      "Unknown": 200
+    },
+    "statuses": {
+      "Attended": 5471,
+      "DNA": 167,
+      "Unknown": 374
+    },
+    "hcpTypes": {
+      "GP": 3180,
+      "Other Practice staff": 2723,
+      "Unknown": 109
+    },
+    "odsCode": "B87001",
+    "name": "MIDDLESTOWN",
+    "postcode": "WF4 4PA",
+    "pcnCode": "U43084",
+    "pcnName": "WEST WAKEFIELD PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 9847,
+    "appointmentsPer1000": 610.5412816086117,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5571,
+    "intervals": {
+      "Same Day": 1979,
+      "1 Day": 767,
+      "2 to 7 Days": 1078,
+      "8 to 14 Days": 952,
+      "15 to 21 Days": 545,
+      "22 to 28 Days": 148,
+      "More than 28 Days": 102,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2818,
+      "Telephone": 2278,
+      "Video Conference/Online": 250,
+      "Home Visit": 66,
+      "Unknown": 159
+    },
+    "statuses": {
+      "Attended": 5063,
+      "DNA": 108,
+      "Unknown": 400
+    },
+    "hcpTypes": {
+      "GP": 1912,
+      "Other Practice staff": 3569,
+      "Unknown": 90
+    },
+    "odsCode": "B87002",
+    "name": "ORCHARD CROFT",
+    "postcode": "WF4 5BY",
+    "pcnCode": "U43084",
+    "pcnName": "WEST WAKEFIELD PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 10496,
+    "appointmentsPer1000": 530.7736280487804,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5202,
+    "intervals": {
+      "Same Day": 2557,
+      "1 Day": 240,
+      "2 to 7 Days": 964,
+      "8 to 14 Days": 773,
+      "15 to 21 Days": 274,
+      "22 to 28 Days": 169,
+      "More than 28 Days": 225,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2862,
+      "Telephone": 2212,
+      "Video Conference/Online": 13,
+      "Home Visit": 2,
+      "Unknown": 113
+    },
+    "statuses": {
+      "Attended": 4841,
+      "DNA": 106,
+      "Unknown": 255
+    },
+    "hcpTypes": {
+      "GP": 2997,
+      "Other Practice staff": 2101,
+      "Unknown": 104
+    },
+    "odsCode": "B87003",
+    "name": "COLLEGE LANE SURGERY",
+    "postcode": "WF7 7HZ",
+    "pcnCode": "U31847",
+    "pcnName": "WAKEFIELD HEALTH ALLIANCE SOUTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 11011,
+    "appointmentsPer1000": 472.43665425483607,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6998,
+    "intervals": {
+      "Same Day": 3458,
+      "1 Day": 611,
+      "2 to 7 Days": 1154,
+      "8 to 14 Days": 935,
+      "15 to 21 Days": 376,
+      "22 to 28 Days": 237,
+      "More than 28 Days": 226,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 5566,
+      "Telephone": 1333,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 99
+    },
+    "statuses": {
+      "Attended": 6389,
+      "DNA": 310,
+      "Unknown": 299
+    },
+    "hcpTypes": {
+      "GP": 1348,
+      "Other Practice staff": 5556,
+      "Unknown": 94
+    },
+    "odsCode": "B87004",
+    "name": "WARRENGATE MEDICAL CENTRE",
+    "postcode": "WF1 4PR",
+    "pcnCode": "U10827",
+    "pcnName": "TRINITY HEALTH GROUP PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 11756,
+    "appointmentsPer1000": 595.2705001701258,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5514,
+    "intervals": {
+      "Same Day": 2144,
+      "1 Day": 171,
+      "2 to 7 Days": 571,
+      "8 to 14 Days": 617,
+      "15 to 21 Days": 532,
+      "22 to 28 Days": 520,
+      "More than 28 Days": 959,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4723,
+      "Telephone": 701,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 90
+    },
+    "statuses": {
+      "Attended": 4851,
+      "DNA": 155,
+      "Unknown": 508
+    },
+    "hcpTypes": {
+      "GP": 2150,
+      "Other Practice staff": 3286,
+      "Unknown": 78
+    },
+    "odsCode": "B87005",
+    "name": "RIVERSIDE MEDICAL CENTRE",
+    "postcode": "WF10 1PH",
+    "pcnCode": "U84490",
+    "pcnName": "WAKEFIELD NORTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 11624,
+    "appointmentsPer1000": 474.36338609772884,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5201,
+    "intervals": {
+      "Same Day": 2001,
+      "1 Day": 233,
+      "2 to 7 Days": 955,
+      "8 to 14 Days": 1103,
+      "15 to 21 Days": 462,
+      "22 to 28 Days": 165,
+      "More than 28 Days": 282,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4309,
+      "Telephone": 633,
+      "Video Conference/Online": 0,
+      "Home Visit": 59,
+      "Unknown": 200
+    },
+    "statuses": {
+      "Attended": 4666,
+      "DNA": 269,
+      "Unknown": 266
+    },
+    "hcpTypes": {
+      "GP": 1758,
+      "Other Practice staff": 3340,
+      "Unknown": 103
+    },
+    "odsCode": "B87006",
+    "name": "PARK GREEN SURGERY",
+    "postcode": "WF9 3AP",
+    "pcnCode": "U31847",
+    "pcnName": "WAKEFIELD HEALTH ALLIANCE SOUTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 10624,
+    "appointmentsPer1000": 489.5519578313253,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 10678,
+    "intervals": {
+      "Same Day": 6073,
+      "1 Day": 472,
+      "2 to 7 Days": 704,
+      "8 to 14 Days": 811,
+      "15 to 21 Days": 1020,
+      "22 to 28 Days": 517,
+      "More than 28 Days": 1081,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4835,
+      "Telephone": 3304,
+      "Video Conference/Online": 2184,
+      "Home Visit": 34,
+      "Unknown": 321
+    },
+    "statuses": {
+      "Attended": 9860,
+      "DNA": 263,
+      "Unknown": 555
+    },
+    "hcpTypes": {
+      "GP": 2823,
+      "Other Practice staff": 7581,
+      "Unknown": 274
+    },
+    "odsCode": "B87007",
+    "name": "NORTHGATE SURGERY",
+    "postcode": "WF8 1NF",
+    "pcnCode": "U10439",
+    "pcnName": "PONTEFRACT AND KNOTTINGLEY PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 16196,
+    "appointmentsPer1000": 659.2985922449988,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6958,
+    "intervals": {
+      "Same Day": 3090,
+      "1 Day": 394,
+      "2 to 7 Days": 687,
+      "8 to 14 Days": 858,
+      "15 to 21 Days": 1053,
+      "22 to 28 Days": 570,
+      "More than 28 Days": 305,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 4962,
+      "Telephone": 1684,
+      "Video Conference/Online": 88,
+      "Home Visit": 0,
+      "Unknown": 224
+    },
+    "statuses": {
+      "Attended": 6378,
+      "DNA": 288,
+      "Unknown": 292
+    },
+    "hcpTypes": {
+      "GP": 2502,
+      "Other Practice staff": 4239,
+      "Unknown": 217
+    },
+    "odsCode": "B87008",
+    "name": "LUPSET HEALTH CENTRE",
+    "postcode": "WF2 8FE",
+    "pcnCode": "U43084",
+    "pcnName": "WEST WAKEFIELD PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 13401,
+    "appointmentsPer1000": 519.2149839564212,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3810,
+    "intervals": {
+      "Same Day": 1624,
+      "1 Day": 242,
+      "2 to 7 Days": 829,
+      "8 to 14 Days": 622,
+      "15 to 21 Days": 247,
+      "22 to 28 Days": 123,
+      "More than 28 Days": 123,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2601,
+      "Telephone": 1110,
+      "Video Conference/Online": 0,
+      "Home Visit": 28,
+      "Unknown": 71
+    },
+    "statuses": {
+      "Attended": 3435,
+      "DNA": 134,
+      "Unknown": 241
+    },
+    "hcpTypes": {
+      "GP": 1652,
+      "Other Practice staff": 2090,
+      "Unknown": 68
+    },
+    "odsCode": "B87009",
+    "name": "ST THOMAS ROAD SURGERY",
+    "postcode": "WF7 5HE",
+    "pcnCode": "U84490",
+    "pcnName": "WAKEFIELD NORTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 6230,
+    "appointmentsPer1000": 611.5569823434992,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 8455,
+    "intervals": {
+      "Same Day": 2893,
+      "1 Day": 643,
+      "2 to 7 Days": 1807,
+      "8 to 14 Days": 1165,
+      "15 to 21 Days": 839,
+      "22 to 28 Days": 469,
+      "More than 28 Days": 639,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4655,
+      "Telephone": 3383,
+      "Video Conference/Online": 29,
+      "Home Visit": 0,
+      "Unknown": 388
+    },
+    "statuses": {
+      "Attended": 7749,
+      "DNA": 262,
+      "Unknown": 444
+    },
+    "hcpTypes": {
+      "GP": 2293,
+      "Other Practice staff": 5775,
+      "Unknown": 387
+    },
+    "odsCode": "B87011",
+    "name": "FRIARWOOD SURGERY",
+    "postcode": "WF8 1SU",
+    "pcnCode": "U10439",
+    "pcnName": "PONTEFRACT AND KNOTTINGLEY PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 13197,
+    "appointmentsPer1000": 640.6759111919375,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4708,
+    "intervals": {
+      "Same Day": 2220,
+      "1 Day": 300,
+      "2 to 7 Days": 813,
+      "8 to 14 Days": 511,
+      "15 to 21 Days": 274,
+      "22 to 28 Days": 214,
+      "More than 28 Days": 376,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 3679,
+      "Telephone": 755,
+      "Video Conference/Online": 103,
+      "Home Visit": 63,
+      "Unknown": 108
+    },
+    "statuses": {
+      "Attended": 4368,
+      "DNA": 184,
+      "Unknown": 156
+    },
+    "hcpTypes": {
+      "GP": 1771,
+      "Other Practice staff": 2831,
+      "Unknown": 106
+    },
+    "odsCode": "B87012",
+    "name": "MAYBUSH MEDICAL CENTRE",
+    "postcode": "WF1 5PN",
+    "pcnCode": "U10827",
+    "pcnName": "TRINITY HEALTH GROUP PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 9886,
+    "appointmentsPer1000": 476.22901072223345,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5387,
+    "intervals": {
+      "Same Day": 2708,
+      "1 Day": 168,
+      "2 to 7 Days": 318,
+      "8 to 14 Days": 407,
+      "15 to 21 Days": 1141,
+      "22 to 28 Days": 314,
+      "More than 28 Days": 331,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 5225,
+      "Telephone": 35,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 127
+    },
+    "statuses": {
+      "Attended": 5063,
+      "DNA": 173,
+      "Unknown": 151
+    },
+    "hcpTypes": {
+      "GP": 2891,
+      "Other Practice staff": 2378,
+      "Unknown": 118
+    },
+    "odsCode": "B87013",
+    "name": "OUTWOOD PARK MEDICAL CENTRE",
+    "postcode": "WF1 2PE",
+    "pcnCode": "U08248",
+    "pcnName": "BRIGANTES PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 14454,
+    "appointmentsPer1000": 372.699598726996,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4207,
+    "intervals": {
+      "Same Day": 2171,
+      "1 Day": 247,
+      "2 to 7 Days": 592,
+      "8 to 14 Days": 334,
+      "15 to 21 Days": 269,
+      "22 to 28 Days": 254,
+      "More than 28 Days": 340,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2517,
+      "Telephone": 90,
+      "Video Conference/Online": 1253,
+      "Home Visit": 178,
+      "Unknown": 169
+    },
+    "statuses": {
+      "Attended": 3846,
+      "DNA": 158,
+      "Unknown": 203
+    },
+    "hcpTypes": {
+      "GP": 2186,
+      "Other Practice staff": 1852,
+      "Unknown": 169
+    },
+    "odsCode": "B87015",
+    "name": "STUART ROAD",
+    "postcode": "WF8 4PQ",
+    "pcnCode": "U10439",
+    "pcnName": "PONTEFRACT AND KNOTTINGLEY PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 7318,
+    "appointmentsPer1000": 574.8838480459142,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 13293,
+    "intervals": {
+      "Same Day": 6369,
+      "1 Day": 1015,
+      "2 to 7 Days": 3020,
+      "8 to 14 Days": 1375,
+      "15 to 21 Days": 580,
+      "22 to 28 Days": 339,
+      "More than 28 Days": 554,
+      "Unknown / Data Issue": 41
+    },
+    "modes": {
+      "Face-to-Face": 11489,
+      "Telephone": 807,
+      "Video Conference/Online": 0,
+      "Home Visit": 352,
+      "Unknown": 645
+    },
+    "statuses": {
+      "Attended": 12339,
+      "DNA": 463,
+      "Unknown": 491
+    },
+    "hcpTypes": {
+      "GP": 4385,
+      "Other Practice staff": 8345,
+      "Unknown": 563
+    },
+    "odsCode": "B87016",
+    "name": "WHITE ROSE SURGERY",
+    "postcode": "WF9 2RD",
+    "pcnCode": "U31847",
+    "pcnName": "WAKEFIELD HEALTH ALLIANCE SOUTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 24492,
+    "appointmentsPer1000": 542.748652621264,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 15401,
+    "intervals": {
+      "Same Day": 6223,
+      "1 Day": 1745,
+      "2 to 7 Days": 2727,
+      "8 to 14 Days": 1500,
+      "15 to 21 Days": 1103,
+      "22 to 28 Days": 1063,
+      "More than 28 Days": 1034,
+      "Unknown / Data Issue": 6
+    },
+    "modes": {
+      "Face-to-Face": 7661,
+      "Telephone": 5731,
+      "Video Conference/Online": 1760,
+      "Home Visit": 0,
+      "Unknown": 249
+    },
+    "statuses": {
+      "Attended": 13592,
+      "DNA": 414,
+      "Unknown": 1395
+    },
+    "hcpTypes": {
+      "GP": 4141,
+      "Other Practice staff": 11023,
+      "Unknown": 237
+    },
+    "odsCode": "B87017",
+    "name": "TRINITY MEDICAL CENTRE",
+    "postcode": "WF1 1PG",
+    "pcnCode": "U10827",
+    "pcnName": "TRINITY HEALTH GROUP PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 27473,
+    "appointmentsPer1000": 560.586757907764,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 7417,
+    "intervals": {
+      "Same Day": 4388,
+      "1 Day": 216,
+      "2 to 7 Days": 625,
+      "8 to 14 Days": 937,
+      "15 to 21 Days": 375,
+      "22 to 28 Days": 232,
+      "More than 28 Days": 644,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 6157,
+      "Telephone": 744,
+      "Video Conference/Online": 156,
+      "Home Visit": 202,
+      "Unknown": 158
+    },
+    "statuses": {
+      "Attended": 6913,
+      "DNA": 196,
+      "Unknown": 308
+    },
+    "hcpTypes": {
+      "GP": 2090,
+      "Other Practice staff": 5176,
+      "Unknown": 151
+    },
+    "odsCode": "B87018",
+    "name": "HENRY MOORE CLINIC",
+    "postcode": "WF10 4EN",
+    "pcnCode": "U84490",
+    "pcnName": "WAKEFIELD NORTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 11695,
+    "appointmentsPer1000": 634.2026507054297,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2404,
+    "intervals": {
+      "Same Day": 1005,
+      "1 Day": 163,
+      "2 to 7 Days": 473,
+      "8 to 14 Days": 288,
+      "15 to 21 Days": 153,
+      "22 to 28 Days": 162,
+      "More than 28 Days": 160,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 1936,
+      "Telephone": 218,
+      "Video Conference/Online": 17,
+      "Home Visit": 80,
+      "Unknown": 153
+    },
+    "statuses": {
+      "Attended": 2230,
+      "DNA": 103,
+      "Unknown": 71
+    },
+    "hcpTypes": {
+      "GP": 1000,
+      "Other Practice staff": 1251,
+      "Unknown": 153
+    },
+    "odsCode": "B87019",
+    "name": "STANLEY",
+    "postcode": "WF3 4HS",
+    "pcnCode": "U08248",
+    "pcnName": "BRIGANTES PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 7377,
+    "appointmentsPer1000": 325.87772807374273,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 7756,
+    "intervals": {
+      "Same Day": 2843,
+      "1 Day": 360,
+      "2 to 7 Days": 942,
+      "8 to 14 Days": 442,
+      "15 to 21 Days": 988,
+      "22 to 28 Days": 1124,
+      "More than 28 Days": 1057,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 6161,
+      "Telephone": 1237,
+      "Video Conference/Online": 179,
+      "Home Visit": 0,
+      "Unknown": 179
+    },
+    "statuses": {
+      "Attended": 7023,
+      "DNA": 246,
+      "Unknown": 487
+    },
+    "hcpTypes": {
+      "GP": 2927,
+      "Other Practice staff": 4666,
+      "Unknown": 163
+    },
+    "odsCode": "B87020",
+    "name": "CHAPELTHORPE",
+    "postcode": "WF2 7GP",
+    "pcnCode": "U43084",
+    "pcnName": "WEST WAKEFIELD PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 13830,
+    "appointmentsPer1000": 560.8098336948663,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6473,
+    "intervals": {
+      "Same Day": 2286,
+      "1 Day": 254,
+      "2 to 7 Days": 996,
+      "8 to 14 Days": 1008,
+      "15 to 21 Days": 819,
+      "22 to 28 Days": 629,
+      "More than 28 Days": 480,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 5538,
+      "Telephone": 326,
+      "Video Conference/Online": 214,
+      "Home Visit": 268,
+      "Unknown": 127
+    },
+    "statuses": {
+      "Attended": 5836,
+      "DNA": 303,
+      "Unknown": 334
+    },
+    "hcpTypes": {
+      "GP": 1871,
+      "Other Practice staff": 4493,
+      "Unknown": 109
+    },
+    "odsCode": "B87021",
+    "name": "ASH GROVE",
+    "postcode": "WF11 0JA",
+    "pcnCode": "U10439",
+    "pcnName": "PONTEFRACT AND KNOTTINGLEY PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 12881,
+    "appointmentsPer1000": 502.52309603291667,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 3141,
+    "intervals": {
+      "Same Day": 1470,
+      "1 Day": 152,
+      "2 to 7 Days": 469,
+      "8 to 14 Days": 293,
+      "15 to 21 Days": 221,
+      "22 to 28 Days": 222,
+      "More than 28 Days": 314,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2372,
+      "Telephone": 622,
+      "Video Conference/Online": 0,
+      "Home Visit": 83,
+      "Unknown": 64
+    },
+    "statuses": {
+      "Attended": 2763,
+      "DNA": 167,
+      "Unknown": 211
+    },
+    "hcpTypes": {
+      "GP": 1580,
+      "Other Practice staff": 1502,
+      "Unknown": 59
+    },
+    "odsCode": "B87022",
+    "name": "HOMESTEAD",
+    "postcode": "WF2 9PE",
+    "pcnCode": "U08248",
+    "pcnName": "BRIGANTES PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 8964,
+    "appointmentsPer1000": 350.4016064257028,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5318,
+    "intervals": {
+      "Same Day": 2566,
+      "1 Day": 958,
+      "2 to 7 Days": 891,
+      "8 to 14 Days": 235,
+      "15 to 21 Days": 195,
+      "22 to 28 Days": 100,
+      "More than 28 Days": 364,
+      "Unknown / Data Issue": 9
+    },
+    "modes": {
+      "Face-to-Face": 4775,
+      "Telephone": 440,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 103
+    },
+    "statuses": {
+      "Attended": 4866,
+      "DNA": 115,
+      "Unknown": 337
+    },
+    "hcpTypes": {
+      "GP": 1602,
+      "Other Practice staff": 3674,
+      "Unknown": 42
+    },
+    "odsCode": "B87025",
+    "name": "CASTLEFORD MEDICAL PRACTICE",
+    "postcode": "WF10 1DP",
+    "pcnCode": "U25219",
+    "pcnName": "FIVE TOWNS PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 8462,
+    "appointmentsPer1000": 628.4566296383833,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 7212,
+    "intervals": {
+      "Same Day": 2700,
+      "1 Day": 345,
+      "2 to 7 Days": 753,
+      "8 to 14 Days": 1511,
+      "15 to 21 Days": 780,
+      "22 to 28 Days": 462,
+      "More than 28 Days": 658,
+      "Unknown / Data Issue": 3
+    },
+    "modes": {
+      "Face-to-Face": 5609,
+      "Telephone": 381,
+      "Video Conference/Online": 693,
+      "Home Visit": 281,
+      "Unknown": 248
+    },
+    "statuses": {
+      "Attended": 6494,
+      "DNA": 272,
+      "Unknown": 446
+    },
+    "hcpTypes": {
+      "GP": 2499,
+      "Other Practice staff": 4529,
+      "Unknown": 184
+    },
+    "odsCode": "B87026",
+    "name": "THE GRANGE MEDICAL CENTRE",
+    "postcode": "WF9 4DP",
+    "pcnCode": "U31847",
+    "pcnName": "WAKEFIELD HEALTH ALLIANCE SOUTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 14507,
+    "appointmentsPer1000": 497.13931205624874,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 5032,
+    "intervals": {
+      "Same Day": 1480,
+      "1 Day": 165,
+      "2 to 7 Days": 612,
+      "8 to 14 Days": 775,
+      "15 to 21 Days": 664,
+      "22 to 28 Days": 678,
+      "More than 28 Days": 657,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 4729,
+      "Telephone": 238,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 65
+    },
+    "statuses": {
+      "Attended": 4418,
+      "DNA": 262,
+      "Unknown": 352
+    },
+    "hcpTypes": {
+      "GP": 2555,
+      "Other Practice staff": 2422,
+      "Unknown": 55
+    },
+    "odsCode": "B87027",
+    "name": "NEW SOUTHGATE SURGERY",
+    "postcode": "WF1 3JQ",
+    "pcnCode": "U08248",
+    "pcnName": "BRIGANTES PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 13978,
+    "appointmentsPer1000": 359.9942767205609,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 6224,
+    "intervals": {
+      "Same Day": 2191,
+      "1 Day": 670,
+      "2 to 7 Days": 1030,
+      "8 to 14 Days": 746,
+      "15 to 21 Days": 726,
+      "22 to 28 Days": 399,
+      "More than 28 Days": 462,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4908,
+      "Telephone": 1107,
+      "Video Conference/Online": 32,
+      "Home Visit": 0,
+      "Unknown": 177
+    },
+    "statuses": {
+      "Attended": 5595,
+      "DNA": 275,
+      "Unknown": 354
+    },
+    "hcpTypes": {
+      "GP": 2285,
+      "Other Practice staff": 3803,
+      "Unknown": 136
+    },
+    "odsCode": "B87028",
+    "name": "CROFTON AND SHARLSTON MED PRAC",
+    "postcode": "WF4 1HJ",
+    "pcnCode": "U10827",
+    "pcnName": "TRINITY HEALTH GROUP PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 10989,
+    "appointmentsPer1000": 566.3845663845664,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 26001,
+    "intervals": {
+      "Same Day": 13310,
+      "1 Day": 1921,
+      "2 to 7 Days": 4017,
+      "8 to 14 Days": 4985,
+      "15 to 21 Days": 957,
+      "22 to 28 Days": 499,
+      "More than 28 Days": 309,
+      "Unknown / Data Issue": 3
+    },
+    "modes": {
+      "Face-to-Face": 7977,
+      "Telephone": 8984,
+      "Video Conference/Online": 8779,
+      "Home Visit": 11,
+      "Unknown": 250
+    },
+    "statuses": {
+      "Attended": 24720,
+      "DNA": 508,
+      "Unknown": 773
+    },
+    "hcpTypes": {
+      "GP": 5924,
+      "Other Practice staff": 19829,
+      "Unknown": 248
+    },
+    "odsCode": "B87030",
+    "name": "HEALTH CARE FIRST PARTNERSHIP",
+    "postcode": "LS26 9AA",
+    "pcnCode": "U25219",
+    "pcnName": "FIVE TOWNS PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 29922,
+    "appointmentsPer1000": 868.9592941648285,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 10596,
+    "intervals": {
+      "Same Day": 3928,
+      "1 Day": 649,
+      "2 to 7 Days": 1025,
+      "8 to 14 Days": 1899,
+      "15 to 21 Days": 1358,
+      "22 to 28 Days": 1077,
+      "More than 28 Days": 660,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 7384,
+      "Telephone": 1672,
+      "Video Conference/Online": 938,
+      "Home Visit": 378,
+      "Unknown": 224
+    },
+    "statuses": {
+      "Attended": 9578,
+      "DNA": 214,
+      "Unknown": 804
+    },
+    "hcpTypes": {
+      "GP": 3488,
+      "Other Practice staff": 6902,
+      "Unknown": 206
+    },
+    "odsCode": "B87031",
+    "name": "OSSETT SURGERY",
+    "postcode": "WF5 8DF",
+    "pcnCode": "U43084",
+    "pcnName": "WEST WAKEFIELD PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 22224,
+    "appointmentsPer1000": 476.7818574514039,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 4913,
+    "intervals": {
+      "Same Day": 1881,
+      "1 Day": 349,
+      "2 to 7 Days": 1020,
+      "8 to 14 Days": 716,
+      "15 to 21 Days": 383,
+      "22 to 28 Days": 247,
+      "More than 28 Days": 253,
+      "Unknown / Data Issue": 64
+    },
+    "modes": {
+      "Face-to-Face": 4026,
+      "Telephone": 76,
+      "Video Conference/Online": 453,
+      "Home Visit": 169,
+      "Unknown": 189
+    },
+    "statuses": {
+      "Attended": 4524,
+      "DNA": 205,
+      "Unknown": 184
+    },
+    "hcpTypes": {
+      "GP": 1887,
+      "Other Practice staff": 2840,
+      "Unknown": 186
+    },
+    "odsCode": "B87032",
+    "name": "STATION LANE",
+    "postcode": "WF7 6JL",
+    "pcnCode": "U84490",
+    "pcnName": "WAKEFIELD NORTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 8143,
+    "appointmentsPer1000": 603.340292275574,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2738,
+    "intervals": {
+      "Same Day": 895,
+      "1 Day": 109,
+      "2 to 7 Days": 452,
+      "8 to 14 Days": 512,
+      "15 to 21 Days": 195,
+      "22 to 28 Days": 228,
+      "More than 28 Days": 347,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2436,
+      "Telephone": 204,
+      "Video Conference/Online": 0,
+      "Home Visit": 63,
+      "Unknown": 35
+    },
+    "statuses": {
+      "Attended": 2459,
+      "DNA": 125,
+      "Unknown": 154
+    },
+    "hcpTypes": {
+      "GP": 1312,
+      "Other Practice staff": 1391,
+      "Unknown": 35
+    },
+    "odsCode": "B87033",
+    "name": "NEWLAND SURGERY",
+    "postcode": "WF6 1QD",
+    "pcnCode": "U84490",
+    "pcnName": "WAKEFIELD NORTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 5723,
+    "appointmentsPer1000": 478.4204088764634,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2736,
+    "intervals": {
+      "Same Day": 1277,
+      "1 Day": 203,
+      "2 to 7 Days": 650,
+      "8 to 14 Days": 256,
+      "15 to 21 Days": 108,
+      "22 to 28 Days": 80,
+      "More than 28 Days": 162,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 2560,
+      "Telephone": 68,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 108
+    },
+    "statuses": {
+      "Attended": 2493,
+      "DNA": 140,
+      "Unknown": 103
+    },
+    "hcpTypes": {
+      "GP": 383,
+      "Other Practice staff": 2271,
+      "Unknown": 82
+    },
+    "odsCode": "B87036",
+    "name": "LANGTHWAITE SURGERY",
+    "postcode": "WF9 3AP",
+    "pcnCode": "U31847",
+    "pcnName": "WAKEFIELD HEALTH ALLIANCE SOUTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 4208,
+    "appointmentsPer1000": 650.1901140684411,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 9582,
+    "intervals": {
+      "Same Day": 3933,
+      "1 Day": 1206,
+      "2 to 7 Days": 1399,
+      "8 to 14 Days": 1169,
+      "15 to 21 Days": 708,
+      "22 to 28 Days": 487,
+      "More than 28 Days": 680,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 4928,
+      "Telephone": 1470,
+      "Video Conference/Online": 3081,
+      "Home Visit": 0,
+      "Unknown": 103
+    },
+    "statuses": {
+      "Attended": 9028,
+      "DNA": 242,
+      "Unknown": 312
+    },
+    "hcpTypes": {
+      "GP": 2487,
+      "Other Practice staff": 7015,
+      "Unknown": 80
+    },
+    "odsCode": "B87039",
+    "name": "KING'S MEDICAL PRACTICE",
+    "postcode": "WF6 2AZ",
+    "pcnCode": "U25219",
+    "pcnName": "FIVE TOWNS PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 14680,
+    "appointmentsPer1000": 652.7247956403269,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2762,
+    "intervals": {
+      "Same Day": 1011,
+      "1 Day": 260,
+      "2 to 7 Days": 600,
+      "8 to 14 Days": 317,
+      "15 to 21 Days": 277,
+      "22 to 28 Days": 192,
+      "More than 28 Days": 90,
+      "Unknown / Data Issue": 15
+    },
+    "modes": {
+      "Face-to-Face": 2181,
+      "Telephone": 161,
+      "Video Conference/Online": 153,
+      "Home Visit": 40,
+      "Unknown": 227
+    },
+    "statuses": {
+      "Attended": 2424,
+      "DNA": 219,
+      "Unknown": 119
+    },
+    "hcpTypes": {
+      "GP": 748,
+      "Other Practice staff": 1787,
+      "Unknown": 227
+    },
+    "odsCode": "B87042",
+    "name": "TIEVE TARA",
+    "postcode": "WF10 2QP",
+    "pcnCode": "U84490",
+    "pcnName": "WAKEFIELD NORTH PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 5576,
+    "appointmentsPer1000": 495.3371592539455,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 955,
+    "intervals": {
+      "Same Day": 470,
+      "1 Day": 118,
+      "2 to 7 Days": 198,
+      "8 to 14 Days": 58,
+      "15 to 21 Days": 98,
+      "22 to 28 Days": 8,
+      "More than 28 Days": 5,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 533,
+      "Telephone": 404,
+      "Video Conference/Online": 0,
+      "Home Visit": 18,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 908,
+      "DNA": 20,
+      "Unknown": 27
+    },
+    "hcpTypes": {
+      "GP": 537,
+      "Other Practice staff": 418,
+      "Unknown": 0
+    },
+    "odsCode": "B87044",
+    "name": "ALVERTHORPE",
+    "postcode": "WF2 0DP",
+    "pcnCode": "U08248",
+    "pcnName": "BRIGANTES PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 2407,
+    "appointmentsPer1000": 396.75945159950146,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2648,
+    "intervals": {
+      "Same Day": 1421,
+      "1 Day": 289,
+      "2 to 7 Days": 368,
+      "8 to 14 Days": 258,
+      "15 to 21 Days": 117,
+      "22 to 28 Days": 59,
+      "More than 28 Days": 135,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 2384,
+      "Telephone": 227,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 37
+    },
+    "statuses": {
+      "Attended": 2444,
+      "DNA": 44,
+      "Unknown": 160
+    },
+    "hcpTypes": {
+      "GP": 537,
+      "Other Practice staff": 2079,
+      "Unknown": 32
+    },
+    "odsCode": "B87602",
+    "name": "PATIENCE LANE SURGERY",
+    "postcode": "WF6 2JZ",
+    "pcnCode": "U25219",
+    "pcnName": "FIVE TOWNS PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 3705,
+    "appointmentsPer1000": 714.7098515519567,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1374,
+    "intervals": {
+      "Same Day": 576,
+      "1 Day": 92,
+      "2 to 7 Days": 417,
+      "8 to 14 Days": 120,
+      "15 to 21 Days": 63,
+      "22 to 28 Days": 57,
+      "More than 28 Days": 49,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 980,
+      "Telephone": 240,
+      "Video Conference/Online": 122,
+      "Home Visit": 25,
+      "Unknown": 7
+    },
+    "statuses": {
+      "Attended": 1217,
+      "DNA": 65,
+      "Unknown": 92
+    },
+    "hcpTypes": {
+      "GP": 547,
+      "Other Practice staff": 820,
+      "Unknown": 7
+    },
+    "odsCode": "B87604",
+    "name": "EASTMOOR HEALTH CENTRE",
+    "postcode": "WF1 4SD",
+    "pcnCode": "U08248",
+    "pcnName": "BRIGANTES PCN",
+    "subIcbCode": "03R",
+    "area": "wakefield",
+    "registeredPatients": 2880,
+    "appointmentsPer1000": 477.08333333333337,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 0,
+    "intervals": {
+      "Same Day": 0,
+      "1 Day": 0,
+      "2 to 7 Days": 0,
+      "8 to 14 Days": 0,
+      "15 to 21 Days": 0,
+      "22 to 28 Days": 0,
+      "More than 28 Days": 0,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 0,
+      "Telephone": 0,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 0,
+      "DNA": 0,
+      "Unknown": 0
+    },
+    "hcpTypes": {
+      "GP": 0,
+      "Other Practice staff": 0,
+      "Unknown": 0
+    },
+    "odsCode": "Y00081",
+    "name": "LOCALA KIRKLEES SAS",
+    "postcode": "WF17 1DR",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 34,
+    "appointmentsPer1000": null,
+    "dataStatus": "no-appointment-data",
+    "notComparable": [
+      "small-list"
+    ]
+  },
+  {
     "appointments": 2370,
     "intervals": {
       "Same Day": 951,
@@ -5904,6 +10623,172 @@
     "area": "leeds",
     "registeredPatients": 8866,
     "appointmentsPer1000": 271.48657793819086,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 0,
+    "intervals": {
+      "Same Day": 0,
+      "1 Day": 0,
+      "2 to 7 Days": 0,
+      "8 to 14 Days": 0,
+      "15 to 21 Days": 0,
+      "22 to 28 Days": 0,
+      "More than 28 Days": 0,
+      "Unknown / Data Issue": 0
+    },
+    "modes": {
+      "Face-to-Face": 0,
+      "Telephone": 0,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 0
+    },
+    "statuses": {
+      "Attended": 0,
+      "DNA": 0,
+      "Unknown": 0
+    },
+    "hcpTypes": {
+      "GP": 0,
+      "Other Practice staff": 0,
+      "Unknown": 0
+    },
+    "odsCode": "Y02645",
+    "name": "LOCALA CALDERDALE SAS",
+    "postcode": "WF17 1DR",
+    "pcnCode": "U",
+    "pcnName": "Unallocated",
+    "subIcbCode": "02T",
+    "area": "calderdale",
+    "registeredPatients": 19,
+    "appointmentsPer1000": null,
+    "dataStatus": "no-appointment-data",
+    "notComparable": [
+      "small-list"
+    ]
+  },
+  {
+    "appointments": 2803,
+    "intervals": {
+      "Same Day": 1012,
+      "1 Day": 179,
+      "2 to 7 Days": 375,
+      "8 to 14 Days": 305,
+      "15 to 21 Days": 479,
+      "22 to 28 Days": 257,
+      "More than 28 Days": 194,
+      "Unknown / Data Issue": 2
+    },
+    "modes": {
+      "Face-to-Face": 2075,
+      "Telephone": 526,
+      "Video Conference/Online": 160,
+      "Home Visit": 0,
+      "Unknown": 42
+    },
+    "statuses": {
+      "Attended": 2250,
+      "DNA": 90,
+      "Unknown": 463
+    },
+    "hcpTypes": {
+      "GP": 586,
+      "Other Practice staff": 2187,
+      "Unknown": 30
+    },
+    "odsCode": "Y04266",
+    "name": "CROSLAND MOOR SURGERY",
+    "postcode": "HD4 5RX",
+    "pcnCode": "U69575",
+    "pcnName": "VIADUCT CARE PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 3932,
+    "appointmentsPer1000": 712.8687690742624,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 2193,
+    "intervals": {
+      "Same Day": 982,
+      "1 Day": 288,
+      "2 to 7 Days": 310,
+      "8 to 14 Days": 174,
+      "15 to 21 Days": 227,
+      "22 to 28 Days": 131,
+      "More than 28 Days": 80,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 1401,
+      "Telephone": 205,
+      "Video Conference/Online": 578,
+      "Home Visit": 0,
+      "Unknown": 9
+    },
+    "statuses": {
+      "Attended": 2015,
+      "DNA": 106,
+      "Unknown": 72
+    },
+    "hcpTypes": {
+      "GP": 709,
+      "Other Practice staff": 1478,
+      "Unknown": 6
+    },
+    "odsCode": "Y06659",
+    "name": "NOOK SURGERY",
+    "postcode": "HD3 3XA",
+    "pcnCode": "U06092",
+    "pcnName": "GREENWOOD PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 3288,
+    "appointmentsPer1000": 666.970802919708,
+    "dataStatus": "complete",
+    "notComparable": []
+  },
+  {
+    "appointments": 1748,
+    "intervals": {
+      "Same Day": 566,
+      "1 Day": 334,
+      "2 to 7 Days": 271,
+      "8 to 14 Days": 117,
+      "15 to 21 Days": 126,
+      "22 to 28 Days": 113,
+      "More than 28 Days": 220,
+      "Unknown / Data Issue": 1
+    },
+    "modes": {
+      "Face-to-Face": 1662,
+      "Telephone": 76,
+      "Video Conference/Online": 0,
+      "Home Visit": 0,
+      "Unknown": 10
+    },
+    "statuses": {
+      "Attended": 1599,
+      "DNA": 74,
+      "Unknown": 75
+    },
+    "hcpTypes": {
+      "GP": 185,
+      "Other Practice staff": 1554,
+      "Unknown": 9
+    },
+    "odsCode": "Y07275",
+    "name": "BROUGHTON HOUSE GP SURGERY",
+    "postcode": "WF17 5QT",
+    "pcnCode": "U63540",
+    "pcnName": "BATLEY BIRSTALL PCN",
+    "subIcbCode": "X2C4Y",
+    "area": "kirklees",
+    "registeredPatients": 2850,
+    "appointmentsPer1000": 613.3333333333333,
     "dataStatus": "complete",
     "notComparable": []
   }

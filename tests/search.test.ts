@@ -73,11 +73,12 @@ describe("searchPractices", () => {
 describe("noResultsMessage", () => {
   it("explains coverage for a postcode outside the areas", () => {
     expect(looksLikePostcode("YO1 7HH")).toBe(true);
-    expect(noResultsMessage("YO1 7HH")).toMatch(/only covers Leeds and Bradford/);
+    expect(noResultsMessage("YO1 7HH")).toMatch(/only covers West Yorkshire/);
+    expect(noResultsMessage("HX1 9ZZ")).toMatch(/No practice in West Yorkshire/);
   });
 
   it("suggests other searches for an unknown covered postcode or name", () => {
-    expect(noResultsMessage("LS99 9ZZ")).toMatch(/No practice in Leeds/);
+    expect(noResultsMessage("LS99 9ZZ")).toMatch(/No practice in West Yorkshire/);
     expect(noResultsMessage("zzzz")).toMatch(/^No practices match/);
   });
 });
